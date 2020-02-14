@@ -1,4 +1,4 @@
-Author: Max Kaufmann
+**Author: Max Kaufmann**
 
 News Article	
 "The tourism industry affects cities, where it speeds up gentrification, but also nature, especially oceans. One of the big problems is toxic sunscreen 14.000 tonnes, consisting of 82.000 different chemicals, end up in the oceans each year. A solution for that is the banning of non-biodegradable sunscreen. 40% of the 8 million metric tonnes of plastic waste that ends up in the ocean is single use plastic, which is often used by tourists (Straws, water bottles, cigarettes etc.). Nevertheless the tourism industry offers a lot of possibility for not only sustainable development, but can raise awareness of all the problems related to environmental pollution.
