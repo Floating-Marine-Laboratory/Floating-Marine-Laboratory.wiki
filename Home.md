@@ -33,23 +33,18 @@ As much as possible we will use measurable criteria from the industry, and frequ
 * Feb 21, 11:00-13:00, Recess. Interviews
 * Feb 28, 11:00-13:00, Recess. Interviews
 3. Mar 06, 11:00-13:00, Ship design, platform design. Stability, Speed [Cesar, Etienne] / HKU Ocean Research Alliance Gray, David, Kenneth]
-4. Mar 13, 11:00-13:00, Ocean Sensors, Citizen Science [Shannon Dosemagen, Jeff]
-5. Mar 20, 11:00-13:00, 1/3 Crit. Presentation of Designs to Stakeholders for feedback
+4. Mar 13, 11:00-13:00, 1/3 Crit. Presentation of Designs to Stakeholders for feedback (on Zoom)
 
 ## Medium Scale Model (in person)
+5. Mar 20, 11:00-13:00, Ocean Sensors, Citizen Science [Shannon, Jeff]
 6. Mar 27, 11:00-13:00, Energy, Data. Onboard systems [Cedric, Francis]
 7. Apr 03, 11:00-13:00, Ocean data, mapping. Design Collaboration tools, Github versioning. Fusion 360 [Ken, Eddie]
 * Apr 10, Public Holiday
-8. Apr 17, 11:00-13:00, NGOs 
-9. Apr 24, 11:00-13:00, 
-* May 1, Public Holiday
-10. May 8, 11:00-13:00 - 2/3 Crit, small prototypes on the water
+8. Apr 17, 11:00-13:00,  2/3 Crit, small groups prototypes on the water
 
 ## Large Scale Prototype (in person, on-site)
-11. May 15, 11:00-13:00,Large scale prototype planning
-12. May 22, 11:00-13:00, Construction
-13. May 29, 11:00-13:00, Construction
-14. June 5 , 11:00-13:00, Construction
-15. June 12, 11:00-13:00, Construction
-16. June 19, 11:00-13:00, Show Preparation
-17. June 26, 17:00-20:00, 3/3 Show - Final Crit. Sharing with stakeholders and the local community.
+9. Apr 24, 11:00-13:00, Getting to one design. Plan construction. Distribute individual roles. 
+* May 1, Public Holiday (Build)
+10. May 8, 11:00-13:00, Build
+11. May 15, 11:00-13:00, Build and test in the water
+12. May 22, 11:00-13:00, 3/3 Show - Final Crit. Sharing with stakeholders and the local community.
