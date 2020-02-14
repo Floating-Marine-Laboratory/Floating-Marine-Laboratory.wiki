@@ -1,36 +1,70 @@
 **Author: Max Kaufmann**
 
-News Article	
-"The tourism industry affects cities, where it speeds up gentrification, but also nature, especially oceans. One of the big problems is toxic sunscreen 14.000 tonnes, consisting of 82.000 different chemicals, end up in the oceans each year. A solution for that is the banning of non-biodegradable sunscreen. 40% of the 8 million metric tonnes of plastic waste that ends up in the ocean is single use plastic, which is often used by tourists (Straws, water bottles, cigarettes etc.). Nevertheless the tourism industry offers a lot of possibility for not only sustainable development, but can raise awareness of all the problems related to environmental pollution.
+# Background Research
+## "The tourism industry affects cities, where it speeds up gentrification, but also nature, especially oceans."
+Type: News Article
+
+One of the big problems is toxic sunscreen 14.000 tonnes, consisting of 82.000 different chemicals, end up in the oceans each year. A solution for that is the banning of non-biodegradable sunscreen. 40% of the 8 million metric tonnes of plastic waste that ends up in the ocean is single use plastic, which is often used by tourists (Straws, water bottles, cigarettes etc.). Nevertheless the tourism industry offers a lot of possibility for not only sustainable development, but can raise awareness of all the problems related to environmental pollution.
 "		https://www.weforum.org/agenda/2019/03/tourism-is-killing-our-oceans-heres-what-we-can-do-to-protect-them/
+	
+## In order to provide ocean front tourist resorts with uninterrupted views, developers often destroy the nature near to the coast. 
+Type: News Article
+
+Mangrove forests and coral reefs are frequently affected. The cleaned coast is then filled with infrastructure, that often imitates nature. Due to the lack of protection by e.g. coral reefs or mangrove forests those projects are often prone to erosion. "Sunscreens, 2000 chemicals from sunscreens. Biodegradable sunscreen. 
+Single use plastic is increased with tourism" https://www.seagoinggreen.org/blog/tourismimpactoceanhealth
 
 
-News Article	
-In order to provide ocean front tourist resorts with uninterrupted views, developers often destroy the nature near to the coast. Mangrove forests and coral reefs are frequently affected. The cleaned coast is then filled with infrastructure, that often imitates nature. Due to the lack of protection by e.g. coral reefs or mangrove forests those projects are often prone to erosion.	"Sunscreens, 2000 chemicals from sunscreens. Biodegradable sunscreen. 
-Single use plastic is increased with tourism"	https://www.seagoinggreen.org/blog/tourismimpactoceanhealth
 
+## "Coral bleaching is a phenomenon caused by high water temperatures. 
+Type: News Article
 
+If the water temperature rises above 30,5°C the coral expels all algae out of is tissue and turns white. Even though the coral is not dead yet it is weak and subject to mortality. Overexposure to tourism can significantly worsen the chances of recovery. Corals often get damaged by tourists or local tour operators, fish feeding changes natural behavior and some tourists even take corals as souvenirs. Due to Thailand’s high dependency on tourism, coral reefs and diving sites often don’t get shut down, even if they should. A solution for that could be to include tour operators in the protection of marine life. https://www.bangkokpost.com/thailand/special-reports/1014133/dead-sea-tourism-adding-heat-to-bleaching-emergency
 
-News Article	"Coral bleaching is a phenomenon caused by high water temperatures. If the water temperature rises above 30,5°C the coral expels all algae out of is tissue and turns white. Even though the coral is not dead yet it is weak and subject to mortality. Overexposure to tourism can significantly worsen the chances of recovery. Corals often get damaged by tourists or local tour operators, fish feeding changes natural behavior and some tourists even take corals as souvenirs. Due to Thailand’s high dependency on tourism, coral reefs and diving sites often don’t get shut down, even if they should. A solution for that could be to include tour operators in the protection of marine life.
-"		https://www.bangkokpost.com/thailand/special-reports/1014133/dead-sea-tourism-adding-heat-to-bleaching-emergency
+## Snorkeling and diving can endanger coral reefs
+Type: Academic paper
 
+This paper researches how marine tourism (snorkeling and diving) can endanger coral reefs. It shows the correlation of damaged corals, especially in shallow reefs, and tourist visitors. Furthermore, it researches how an advanced skill level of divers/snorkelers positively influences the rate of coral damages. It also shows that visitors are very interested in helping to sustain the coral reefs by either paying more or sticking to a given snorkel route. The paper concludes that shallow reefs should be protected from human impacts and that educated tour guides could help to do that.		https://www.sciencedirect.com/science/article/pii/S030147971100209X?via%3Dihub
 
-Academic paper
-This paper researches how marine tourism (snorkeling and diving) can endanger coral reefs. It shows the correlation of damaged corals, especially in shallow reefs, and tourist visitors. Furthermore it researches how an advanced skill level of divers/snorkelers positively influences the rate of coral damages. It also shows that visitors are very interested in helping to sustain the coral reefs by either paying more, or sticking to given snorkel route. The paper concludes, that shallow reefs should be protected from human impacts and that educated tour guides could help to do that.		https://www.sciencedirect.com/science/article/pii/S030147971100209X?via%3Dihub
+## Vulnerability of small islands to tourism
+Type: Academic paper
 
-
-Academic paper	This paper assesses the vulnerability of small islands to tourism, based on the example of the Gili Matra islands in Indonesia. It shows the correlation of erosion to tourist development, how extensive tourist activity can lead to a decrease of the live coral area and how a rise in development leads to more solid waste and seawater intrusion. The paper emphasizes the importance of spatial planning in order to strengthen sustainable development. The paper also shows that efforts to support live coral growth in Gili Trawangan help to significantly increase the live coral growth, despite tourist activities.
+This paper assesses the vulnerability of small islands to tourism, based on the example of the Gili Matra islands in Indonesia. It shows the correlation of erosion to tourist development, how extensive tourist activity can lead to a decrease of the live coral area and how a rise in development leads to more solid waste and seawater intrusion. The paper emphasizes the importance of spatial planning in order to strengthen sustainable development. The paper also shows that efforts to support live coral growth in Gili Trawangan help to significantly increase the live coral growth, despite tourist activities.
 https://www.sciencedirect.com/science/article/pii/S2351989415300500?via%3Dihub
 
-![Kevin Brodwick](https://cdn.shopify.com/s/files/1/0075/6350/9827/files/team-kevin.png?12949136780636753559)
+# Interview 1:AA Yaptinchay, Save Our Seas Foundation
+[![Alt text](https://img.youtube.com/vi/1B2m1Evru-4/0.jpg)](https://www.youtube.com/watch?v=1B2m1Evru-4)
 
-https://gothinkbaby.com/pages/team
+https://www.youtube.com/watch?v=1B2m1Evru-4
+https://www.magwai.com.ph/
 
-Chief Thinker
-For over 15 years assisting companies from product development to sales, Kevin Brodwick created thinksport and thinkbaby to address the growing concern and need for safer products. After working with a laboratory funded by the National Institute of Health (specifically focused on testing products for estrogenic activity - largest type of endocrine disruptor), Mr. Brodwick became aware of extent to which harmful chemicals were present in everyday products. After unsuccessfully convincing several large companies to alter formulation, Mr. Brodwick took it upon himself to create an alternative line of consumer products.
+**Who I am**
 
-1. Question 1	What are methods to better understand the impact of tourism on the ocean?
-2. Question 2	How can marine tourism contribute to biodiversity and coral reef health?
-3. Question 3	What is needed to improve protection of marine life from the negative impacts of ocean tourism?
-4. Question 4	What incentives might help to convince stakeholders in tourism to use more sustainable methods?
-5. Question 5	"How can we make tourists more aware of their impact on the ocean?
+I have been involved in marine conservation management for most of my professional life, with the Philippine government’s Department of Environment and Natural Resources, the NGO World Wide Fund for Nature – Philippines, and recently an NGO that I founded called Marine Wildlife Watch of the Philippines (MWWP). Working with these institutions has opened my eyes to an array of environmental and wildlife conservation issues in the country. I have taken particular interest in large marine vertebrates and marine turtles – I worked in the Turtle Islands, the biggest rookery for green turtles in South-East Asia. I have also been involved in dugong conservation, work on cetaceans, and shark conservation through a study on the whale shark fishery back in 1996.
+
+There is very little research being conducted on shark species in the Philippines. The fact that there are probably more than 200 chondrichthyan species in Philippine waters, and that they are mostly without protection, makes it imperative that a programme for the conservation of this taxonomic group be developed. Over the past few years MWWP, with the Save Sharks Network, has worked on and supported the development of the National Plan of Action: Sharks (2018), a Philippine Roadmap 2020 for shark and ray conservation (2017) and a Philippine Shark Conservation Bill (2018). Species that need special attention, particularly those that are on the IUCN Red List of Threatened Species, need to be prioritised. The white-spotted wedgefish, classified as Vulnerable, is one of these species. Better data need to be made available if we are to conserve the Philippines’ chondrichthyans.
+
+**Where I work**
+
+My organisation, MWWP, has been focusing its conservation work on long-lived and threatened marine animals such as dolphins, whales, the dugong, sharks, rays and marine turtles – all iconic species of the marine environment. We have put in place various projects that foster a better appreciation of the Philippine marine environment and its ecological processes by spreading information, educational outreach, campaigns, training, policy work and research.
+
+This project will take me and my colleagues to several locations in the Philippines that have been identified as landing sites for the white-spotted wedgefish. While we will be encountering a lot of dead fish, the most difficult part of the survey will be ensuring that enough samples of wedgefish are obtained, as this species is not regularly caught: sometimes it is taken opportunistically and sometimes as by-catch. Other shark and ray species will no doubt be landed, but we will just have to be patient and sort through them and identify them correctly. Monitoring the fish landing sites will give us an opportunity to examine specimens in more detail and by doing this we will be able to characterise the fishery better.
+
+
+**What I do**
+
+The white-spotted wedgefish project will address the dearth of information about this Vulnerable species and the need to protect its Philippine population, which is threatened by overfishing. The project will provide information about where the species is found, how its population is faring, to what extent it is being caught in fisheries, where it is being caught, and local uses and markets. We will also examine how current regulations influence the exploitation of the species.
+
+We will gather baseline information about the white-spotted wedgefish in the Philippines by developing a rapid assessment tool, through interview surveys at selected fishery sites. From this, identified priority fish landing sites and markets will be monitored by local partners, who will be specially trained before the start of the survey.
+
+Using this baseline information, we will engage local communities in dialogue and distribute educational materials about the wedgefish, shark conservation and sustainable fishing to increase awareness about these issues. The end goal is to propose recommendations for the development of a conservation programme for the white-spotted wedgefish and other members of the Rhinidae family in the Philippines.
+
+
+**1. Question 1	What are methods to better understand the impact of tourism on the ocean?**
+
+**2. Question 2	How can marine tourism contribute to biodiversity and coral reef health?**
+
+**3. Question 3	What is needed to improve protection of marine life from the negative impacts of ocean tourism?**
+
+**4. Question 4	What incentives might help to convince stakeholders in tourism to use more sustainable methods?**
+
+**5. Question 5	"How can we make tourists more aware of their impact on the ocean?**
