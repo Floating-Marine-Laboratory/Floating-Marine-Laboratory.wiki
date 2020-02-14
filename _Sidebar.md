@@ -1,5 +1,7 @@
-1. Research
-2. Small Scale Designs (individual, remotely)
-3. Medium Scale Model (in-group, in-person)
-4. Large Scale Prototype (all, on-site)
-5. Video and Conclusion
+# Table of Contents
+1. [Methodology](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Methodology)
+2. [Background Research](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Background-Research)
+3. Initial Designs (individuals)
+4. Models (by group)
+5. Prototype (all)
+6. Conclusions
