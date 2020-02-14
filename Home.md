@@ -39,10 +39,10 @@ As much as possible we will use measurable criteria from the industry, and frequ
 ## Medium Scale Model (in person)
 6. Mar 27, 11:00-13:00, Energy, Data. Onboard systems [Cedric, Francis]
 7. Apr 03, 11:00-13:00, Ocean data, mapping. Design Collaboration tools, Github versioning. Fusion 360 [Ken, Eddie]
-*Apr 10, Public Holiday
+* Apr 10, Public Holiday
 8. Apr 17, 11:00-13:00, NGOs 
 9. Apr 24, 11:00-13:00, 
-*May 1, Public Holiday
+* May 1, Public Holiday
 10. May 8, 11:00-13:00 - 2/3 Crit, small prototypes on the water
 
 ## Large Scale Prototype (in person, on-site)
