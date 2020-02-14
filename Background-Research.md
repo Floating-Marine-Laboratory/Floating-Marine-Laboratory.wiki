@@ -1,4 +1,7 @@
-![Mapping Stakeholders](https://docs.google.com/drawings/d/e/2PACX-1vQYJTc4zAc2v_2sMXINkD44cFY-tersp2pn435eAXSG1kjUgAwZBVKe-8Ag1a3AXYa-CqUXNDRooRQa/pub?w=1225&h=1200)
+# Mapping Stakeholders
+![Mapping Stakeholders](https://docs.google.com/drawings/d/e/2PACX-1vQYJTc4zAc2v_2sMXINkD44cFY-tersp2pn435eAXSG1kjUgAwZBVKe-8Ag1a3AXYa-CqUXNDRooRQa/pub?w=1225&h=1200) 
+
+[Link to source image - editable](https://docs.google.com/drawings/d/1IexWN-p4JW50I8DMZMkxlT56xevfJIrMG4Cgwk2wzMw/edit?usp=sharing)
 
 # Areas of interest and groups
 1. [Urban Waterfront](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/City-Waterfront): Ceci, Oswin, James
