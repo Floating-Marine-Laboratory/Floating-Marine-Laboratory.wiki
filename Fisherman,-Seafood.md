@@ -153,3 +153,12 @@ The offshore condition would be better than coastal: stable PH and temperature, 
 Perhaps the Japanese offshore aquaculture has fixed the problem of huge expense already?
 
 
+## 3. Shannon Lim , OnHand Agrarian 
+
+Shannon Lim built an aquatic farm called OnHand Agrarian in 2011. He wants to make seafood cheaper and more sustainable with back-to-basics science, without disrupting the marine ecosystem. He designed a closed-loop zero-waste farming system which recycles waste from one organism as food for another. This also is a way of farming without fertilizers.
+
+Shannon started rearing about 2,000 fish in his backyard using this closed-loop system. Now, he operates a seafood farm located on near-shore of Singapore. The floating farm are powered by 30 solar panels.
+
+Zero-waste and zero-fertilizer are two important points for aquaculture in open ocean. It means that this closed-loop aquaculture does not pollute the ocean. Therefore, we learned more details information about shannon’s farm through text interview. In his closed system, he feed the fish waste to prawns, sea cucumbers, sea urchins and mussels. The wastes of fish and shellfish at upper layer become the natural nutrients for the bottom seaweed. As the result, seaweeds grow very fast. Shannon thinks this closed farming system has many positive effects for local water field, such as provide extra food to the organisms around the farm, and provide extra habitat for sessile organisms like starfish and coral. Shannon has much experience about fish density for farming. Normally, in open ponds on land 4kg/m3; In open ocean 10kg/m3. And his IMTRAS system is capable of handling 37kg/m3 with supplemental aeration.
+
+
