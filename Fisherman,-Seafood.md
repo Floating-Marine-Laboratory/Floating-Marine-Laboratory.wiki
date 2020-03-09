@@ -31,7 +31,20 @@ Aquaculture is one of the fastest growing forms of food production in the world 
 2. oral delivery of vaccines: Instead of injection, oral delivery is a more efficient way for aquatic species to prevent disease.
 3. aquaculture sustainability: recirculating aquaculture systems to combine fish farming with other aquaculture techniques to create self-sufficient ecosystems
 4. Fish meal replacement: traditional fish meal supplies aren't likely to keep up with demand. Plant-based solutions and Algae feed are  interesting and developing options.
-5. Blockchain in aquaculture: it could change the entire infrastructure of the fishery supply chain, adding the transparency and accountability necessary for sustainable practices.[https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f](https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f)
+5. Blockchain in aquaculture: it could change the entire infrastructure of the fishery supply chain, adding the transparency and accountability necessary for sustainable practices.
+[https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f](https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f)
 
+## "Integrated Marine Aquaculture-Agriculture: Sea Farming Out Of The Sea"
+
+Type: Academic Article
+
+Aquaponics is a combination of aquaculture and agriculture. “Fish wastes are nutrients for plants, which grow with no external fertilisation. At the same time, plant roots act as natural biofilters and absorb metabolites toxic to fish from the water that returns back to aquaculture tanks.”
+“The potential for integrating aquaculture with saline agriculture, whose economic and environmental benefits could easily overcome the higher initial investment costs for land operations”
+“Plants and fish can grow under moderate salinity, which favours or both plants and animals”
+“The addition of salty water is indeed a common horticultural practice used for raising the quality of certain vegetables”
+“Nutrient concentrations and environmental variables also played important roles in productivity, since optimal nitrogen levels, temperature and pH enhanced vegetative growth and maturation in plants.”
+Appropriate salinity can benefit plant growth and maturity, which lead to increasing of productivity.
+“In the future vision of sustainability, the expansion of agriculture in dry or saline areas would be one of few options available to support world food production without destroying forests.In this scenario, aquaculture can be a key factor in achieving food/energy production goals through the simple supplement of water and nutrients from fish.”
+There is potential that the aquaponics system can extend to where land is scarce, or even to ocean. Crops’ tolerance of salt is still a challenge needed to be breakthrough.[https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf](https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf)
 
 
