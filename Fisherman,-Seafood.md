@@ -16,3 +16,22 @@ Type: News Article
 
 Open-ocean aquaculture has decided advantages over fish farms in bays and estuaries, which have caused significant environmental problems as concentrations of fish waste and sea lice foul near-shore ecosystems. The data-rich geographic information systems enable companies and regulators to make smarter decisions about where to locate fish farms, so that stronger currents and deeper waters can dilute and wash away waste and pollution. Offshore projects are also less likely to provoke opposition from shoreline property owners. In addition, mainstream conservation groups are saying that locating well-run operations out in the ocean could produce sustainable food and protect wild stocks from overfishing. [https://e360.yale.edu/features/can-deepwater-aquaculture-avoid-the-pitfalls-of-coastal-fish-farms](https://e360.yale.edu/features/can-deepwater-aquaculture-avoid-the-pitfalls-of-coastal-fish-farms)
 
+## "Ha Long Bay clean-up could force floating fishing village inland"
+
+Type: News Article
+
+The pollution brought by tourism is killing the local floating fishing village, causing heavy pressure on their fish farming. Government plans to move their residence away and take more steps to heal the environment and bring the village back. [https://www.theguardian.com/environment/2012/nov/14/ha-long-bay-fishing-pollution](https://www.theguardian.com/environment/2012/nov/14/ha-long-bay-fishing-pollution)
+
+## "5 Innovations In Aquaculture Worth Catching On To Now"
+
+Type: News Article
+
+Aquaculture is one of the fastest growing forms of food production in the world and the fastest growing sector in the livestock industry.Yet there are many areas in this industry that are in dire need of innovation.
+1. Disease prevention: Aquaculture has less choice than the terrestrial food animal farmers and will easily harm the environment and put pressure on aquatic species
+2. oral delivery of vaccines: Instead of injection, oral delivery is a more efficient way for aquatic species to prevent disease.
+3. aquaculture sustainability: recirculating aquaculture systems to combine fish farming with other aquaculture techniques to create self-sufficient ecosystems
+4. Fish meal replacement: traditional fish meal supplies aren't likely to keep up with demand. Plant-based solutions and Algae feed are  interesting and developing options.
+5. Blockchain in aquaculture: it could change the entire infrastructure of the fishery supply chain, adding the transparency and accountability necessary for sustainable practices.[https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f](https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f)
+
+
+
