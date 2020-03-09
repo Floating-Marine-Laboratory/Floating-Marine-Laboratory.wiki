@@ -38,13 +38,14 @@ Aquaculture is one of the fastest growing forms of food production in the world 
 
 Type: Academic Article
 
-Aquaponics is a combination of aquaculture and agriculture. “Fish wastes are nutrients for plants, which grow with no external fertilisation. At the same time, plant roots act as natural biofilters and absorb metabolites toxic to fish from the water that returns back to aquaculture tanks.”
-“The potential for integrating aquaculture with saline agriculture, whose economic and environmental benefits could easily overcome the higher initial investment costs for land operations”
-“Plants and fish can grow under moderate salinity, which favours or both plants and animals”
-“The addition of salty water is indeed a common horticultural practice used for raising the quality of certain vegetables”
-“Nutrient concentrations and environmental variables also played important roles in productivity, since optimal nitrogen levels, temperature and pH enhanced vegetative growth and maturation in plants.”
-Appropriate salinity can benefit plant growth and maturity, which lead to increasing of productivity.
-“In the future vision of sustainability, the expansion of agriculture in dry or saline areas would be one of few options available to support world food production without destroying forests.In this scenario, aquaculture can be a key factor in achieving food/energy production goals through the simple supplement of water and nutrients from fish.”
-There is potential that the aquaponics system can extend to where land is scarce, or even to ocean. Crops’ tolerance of salt is still a challenge needed to be breakthrough.[https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf](https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf)
+Aquaponics is a combination of aquaculture and agriculture.
+*  “Fish wastes are nutrients for plants, which grow with no external fertilisation. At the same time, plant roots act as natural biofilters and absorb metabolites toxic to fish from the water that returns back to aquaculture tanks.”
+* “The potential for integrating aquaculture with saline agriculture, whose economic and environmental benefits could easily overcome the higher initial investment costs for land operations”
+* “Plants and fish can grow under moderate salinity, which favours or both plants and animals”
+* “The addition of salty water is indeed a common horticultural practice used for raising the quality of certain vegetables”
+* “Nutrient concentrations and environmental variables also played important roles in productivity, since optimal nitrogen levels, temperature and pH enhanced vegetative growth and maturation in plants.”
+* Appropriate salinity can benefit plant growth and maturity, which lead to increasing of productivity.
+* “In the future vision of sustainability, the expansion of agriculture in dry or saline areas would be one of few options available to support world food production without destroying forests.In this scenario, aquaculture can be a key factor in achieving food/energy production goals through the simple supplement of water and nutrients from fish.”
+* There is potential that the aquaponics system can extend to where land is scarce, or even to ocean. Crops’ tolerance of salt is still a challenge needed to be breakthrough.[https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf](https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf)
 
 
