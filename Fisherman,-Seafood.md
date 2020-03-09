@@ -124,9 +124,12 @@ Few years ago, they explored an idea of floating solar + aquaponics farm on the 
 3. Cost- the investment would be huge. Maintenance also costs.
 
 
-## 2. Ray Lok, Evergreens Republic
 
-Prof Russel is a researcher in the Faculty of Science, University of Hong Kong. He focuses on marine ecology, ocean warming and sustainable aquaculture. What he suggests is environmentally sustainable option into aquaculture.
+## 2. Bayden Rusell, HKU
+
+[https://www.youtube.com/watch?v=ca51WhO_v9I](https://www.youtube.com/watch?v=ca51WhO_v9I)
+
+Prof Russel is a researcher in the Faculty of Science, University of Hong Kong. He focuses on marine ecology, ocean warming, and sustainable aquaculture. What he suggests is environmentally sustainable option into aquaculture.
 There are two kinds of creature can be involved in the aquaculture system.
 
 The first one is oyster. It could be used as bio-filtration of aquaculture waste. They eat whatever particles they like to eat (food waste, fish waste or fallen plants) to clean up the water.
