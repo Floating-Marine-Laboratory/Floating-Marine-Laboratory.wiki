@@ -99,8 +99,9 @@ Five R’ s for aquaculture producers looking to reduce plastic waste:
 # **Interview**
 
 ## 1. Ray Lok, Evergreens Republic
-
+[![Alt text](https://i9.ytimg.com/vi/05Vzllg41tY/mq3.jpg?sqp=CJOimfMF&rs=AOn4CLCVkBXwx-6sOh2GdCsPtMhevlBrQw)](https://www.youtube.com/watch?v=05Vzllg41tY)
 [Evergreens Republic Website](http://www.evergreensrepublic.com/en/)
+
 Ray Lok is the founder and CEO of Evergreens Republic and Full Nature Farms. His company has been engaged in aquaponic business in Hong Kong for seven years. We deeply admire his decision on exploring a completely new area in Hong Kong that combines aquaculture and agriculture. Therefore, we wish to get inspiration from their rich knowledge of aquaponics, as well as marketing and locally applicable technologies.
 
 There was no similar business in Hong Kong before. Also, foreign technical data were not suitable for application in Hong Kong. Therefore, Ray's company needed constant experiments at the beginning. They finally chose to run an aquaponics system in a fully indoor place. As the technology matures, the current operation is good, and the harvest is more efficient and heavier than traditional farming, which makes their farm got USDA organic certified. 
