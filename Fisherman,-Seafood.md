@@ -2,10 +2,8 @@ Author: Zhengyu，CheongKit, Houzhe
 
 # **Background Research**
 
-***
 ## "The fundamentals of fish to fork"
 
-***
 Type: News Article
 
 Restaurants can be invested in being sustainable. The oyster shells used to be catered off to the local landfill(in Maine). An oyster-shell recycling program was held for the restaurant in New Hampshire 
