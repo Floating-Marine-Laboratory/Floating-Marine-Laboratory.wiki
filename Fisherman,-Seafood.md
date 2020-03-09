@@ -96,3 +96,23 @@ Five R’ s for aquaculture producers looking to reduce plastic waste:
 [https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/](https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/)
 
 # **Interview**
+## 1. Ray Lok
+
+Ray Lok is the founder and CEO of Evergreens Republic and Full Nature Farms. His company has been engaged in aquaponic business in Hong Kong for seven years. We deeply admire his decision on exploring a completely new area in Hong Kong that combines aquaculture and agriculture. Therefore, we wish to get inspiration from their rich knowledge of aquaponics, as well as marketing and locally applicable technologies.
+
+There was no similar business in Hong Kong before. Also, foreign technical data were not suitable for application in Hong Kong. Therefore, Ray's company needed constant experiments at the beginning. They finally chose to run an aquaponics system in a fully indoor place. As the technology matures, the current operation is good, and the harvest is more efficient and heavier than traditional farming, which makes their farm got USDA organic certified. 
+
+They use filters to isolate sludge and fish waste, after that, they use bioreactor to break down solid waste to liquid fertilizer and inject back to the system again. In their system, the ratio of fish to vegetables is about 1: 20, depending on the species.
+
+The electricity is their major concern. They use led lights and vertical farming for veges to grow. It’s consistent and cost per plant is lower than the greenhouse. 
+
+Ray noticed the increasing seawater’ s temperature that is going to be a major food chain issue in the coming years. Warmer seawater and contamination would cause a drop of fish in the sea. But it’s risky for them to do fish farming in the sea right now. They prefer fish farming on land in the coming years.
+
+Few years ago, they explored an idea of floating solar + aquaponics farm on the sea. Unfortunately, they failed to complete it because of the restriction of Hong Kong’s regulations. But the technology for doing it is fine. Ray pointed out the major concerns if we run a system at sea:
+
+1. Power - The aquaponic system uses little water but a lot of electricity. An efficient solar system is needed.
+
+2. Salt- Seawater desalination devices are needed. Rusting is another concern.
+
+3. Cost- the investment would be huge. Maintenance also costs.
+
