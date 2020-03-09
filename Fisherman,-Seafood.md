@@ -54,3 +54,22 @@ Aquaponics is a combination of aquaculture and agriculture.
 Type: Academic Article
 
 In 2004, countries in the Asia and the Pacific region accounted for 91.5 percent of the production quantity and 80.5 percent of the value. Of the world total, China is reported to account for 69.6 percent of the total quantity and 51.2 percent of the total value of aquaculture production. In terms of food fish supply, the aquaculture sector in the world excluding China produced about 15 million tonnes of farmed aquatic products in 2004, compared with about 54 million tonnes from capture fisheries destined for direct human consumption. Corresponding figures reported for China were about 31 million tonnes from aquaculture and 6 million tonnes from capture fisheries – a powerful indication of the dominance of aquaculture in China.[https://thefishsite.com/articles/aquaculture-production](https://thefishsite.com/articles/aquaculture-production)
+
+## "Aquaculture Production and Biodiversity Conservation"
+
+Type: Academic Article
+
+Aquaculture innovation produces a higher capital return to the farmer than traditional farming practices do, and such innovation can also be a natural way of managing aquaculture production to become more sustainable. It will most likely remain the most rapidly growing food production system, especially in developing countries. However, pollution of local waters that supply aquaculture systems threatens aquaculture itself as well as biodiversity. Obviously, poor water quality stimulates poor fish growth and production, and discharge waters from one facility often serve as supply waters for downstream culture facilities. When intensive culture was first expanded, pollution problems were common.[https://academic.oup.com/bioscience/article/59/1/27/306930](https://academic.oup.com/bioscience/article/59/1/27/306930)
+
+## "Aquaculture industry moves to tackle plastic pollution in oceans"
+
+Type: Academic Article
+
+Five R’s for aquaculture producers looking to reduce plastic waste:
+* Reduce: this includes reducing plastic abrasion or equipment failure by using the most appropriate materials, and reducing the risks from unforeseen events by developing stringent risk assessments and contingency plans.
+* Re-use: the paper suggests that cheap single-use equipment can be both environmentally and economically more expensive than higher-specification alternatives.
+* Recycle: engaging with equipment suppliers to ensure as much recycled material as possible is used.
+* Recover: this can include simple operations such as regular litter collection as well as more advanced procedures, such as the use of tracking devices on key equipment that is at risk of being lost.
+* Refuse: the paper recommends avoiding the use of equipment that is difficult to recycle, for example mixed-plastics materials.
+[https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/](https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/)
+
