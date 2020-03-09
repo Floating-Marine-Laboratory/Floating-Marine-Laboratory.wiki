@@ -24,7 +24,9 @@ The shells contributed to restoring historical oyster reefs.
 
 Type: News Article
 
-Open-ocean aquaculture has decided advantages over fish farms in bays and estuaries, which have caused significant environmental problems as concentrations of fish waste and sea lice foul near-shore ecosystems. The data-rich geographic information systems enable companies and regulators to make smarter decisions about where to locate fish farms so that stronger currents and deeper waters can dilute and wash away waste and pollution. Offshore projects are also less likely to provoke opposition from shoreline property owners. In addition, mainstream conservation groups are saying that locating well-run operations out in the ocean could produce sustainable food and protect wild stocks from overfishing. [https://e360.yale.edu/features/can-deepwater-aquaculture-avoid-the-pitfalls-of-coastal-fish-farms](https://e360.yale.edu/features/can-deepwater-aquaculture-avoid-the-pitfalls-of-coastal-fish-farms)
+Open-ocean aquaculture has decided advantages over fish farms in bays and estuaries, which have caused significant environmental problems as concentrations of fish waste and sea lice foul near-shore ecosystems. The data-rich geographic information systems enable companies and regulators to make smarter decisions about where to locate fish farms so that stronger currents and deeper waters can dilute and wash away waste and pollution. Offshore projects are also less likely to provoke opposition from shoreline property owners. In addition, mainstream conservation groups are saying that locating well-run operations out in the ocean could produce sustainable food and protect wild stocks from overfishing. 
+
+[https://e360.yale.edu/features/can-deepwater-aquaculture-avoid-the-pitfalls-of-coastal-fish-farms](https://e360.yale.edu/features/can-deepwater-aquaculture-avoid-the-pitfalls-of-coastal-fish-farms)
 
 ## "Ha Long Bay clean-up could force floating fishing village inland"
 
@@ -42,9 +44,8 @@ Aquaculture is one of the fastest-growing forms of food production in the world 
 3. aquaculture sustainability: recirculating aquaculture systems to combine fish farming with other aquaculture techniques to create self-sufficient ecosystems
 4. Fish meal replacement: traditional fish meal supplies aren't likely to keep up with demand. Plant-based solutions and Algae feed are interesting and developing options.
 5. Blockchain in aquaculture: it could change the entire infrastructure of the fishery supply chain, adding the transparency and accountability necessary for sustainable practices.
-[https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f]
 
-(https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f)
+[https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f](https://www.forbes.com/sites/michaelhelmstetter/2019/05/29/5-innovations-in-aquaculture-worth-catching-on-to-now/#736c27c2431f)
 
 ## "Integrated Marine Aquaculture-Agriculture: Sea Farming Out Of The Sea"
 
@@ -58,26 +59,26 @@ Aquaponics is a combination of aquaculture and agriculture.
 * “Nutrient concentrations and environmental variables also played important roles in productivity, since optimal nitrogen levels, temperature, and pH enhanced vegetative growth and maturation in plants.”
 * Appropriate salinity can benefit plant growth and maturity, which leads to an increase in productivity.
 * “In the future vision of sustainability, the expansion of agriculture in dry or saline areas would be one of few options available to support world food production without destroying forests. In this scenario, aquaculture can be a key factor in achieving food/energy production goals through the simple supplement of water and nutrients from fish.”
-* There is potential that the aquaponics system can extend to where land is scarce, or even to the ocean. Crops’ tolerance of salt is still a challenge needed to be breakthrough. [https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf]
+* There is potential that the aquaponics system can extend to where land is scarce, or even to the ocean. Crops’ tolerance of salt is still a challenge needed to be breakthrough. 
 
-(https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf)
+[https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf](https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf)
 
 
 ## "Aquaculture production"
 
 Type: Academic Article
 
-In 2004, countries in Asia and the Pacific region accounted for 91.5 percent of the production quantity and 80.5 percent of the value. Of the world's total, China is reported to account for 69.6 percent of the total quantity and 51.2 percent of the total value of aquaculture production. In terms of food fish supply, the aquaculture sector in the world excluding China produced about 15 million tonnes of farmed aquatic products in 2004, compared with about 54 million tonnes from capture fisheries destined for direct human consumption. Corresponding figures reported for China were about 31 million tonnes from aquaculture and 6 million tonnes from capture fisheries – a powerful indication of the dominance of aquaculture in China.[https://thefishsite.com/articles/aquaculture-production]
+In 2004, countries in Asia and the Pacific region accounted for 91.5 percent of the production quantity and 80.5 percent of the value. Of the world's total, China is reported to account for 69.6 percent of the total quantity and 51.2 percent of the total value of aquaculture production. In terms of food fish supply, the aquaculture sector in the world excluding China produced about 15 million tonnes of farmed aquatic products in 2004, compared with about 54 million tonnes from capture fisheries destined for direct human consumption. Corresponding figures reported for China were about 31 million tonnes from aquaculture and 6 million tonnes from capture fisheries – a powerful indication of the dominance of aquaculture in China.
 
-(https://thefishsite.com/articles/aquaculture-production)
+[https://thefishsite.com/articles/aquaculture-production](https://thefishsite.com/articles/aquaculture-production)
 
 ## "Aquaculture Production and Biodiversity Conservation"
 
 Type: Academic Article
 
-Aquaculture innovation produces a higher capital return to the farmer than traditional farming practices do, and such innovation can also be a natural way of managing aquaculture production to become more sustainable. It will most likely remain the most rapidly growing food production system, especially in developing countries. However, pollution of local waters that supply aquaculture systems threatens aquaculture itself as well as biodiversity. Obviously, poor water quality stimulates poor fish growth and production, and discharge waters from one facility often serve as supply waters for downstream culture facilities. When intensive culture was first expanded, pollution problems were common.[https://academic.oup.com/bioscience/article/59/1/27/306930]
+Aquaculture innovation produces a higher capital return to the farmer than traditional farming practices do, and such innovation can also be a natural way of managing aquaculture production to become more sustainable. It will most likely remain the most rapidly growing food production system, especially in developing countries. However, pollution of local waters that supply aquaculture systems threatens aquaculture itself as well as biodiversity. Obviously, poor water quality stimulates poor fish growth and production, and discharge waters from one facility often serve as supply waters for downstream culture facilities. When intensive culture was first expanded, pollution problems were common.
 
-(https://academic.oup.com/bioscience/article/59/1/27/306930)
+[https://academic.oup.com/bioscience/article/59/1/27/306930](https://academic.oup.com/bioscience/article/59/1/27/306930)
 
 ## "Aquaculture industry moves to tackle plastic pollution in oceans"
 
@@ -89,6 +90,5 @@ Five R’ s for aquaculture producers looking to reduce plastic waste:
 * Recycle: engaging with equipment suppliers to ensure as much recycled material as possible is used.
 * Recover: this can include simple operations such as regular litter collection as well as more advanced procedures, such as the use of tracking devices on key equipment that is at risk of being lost.
 * Refuse: the paper recommends avoiding the use of equipment that is difficult to recycle, for example, mixed-plastics materials.
-[https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/]
 
-(https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/)
+[https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/](https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/)
