@@ -101,6 +101,8 @@ Five R’ s for aquaculture producers looking to reduce plastic waste:
 ## 1. Ray Lok, Evergreens Republic
 [![Alt text](https://i9.ytimg.com/vi/05Vzllg41tY/mq3.jpg?sqp=CJOimfMF&rs=AOn4CLCVkBXwx-6sOh2GdCsPtMhevlBrQw)](https://www.youtube.com/watch?v=05Vzllg41tY)
 
+[https://www.youtube.com/watch?v=05Vzllg41tY](https://www.youtube.com/watch?v=05Vzllg41tY)
+
 [Evergreens Republic Website](http://www.evergreensrepublic.com/en/)
 
 Ray Lok is the founder and CEO of Evergreens Republic and Full Nature Farms. His company has been engaged in aquaponic business in Hong Kong for seven years. We deeply admire his decision on exploring a completely new area in Hong Kong that combines aquaculture and agriculture. Therefore, we wish to get inspiration from their rich knowledge of aquaponics, as well as marketing and locally applicable technologies.
@@ -120,4 +122,31 @@ Few years ago, they explored an idea of floating solar + aquaponics farm on the 
 2. Salt- Seawater desalination devices are needed. Rusting is another concern.
 
 3. Cost- the investment would be huge. Maintenance also costs.
+
+
+## 2. Ray Lok, Evergreens Republic
+
+Prof Russel is a researcher in the Faculty of Science, University of Hong Kong. He focuses on marine ecology, ocean warming and sustainable aquaculture. What he suggests is environmentally sustainable option into aquaculture.
+There are two kinds of creature can be involved in the aquaculture system.
+
+The first one is oyster. It could be used as bio-filtration of aquaculture waste. They eat whatever particles they like to eat (food waste, fish waste or fallen plants) to clean up the water.
+
+Another one is Algae. They use nutrition in water such as nitrogen to grow. They grow really fast and the technique of planting algae on a floating farm is very advanced now. Like in hong kong, the suitable algae could be Sargassum, which grows fast in winter and die in summer.
+
+Integrated multi-trophic aquaculture is difficult to work when it is in a large scale. But it deserves to work on and it’s maybe the future of aquaculture.
+
+Europe/Australia land-based system: abalone+seaweed+gastropod.  Raceway sloped downhill- water is pumped up to the top. Flows over the abalone and then over the algae down to the gastropods.
+
+He provided us some examples of the existing systems working in other places and indicated that the sustainable system depends on the ecosystem the system based in. (species) The implementation of the offshore system depends on how deep the system is:
+
+5 to 10 meter.  Floating raft. Algae hanging from the sides. Oyster/ mussels on the bottom. 
+
+30 meters of water. Multi-level floating system: fish on the top. Baskets of oysters floating underneath.
+
+A Robust structure is needed to withstand the bigger waves and storms. (What fish farmer currently do when typhoon comes towards HK: pull their anchors up and move the farm to another bay that would be protected.)
+
+The offshore condition would be better than coastal: stable PH and temperature, less pollution. But warm water in South China Sea is still a problem. we must consider the species which can live there. 
+
+Perhaps the Japanese offshore aquaculture has fixed the problem of huge expense already?
+
 
