@@ -32,7 +32,9 @@ Open-ocean aquaculture has decided advantages over fish farms in bays and estuar
 
 Type: News Article
 
-The pollution brought by tourism is killing the local floating fishing village, causing heavy pressure on their fish farming. Government plans to move its residence away and take more steps to heal the environment and bring the village back. [https://www.theguardian.com/environment/2012/nov/14/ha-long-bay-fishing-pollution](https://www.theguardian.com/environment/2012/nov/14/ha-long-bay-fishing-pollution)
+The pollution brought by tourism is killing the local floating fishing village, causing heavy pressure on their fish farming. Government plans to move its residence away and take more steps to heal the environment and bring the village back. 
+
+[https://www.theguardian.com/environment/2012/nov/14/ha-long-bay-fishing-pollution](https://www.theguardian.com/environment/2012/nov/14/ha-long-bay-fishing-pollution)
 
 ## "5 Innovations In Aquaculture Worth Catching On To Now"
 
