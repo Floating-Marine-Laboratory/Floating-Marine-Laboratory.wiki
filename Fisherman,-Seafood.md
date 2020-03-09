@@ -49,3 +49,8 @@ Aquaponics is a combination of aquaculture and agriculture.
 * There is potential that the aquaponics system can extend to where land is scarce, or even to ocean. Crops’ tolerance of salt is still a challenge needed to be breakthrough.[https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf](https://my-rivendell.com/wp-content/uploads/2018/04/Marine-Aquaponics-University-of-Tuscia-Edoardo-Pantanella.pdf)
 
 
+## "Aquaculture production"
+
+Type: Academic Article
+
+In 2004, countries in the Asia and the Pacific region accounted for 91.5 percent of the production quantity and 80.5 percent of the value. Of the world total, China is reported to account for 69.6 percent of the total quantity and 51.2 percent of the total value of aquaculture production. In terms of food fish supply, the aquaculture sector in the world excluding China produced about 15 million tonnes of farmed aquatic products in 2004, compared with about 54 million tonnes from capture fisheries destined for direct human consumption. Corresponding figures reported for China were about 31 million tonnes from aquaculture and 6 million tonnes from capture fisheries – a powerful indication of the dominance of aquaculture in China.[https://thefishsite.com/articles/aquaculture-production](https://thefishsite.com/articles/aquaculture-production)
