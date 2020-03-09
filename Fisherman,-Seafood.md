@@ -94,3 +94,5 @@ Five R’ s for aquaculture producers looking to reduce plastic waste:
 * Refuse: the paper recommends avoiding the use of equipment that is difficult to recycle, for example, mixed-plastics materials.
 
 [https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/](https://seawestnews.com/aquaculture-industry-moves-to-tackle-plastic-pollution-in-oceans/)
+
+# **Interview**
