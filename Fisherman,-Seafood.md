@@ -2,6 +2,12 @@ Author: Zhengyu，CheongKit, Houzhe
 
 # **Background Research**
 
+## "What is Aquaculture?"
+
+Type: News Article
+
+Aquaculture is the process of rearing, breading and harvesting of aquatic species, both animals and plants, in controlled aquatic environments like the oceans, lakes, rivers, ponds and streams.It can be divided to Mariculture, fish farming, alga_culture and intergrated multitrophic aquaculture. It can provide us with different food and fuel resource, reduce the fishing pressure on wild stock and protect the biodiversity.[https://www.conserve-energy-future.com/aquaculture-types-benefits-importance.php](https://www.conserve-energy-future.com/aquaculture-types-benefits-importance.php)
+
 ## "The fundamentals of fish to fork"
 
 Type: News Article
