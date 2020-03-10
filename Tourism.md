@@ -126,4 +126,5 @@ Nauti-Craft Pty Ltd is a research and development company focused on the design 
 
 This patented technology separates the vessel's hulls from the deck and superstructure via a 'passive reactive' interlinked hydraulic system which provides increased levels of ride comfort, control and stability. Whole body vibration (WBV) is reduced by up to 75% providing unparalleled levels of shock mitigation.
 
+https://youtu.be/kCgVumRpLro
 https://www.youtube.com/watch?v=kCgVumRpLro&feature=youtu.be
