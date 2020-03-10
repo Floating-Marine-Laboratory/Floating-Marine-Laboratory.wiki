@@ -136,11 +136,14 @@ Prof Russel is a researcher at School of Biological Sciences,the Faculty of Scie
 There are two kinds of creature can be involved in aquaculture system.
 
 **Oyster** : It could be used as bio-filtration of the aquaculture waste. They eat whatever particles they like to eat (food waste, fish waste or fallen plants) to clean up the water.
+
 **Algae** : They use nutrition in water such as nitrogen to grow. They grow really fast and the technique of planting algae on a floating farm is very advanced now. Like in hong kong, the suitable algae could be Sargassum, which grow fast in winter and die in summer.
 
 ### Things to consider when designing an offshore floating farm.
 The offshore condition could be better than coastal with stable PH, temperature and less pollution. But warm water in South China Sea is a still a problem. we must consider the species which can live there. 
+
 **Dept** : The implementation of offshore system depends on how deep the system is. When it’s 5 to 10 meter deep, a floating raft would be a good choice, with algae hanging at the sides and oyster or mussels at the bottom. When it’s 30 meter deep, a multi-level floating system would be better, with fish on the top and baskets of oyster floating underneath.
+
 **Structure** : Robust structure is needed to withstand the bigger waves and storms. HK fish farmer usually pull their anchors up and move their farm to another protected bay when typhoon comes. But when it’s offshore, it’s impossible to move to the safe place quickly.
  
 
