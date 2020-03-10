@@ -1,4 +1,5 @@
-# Initial Prototype Tourism 
-**Author Max Kaufmann
+**Author Max Kaufmann**
 
-Inspired by the technology developed by Nauti-Craft
+# Initial Design Tourism 
+
+Inspired by the suspension technology by Nauti-Craft (https://youtu.be/kCgVumRpLro) I developed an initial design with a main space which should be stabilized through four independently and hydraulicly controlled floating bodies. 
