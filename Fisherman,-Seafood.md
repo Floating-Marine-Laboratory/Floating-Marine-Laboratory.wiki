@@ -138,20 +138,12 @@ There are two kinds of creature can be involved in aquaculture system.
 **Oyster** : It could be used as bio-filtration of the aquaculture waste. They eat whatever particles they like to eat (food waste, fish waste or fallen plants) to clean up the water.
 **Algae** : They use nutrition in water such as nitrogen to grow. They grow really fast and the technique of planting algae on a floating farm is very advanced now. Like in hong kong, the suitable algae could be Sargassum, which grow fast in winter and die in summer.
 
+### Things to consider when designing an offshore floating farm.
+The offshore condition could be better than coastal with stable PH, temperature and less pollution. But warm water in South China Sea is a still a problem. we must consider the species which can live there. 
+**Dept** : The implementation of offshore system depends on how deep the system is. When it’s 5 to 10 meter deep, a floating raft would be a good choice, with algae hanging at the sides and oyster or mussels at the bottom. When it’s 30 meter deep, a multi-level floating system would be better, with fish on the top and baskets of oyster floating underneath.
+**Structure** : Robust structure is needed to withstand the bigger waves and storms. HK fish farmer usually pull their anchors up and move their farm to another protected bay when typhoon comes. But when it’s offshore, it’s impossible to move to the safe place quickly.
+ 
 
-Europe/Australia land-based system: abalone+seaweed+gastropod.  Raceway sloped downhill- water is pumped up to the top. Flows over the abalone and then over the algae down to the gastropods.
-
-He provided us some examples of the existing systems working in other places and indicated that the sustainable system depends on the ecosystem the system based in. (species) The implementation of the offshore system depends on how deep the system is:
-
-5 to 10 meter.  Floating raft. Algae hanging from the sides. Oyster/ mussels on the bottom. 
-
-30 meters of water. Multi-level floating system: fish on the top. Baskets of oysters floating underneath.
-
-A Robust structure is needed to withstand the bigger waves and storms. (What fish farmer currently do when typhoon comes towards HK: pull their anchors up and move the farm to another bay that would be protected.)
-
-The offshore condition would be better than coastal: stable PH and temperature, less pollution. But warm water in South China Sea is still a problem. we must consider the species which can live there. 
-
-Perhaps the Japanese offshore aquaculture has fixed the problem of huge expense already?
 
 
 ## 3. Shannon Lim , OnHand Agrarian 
