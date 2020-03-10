@@ -71,11 +71,15 @@ Using this baseline information, we will engage local communities in dialogue an
 
 Dr. Mia Bennett is a geographer, who is currently teaching at the University of Hong Kong. One of her courses focuses on globalization and tourism. 
 
+
 **1. Question 1	What are methods to better understand the impact of tourism on the ocean?**
+
 Not being an expert in this area, I don’t know what the big gaps are in terms of understanding the
 impact of tourism on the ocean, nor do I know what the main methods are to assess this.
 
+
 **2. Question 2	How can marine tourism contribute to biodiversity and coral reef health?**
+
 I suppose if tourists going on coral reef snorkeling and scuba dive experiences were asked to pay a
 tax or levy that went to helping protect coral reefs, that could be one way they could contribute.
 However, generally I think any visits to coral reefs by tourists are probably overall going to have a
@@ -83,13 +87,16 @@ negative impact, especially since so many locations are already visited by touri
 level.
 
 **3. Question 3	What is needed to improve protection of marine life from the negative impacts of ocean tourism?**
+
 More protections are likely needed that relate to both public and private efforts to protect the
 world’s oceans. In the public sphere, Marine Protected Areas are one way to help enhance marine
 ecosystems. In the private sphere, stricter guidelines and regulations for tourism operators could be
 put in place, but these depend on the strength of the national government and its enforcement
 ability. This will vary dramatically between, say, places like Australia and places like Indonesia.
 
+
 **4. Question 4	What incentives might help to convince stakeholders in tourism to use more sustainable methods?**
+
 If locations already experiencing overtourism decided to levy a tax on visitors, that could encourage
 them to visit other destinations instead. Generally I think deterrence measures probably need to be
 considered to prevent further overtourism from occurring. Yet many places are not willing to shut off
@@ -97,7 +104,9 @@ flows of tourism in order to improve the environment. One example, however, of a
 decide suddenly to shut off tourism flows allegedly in order to restore the health of the marine
 environment was Boracay in the Philippines, which the president “closed” for six months.
 
+
 **5. Question 5	"How can we make tourists more aware of their impact on the ocean?**
+
 Educational materials that accompany different visits to the ocean – for instance, a short lecture or
 presentation during a cruise, before a snorkel/scuba adventure, etc. could be informative. Whether
 or not people pay attention though is unclear. One thing that has been helpful in making consumers
