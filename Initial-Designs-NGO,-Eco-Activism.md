@@ -1,3 +1,3 @@
 **Authors:**
 
-#Initial Designs NGO, Eco-Activism
+## Initial Designs NGO, Eco-Activism
