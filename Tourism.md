@@ -118,3 +118,12 @@ could help tourists decide which locations are more or less environmentally sust
 be helpful.
 
 https://www.seafoodwatch.org/seafood-recommendations
+
+
+#Nauti-Craft™ Marine Suspension Technology
+
+Nauti-Craft Pty Ltd is a research and development company focused on the design and development of the Nauti-Craft™ marine suspension system.
+
+This patented technology separates the vessel's hulls from the deck and superstructure via a 'passive reactive' interlinked hydraulic system which provides increased levels of ride comfort, control and stability. Whole body vibration (WBV) is reduced by up to 75% providing unparalleled levels of shock mitigation.
+
+https://www.youtube.com/watch?v=kCgVumRpLro&feature=youtu.be
