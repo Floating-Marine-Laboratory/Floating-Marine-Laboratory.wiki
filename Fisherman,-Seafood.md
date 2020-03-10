@@ -129,14 +129,15 @@ Few years ago, they explored an idea of floating solar + aquaponics farm on the 
 
 [https://www.youtube.com/watch?v=ca51WhO_v9I](https://www.youtube.com/watch?v=ca51WhO_v9I)
 
-Prof Russel is a researcher in the Faculty of Science, University of Hong Kong. He focuses on marine ecology, ocean warming, and sustainable aquaculture. What he suggests is environmentally sustainable option into aquaculture.
-There are two kinds of creature can be involved in the aquaculture system.
+**Who is Prof. Bayden Russell**
+Prof Russel is a researcher at School of Biological Sciences,the Faculty of Science, University of Hong Kong. His current research focuses on Effects of climate change on subtidal invertebrates,Thermal adaptation of sea urchins, Multi-generational adaptation to ocean warming and acidification, Oyster reef restoration in China, Sustainable development of aquaculture, Integrated multi-trophic aquaculture. What he suggests us is environmentally sustainable options into aquaculture.
 
-The first one is oyster. It could be used as bio-filtration of aquaculture waste. They eat whatever particles they like to eat (food waste, fish waste or fallen plants) to clean up the water.
+**What species could be involved to make aquaculture more sustainable.**
+There are two kinds of creature can be involved in aquaculture system.
 
-Another one is Algae. They use nutrition in water such as nitrogen to grow. They grow really fast and the technique of planting algae on a floating farm is very advanced now. Like in hong kong, the suitable algae could be Sargassum, which grows fast in winter and die in summer.
+**Oyster** : It could be used as bio-filtration of the aquaculture waste. They eat whatever particles they like to eat (food waste, fish waste or fallen plants) to clean up the water.
+**Algae** : They use nutrition in water such as nitrogen to grow. They grow really fast and the technique of planting algae on a floating farm is very advanced now. Like in hong kong, the suitable algae could be Sargassum, which grow fast in winter and die in summer.
 
-Integrated multi-trophic aquaculture is difficult to work when it is in a large scale. But it deserves to work on and it’s maybe the future of aquaculture.
 
 Europe/Australia land-based system: abalone+seaweed+gastropod.  Raceway sloped downhill- water is pumped up to the top. Flows over the abalone and then over the algae down to the gastropods.
 
