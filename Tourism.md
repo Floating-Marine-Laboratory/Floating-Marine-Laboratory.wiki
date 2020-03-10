@@ -5,30 +5,39 @@
 Type: News Article
 
 One of the big problems is toxic sunscreen 14.000 tonnes, consisting of 82.000 different chemicals, end up in the oceans each year. A solution for that is the banning of non-biodegradable sunscreen. 40% of the 8 million metric tonnes of plastic waste that ends up in the ocean is single use plastic, which is often used by tourists (Straws, water bottles, cigarettes etc.). Nevertheless the tourism industry offers a lot of possibility for not only sustainable development, but can raise awareness of all the problems related to environmental pollution.
-"		https://www.weforum.org/agenda/2019/03/tourism-is-killing-our-oceans-heres-what-we-can-do-to-protect-them/
+"
+
+https://www.weforum.org/agenda/2019/03/tourism-is-killing-our-oceans-heres-what-we-can-do-to-protect-them/
 	
 ## In order to provide ocean front tourist resorts with uninterrupted views, developers often destroy the nature near to the coast. 
 Type: News Article
 
 Mangrove forests and coral reefs are frequently affected. The cleaned coast is then filled with infrastructure, that often imitates nature. Due to the lack of protection by e.g. coral reefs or mangrove forests those projects are often prone to erosion. "Sunscreens, 2000 chemicals from sunscreens. Biodegradable sunscreen. 
-Single use plastic is increased with tourism" https://www.seagoinggreen.org/blog/tourismimpactoceanhealth
+Single use plastic is increased with tourism" 
+
+https://www.seagoinggreen.org/blog/tourismimpactoceanhealth
 
 
 
 ## "Coral bleaching is a phenomenon caused by high water temperatures. 
 Type: News Article
 
-If the water temperature rises above 30,5°C the coral expels all algae out of is tissue and turns white. Even though the coral is not dead yet it is weak and subject to mortality. Overexposure to tourism can significantly worsen the chances of recovery. Corals often get damaged by tourists or local tour operators, fish feeding changes natural behavior and some tourists even take corals as souvenirs. Due to Thailand’s high dependency on tourism, coral reefs and diving sites often don’t get shut down, even if they should. A solution for that could be to include tour operators in the protection of marine life. https://www.bangkokpost.com/thailand/special-reports/1014133/dead-sea-tourism-adding-heat-to-bleaching-emergency
+If the water temperature rises above 30,5°C the coral expels all algae out of is tissue and turns white. Even though the coral is not dead yet it is weak and subject to mortality. Overexposure to tourism can significantly worsen the chances of recovery. Corals often get damaged by tourists or local tour operators, fish feeding changes natural behavior and some tourists even take corals as souvenirs. Due to Thailand’s high dependency on tourism, coral reefs and diving sites often don’t get shut down, even if they should. A solution for that could be to include tour operators in the protection of marine life. 
+
+https://www.bangkokpost.com/thailand/special-reports/1014133/dead-sea-tourism-adding-heat-to-bleaching-emergency
 
 ## Snorkeling and diving can endanger coral reefs
 Type: Academic paper
 
-This paper researches how marine tourism (snorkeling and diving) can endanger coral reefs. It shows the correlation of damaged corals, especially in shallow reefs, and tourist visitors. Furthermore, it researches how an advanced skill level of divers/snorkelers positively influences the rate of coral damages. It also shows that visitors are very interested in helping to sustain the coral reefs by either paying more or sticking to a given snorkel route. The paper concludes that shallow reefs should be protected from human impacts and that educated tour guides could help to do that.		https://www.sciencedirect.com/science/article/pii/S030147971100209X?via%3Dihub
+This paper researches how marine tourism (snorkeling and diving) can endanger coral reefs. It shows the correlation of damaged corals, especially in shallow reefs, and tourist visitors. Furthermore, it researches how an advanced skill level of divers/snorkelers positively influences the rate of coral damages. It also shows that visitors are very interested in helping to sustain the coral reefs by either paying more or sticking to a given snorkel route. The paper concludes that shallow reefs should be protected from human impacts and that educated tour guides could help to do that.		
+
+https://www.sciencedirect.com/science/article/pii/S030147971100209X?via%3Dihub
 
 ## Vulnerability of small islands to tourism
 Type: Academic paper
 
 This paper assesses the vulnerability of small islands to tourism, based on the example of the Gili Matra islands in Indonesia. It shows the correlation of erosion to tourist development, how extensive tourist activity can lead to a decrease of the live coral area and how a rise in development leads to more solid waste and seawater intrusion. The paper emphasizes the importance of spatial planning in order to strengthen sustainable development. The paper also shows that efforts to support live coral growth in Gili Trawangan help to significantly increase the live coral growth, despite tourist activities.
+
 https://www.sciencedirect.com/science/article/pii/S2351989415300500?via%3Dihub
 
 # Interview 1:AA Yaptinchay, Save Our Seas Foundation
@@ -58,13 +67,45 @@ We will gather baseline information about the white-spotted wedgefish in the Phi
 
 Using this baseline information, we will engage local communities in dialogue and distribute educational materials about the wedgefish, shark conservation and sustainable fishing to increase awareness about these issues. The end goal is to propose recommendations for the development of a conservation programme for the white-spotted wedgefish and other members of the Rhinidae family in the Philippines.
 
+# Interview 2 with Dr. Mia Bennett, The University of Hong Kong
+
+Dr. Mia Bennett is a geographer, who is currently teaching at the University of Hong Kong. One of her courses focuses on globalization and tourism. 
 
 **1. Question 1	What are methods to better understand the impact of tourism on the ocean?**
+Not being an expert in this area, I don’t know what the big gaps are in terms of understanding the
+impact of tourism on the ocean, nor do I know what the main methods are to assess this.
 
 **2. Question 2	How can marine tourism contribute to biodiversity and coral reef health?**
+I suppose if tourists going on coral reef snorkeling and scuba dive experiences were asked to pay a
+tax or levy that went to helping protect coral reefs, that could be one way they could contribute.
+However, generally I think any visits to coral reefs by tourists are probably overall going to have a
+negative impact, especially since so many locations are already visited by tourists at an unsustainable
+level.
 
 **3. Question 3	What is needed to improve protection of marine life from the negative impacts of ocean tourism?**
+More protections are likely needed that relate to both public and private efforts to protect the
+world’s oceans. In the public sphere, Marine Protected Areas are one way to help enhance marine
+ecosystems. In the private sphere, stricter guidelines and regulations for tourism operators could be
+put in place, but these depend on the strength of the national government and its enforcement
+ability. This will vary dramatically between, say, places like Australia and places like Indonesia.
 
 **4. Question 4	What incentives might help to convince stakeholders in tourism to use more sustainable methods?**
+If locations already experiencing overtourism decided to levy a tax on visitors, that could encourage
+them to visit other destinations instead. Generally I think deterrence measures probably need to be
+considered to prevent further overtourism from occurring. Yet many places are not willing to shut off
+flows of tourism in order to improve the environment. One example, however, of a place that did
+decide suddenly to shut off tourism flows allegedly in order to restore the health of the marine
+environment was Boracay in the Philippines, which the president “closed” for six months.
 
 **5. Question 5	"How can we make tourists more aware of their impact on the ocean?**
+Educational materials that accompany different visits to the ocean – for instance, a short lecture or
+presentation during a cruise, before a snorkel/scuba adventure, etc. could be informative. Whether
+or not people pay attention though is unclear. One thing that has been helpful in making consumers
+more aware of their impact on the ocean when they purchase seafood has been the Monterey Bay
+Aquarium’s Seafood Watch program, which has both online and print materials. In many restaurants
+serving seafood in California, for instance, you can view a small guide at the table to help you decide
+which type of seafood is the most sustainable one to consume. Some sort of equivalent guide that
+could help tourists decide which locations are more or less environmentally sustainable to visit would
+be helpful.
+
+https://www.seafoodwatch.org/seafood-recommendations
