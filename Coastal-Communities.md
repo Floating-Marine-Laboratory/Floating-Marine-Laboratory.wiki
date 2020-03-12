@@ -73,7 +73,36 @@ In Hong Kong, an integrated culture of fish with mussels Perna virdis and seawee
 However in the Asia area, the nutrition needed for most species remains unknown and there is an urgent need for research into these nutritional requirements.
 
 > Footnotes:
-Chen Zimo. Coastline to provide natural storm defense. March 18, 2019. https://www.chinadailyhk.com/articles/70/229/171/1552884789451.html?fbclid=IwAR1KqP3Hd1-fzqr30ERIBCJVC3khGdfo4mJx1yelXTxzQdYAC-10q_Bu5E8
+> Chen, Zimo. _Coastline to provide natural storm defense_. CHINADAILY. March 18, 2019. 
+> https://www.chinadailyhk.com/articles/70/229/171/1552884789451.html?fbclid=IwAR1KqP3Hd1-fzqr30ERIBCJVC3khGdfo4mJx1yelXTxzQdYAC-10q_Bu5E8
+
+> Cheung, Tony. _Can Hong Kong prevent flooding during typhoons and superstorms? Government commissions study to help coastal communities_. SCMP. October 24, 2018
+> https://www.scmp.com/news/hong-kong/politics/article/2170047/holding-back-tide-hong-kong-government-commissions-study
+
+Climate Central._ Report: Flooded Future: Global vulnerability to sea level rise worse than previously understood_.Climate Central. October 29, 2019
+https://www.climatecentral.org/news/report-flooded-future-global-vulnerability-to-sea-level-rise-worse-than-previously-understood
+
+> Eco-Business._ From illegal fishing to seaweed farming _. Eco-Business. May 17, 2012.
+> https://www.eco-business.com/news/from-illegal-fishing-to-seaweed-farming/
+
+Ho, Sally._300 Million People Will Experience Severe Coastal Flooding By 2050, Asia Most Hard Hit_. Green Queen. March 7, 2020
+https://www.greenqueen.com.hk/300-million-people-will-experience-severe-coastal-flooding-by-2050-asia-most-hard-hit-2/
+
+> Hung, Jeffrey. _As climate change raises the risk of flooding, Hong Kong needs to improve its defences_. HKFP. September 2, 2017
+> https://www.hongkongfp.com/2017/09/02/climate-change-raises-risk-flooding-hong-kong-needs-improve-defences/
+
+> Kao, Ernest. _‘Unprecedented disaster’ for Hong Kong fish farmers: deadly red tide kills 36 tonnes of stock_. SCMP. February 3, 2016.
+> https://www.scmp.com/news/hong-kong/health-environment/article/1909196/unprecedented-disaster-hong-kong-fish-farmers
+
+> Magramo, Kathleen . _Hong Kong government says new technology is protecting city against extreme weather on scale of Typhoon Mangkhut_. SCMP. December 10, 2019.
+> https://www.scmp.com/news/hong-kong/health-environment/article/3041289/hong-kong-government-says-new-technology
+
+Leung, Keneth M. Y., Chu, Jim C. W., Wu, Rudolf S. S.. Reducing nitrogen pollution loading from fish farming by changing feeding practises: An example from Hong Kong._Perspectives on Marine Environmental Change in Hong Kong and Southern China, 1977-2001_.Hong Kong University Press, 1 Jan 2003 543-552
+
+> Ng, Lily. _Coast drive brings new life_. School of Biological Sciences, The University of Hong Kong. May 21, 2019.
+> https://www.biosch.hku.hk/a-new-type-of-ecological-brick-providing-habitats-for-marine-life-around-the-reclaimed-land/
+
+
 > Coastal Flood-Risk Management Practice in Tai O, a Town in Hong Kong.  Faith Ka Shun Chan, Olalekan A. Adekola, Cho Nam Ng, Gordon Mitchell, and Adrian T. McDonald 
 
 # **Interviews**
