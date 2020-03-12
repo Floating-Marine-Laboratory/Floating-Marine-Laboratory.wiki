@@ -72,7 +72,7 @@ In Hong Kong, an integrated culture of fish with mussels Perna virdis and seawee
 
 However in the Asia area, the nutrition needed for most species remains unknown and there is an urgent need for research into these nutritional requirements.
 
-> Footnotes:
+Footnotes:
 Chan, Faith & Adekola, Olalekan & Ng, Cho & Mitchell, Gordon & Mcdonald, Adrian. _Coastal Flood-Risk Management Practice in Tai O, a Town in Hong Kong_. Environmental Practice. 15. 1-19. 10.1017/S1466046613000215. 2013.
 
 > Chen, Zimo. _Coastline to provide natural storm defense_. CHINADAILY. March 18, 2019. 
@@ -107,3 +107,30 @@ Chan, Faith & Adekola, Olalekan & Ng, Cho & Mitchell, Gordon & Mcdonald, Adrian.
 > https://www.biosch.hku.hk/a-new-type-of-ecological-brick-providing-habitats-for-marine-life-around-the-reclaimed-land/
 
 # **Interviews**
+## Interviewees
+- 2 Residents in coastal community, Discovery Bay
+- 1 Resident in coastal community, Tung Chung
+- 1 Resident in coastal community, Heng Fa Chuen
+- DB Green / Plasticfreeseas
+- Green Peng Chau association (awaiting reply)
+- Professor Kenneth Leung Mei-yee (awaiting reply)
+- Bloom Hong Kong  (awaiting reply)
+- Eco Marine  (awaiting reply)
+- Green Power Organization  (awaiting reply)
+
+## Interview Questions
+**Relationship with coast/ocean**
+1. What is your relationship with the ocean? (coastal resident, marine scientist, fisherman etc)
+2. How much time do you spend on the sea/at the coast regularly?
+3. Have you witnessed large changes in the ocean in the past decade?
+4. If so, how has your daily life been affected by the changes in the coast?
+5. What do you think should be done to the coast to protect your community?
+
+**Feedback for design**
+6. What do you think about building a floating marine laboratory by the coast?
+7. If we were to build it, what do you think is the most important purpose of the lab? (for research, for cleaning the ocean, for conserve biodiversity, for coastal defence, for signaling etc)
+8. what facilities do you think should be on there? (for public/ for scientists)
+9. What features should it possess? (signal system? Interactive learning? Conservation activities?)
+10. What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
+
+## Interviews feedback
