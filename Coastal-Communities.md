@@ -29,7 +29,7 @@ It has been suggested that the opinion of the local people is responsible for th
 
 In Hong Kong, the government had proposed a device for coastline inspection to protect the city against extreme weather on scale of Typhoon Mangkhut. It is a scanner system that will collect undersea data for faster and more accurate inspection and repairing of pipes or pier dock. This will replace the conventional method of inspection which is expensive and time-consuming, in which a temporary work platform is needed. (SCMP,2019)
 
-Many news raised concerns over Typhoon prevention for coastal communities. The design of seawall has been one of the main area of researches, involving experts like Dircke, global leader for water management with ARCADIS, as well as HKU professor Kenneth Leung Mei-yee.(ChinaDaily,2020)
+Many news raised concerns over Typhoon prevention for coastal communities. The design of seawall has been one of the main area of researches.
 Some of the projects examples are: 
 - Sand Engine in the Netherlands, is a sandcastle-shaped peninsula to fortify the Delfland coast.
 - BIG U worked on a sandy area of New York and turned it into a public park that provided a substantial flood protection/ invisible flood barrier, combining disaster prevention and landscape design.
