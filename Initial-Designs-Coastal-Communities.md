@@ -7,3 +7,8 @@
 ![floating platform (2)](https://user-images.githubusercontent.com/61040637/76492850-2c422780-646c-11ea-8ac9-d1b16101dda5.jpeg)
 
 ![floating platform (3)](https://user-images.githubusercontent.com/61040637/76492871-39f7ad00-646c-11ea-9402-7cd09767733b.jpeg)
+
+Footnotes:
+
+> The seabin project. 
+> https://seabinproject.com/
