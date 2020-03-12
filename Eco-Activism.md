@@ -124,3 +124,33 @@ Link: https://www.scmp.com/lifestyle/article/3036549/plastic-pollution-self-suff
 
 The Race for Water Odyssey was on a five-year world trip using solar and hydro energy to sustain the vessel they were using. In 2019, the sailors, engineers and environmentalists had stopped by Hong Kong and offered solutions to Hong Kong’s plastic pollution problem. Their key solution to plastic issue was biogreen plastic waste to energy technology. The plastic waste is converted into an energy-rich synthesised gas (syngas) that can be used for the production of electricity, methane and hydrogen. The equipment can be set up within a few weeks, and each machine can process between five and 12 tonnes of plastic waste per day and produce up to 2.5MWh/tonne.
 
+**Ingestion of marine debris by loggerhead sea turtles, Caretta caretta, in the Adriatic Sea**
+
+Link: https://www.sciencedirect.com/science/article/abs/pii/S0025326X10004297
+
+The research examined the occurrence of marine debris in the gastrointestinal tract of 54 loggerhead sea turtles (Caretta caretta) found stranded or incidentally captured dead by fisheries in the Adriatic Sea, with a curved carapace length of 25.0–79.2 cm. Marine debris was present in 35.2% of turtles and included soft plastic, ropes, Styrofoam and monofilament lines found in 68.4%, 42.1%, 15.8% and 5.3% of loggerheads that have ingested debris, respectively. The dry mass of debris per turtle was low, ranging from <0.01 to 0.71 g, and the ingestion was not significantly affected by sex or body size (all p > 0.05). Marine debris averaged 2.2 ± 8.0% of dry mass of gut content, with a maximum of 35% found in a juvenile turtle that most likely died due to debris ingestion. Considering the relatively high occurrence of debris intake and possible sub-lethal effects of even small quantities of marine debris, this can be an additional factor of concern for loggerheads in the Adriatic Sea.
+
+**Marine birds and plastic debris in Canada: a national synthesis and a way forward: **
+
+Link: https://www.nrcresearchpress.com/doi/pdf/10.1139/er-2014-0039
+
+This article documents the marine life on their amount of ingestion of oceanic plastic debris in Canada. Of the 91 marine bird species found in Canadian waters, 6 were detailedly investigated. In addition, it is meaningful the report
+also explained which are the high and low chance species for the debris ingestion. 
+
+**Strategies for reducing ocean plastic debris should be diverse and guided by science**
+
+Link: https://iopscience.iop.org/article/10.1088/1748-9326/11/4/041001
+
+The scientists advocated that to stop plastic pollution we must stop the source as well as cleaning 
+up the ocean in parallel, as predictably as many as 51 trillion particles may be floating on the surface of
+the global oceans
+
+**Marine Microplastic Removal Tool **
+
+Link: https://patents.google.com/patent/US8944253B2/en
+
+This article explains diagramatically and in text about how in the US do the hand tools are useful for sifting and
+separating articles from sand. More specifically, the present invention revolves around a marine microplastic
+particle removal tool for use along beaches and shorelines for removing depos ited microplastics therealong. 
+The present invention provides a deployable mesh screen that utilizes electrostatic attraction to filter microplastic
+ material from sifted sand.
