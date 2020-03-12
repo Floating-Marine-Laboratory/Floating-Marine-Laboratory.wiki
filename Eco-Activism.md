@@ -166,13 +166,17 @@ Link: https://www.nature.com/articles/s41467-018-03465-9
 
 Microplastics (plastics <5 mm diameter) are at the forefront of current environmental pollution research, however, little is known about the degradation of microplastics through ingestion. Here, by exposing Antarctic krill (Euphausia superba) to microplastics under acute static renewal conditions, we present evidence of physical size alteration of microplastics ingested by a planktonic crustacean. Ingested microplastics (31.5 µm) are fragmented into pieces less than 1 µm in diameter. However, the downsizing of microplastic by the krill might necessarily made it easier for the small marine lifes to ingest and cause new threat to the deep ocean, and it is very unlikely that krill could be a solution to plastic debris, said the lead researcher, Dr Amanda Dawson.
 
-**鏗鏘集：自食其膠 **
+--------------------------------------------------------------------------------------------------------------------------
+
+_**Literature reviews | Video clips**_
+
+**鏗鏘集：自食其膠**
 
 Link: https://www.youtube.com/watch?v=aJRDwL8IrSI
 
 The documentary documented how plastic invaded into our food chain, exemplified with finding experts to analyze fishes, oyster and found large amount of plastic inside. 
 
-The Ocean Cleanup Technology Explained | System 001 | Cleaning Oceans 
+**The Ocean Cleanup Technology Explained | System 001 | Cleaning Oceans** 
 
 Link: https://www.youtube.com/watch?v=O1EAeNdTFHU
 
