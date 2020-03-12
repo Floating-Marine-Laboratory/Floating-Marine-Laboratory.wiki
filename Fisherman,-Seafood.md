@@ -130,31 +130,33 @@ Few years ago, they explored an idea of floating solar + aquaponics farm on the 
 [https://www.youtube.com/watch?v=ca51WhO_v9I](https://www.youtube.com/watch?v=ca51WhO_v9I)
 
 ### **Who is Prof. Bayden Russell**
-Prof Russel is a researcher at School of Biological Sciences,the Faculty of Science, University of Hong Kong. His current research focuses on Effects of climate change on subtidal invertebrates,Thermal adaptation of sea urchins, Multi-generational adaptation to ocean warming and acidification, Oyster reef restoration in China, Sustainable development of aquaculture, Integrated multi-trophic aquaculture. What he suggests us is environmentally sustainable options into aquaculture.
+Prof Russel is a researcher at the School of Biological Sciences, the Faculty of Science, University of Hong Kong. His current research focuses on the effects of climate change on subtidal invertebrates, Thermal adaptation of sea urchins, Multi-generational adaptation to ocean warming and acidification, Oyster reef restoration in China, Sustainable development of aquaculture, Integrated multi-trophic aquaculture. What he suggests is environmentally sustainable options into aquaculture.
 
 ### **What species could be involved to make aquaculture more sustainable.**
-There are two kinds of creature can be involved in aquaculture system.
+There are two kinds of creature can be involved in the aquaculture system.
 
-**Oyster** : It could be used as bio-filtration of the aquaculture waste. They eat whatever particles they like to eat (food waste, fish waste or fallen plants) to clean up the water.
+**Oyster** : It could be used as a bio-filtration of aquaculture waste. They eat whatever particles they like to eat (food waste, fish waste or fallen plants) to clean up the water.
 
 **Algae** : They use nutrition in water such as nitrogen to grow. They grow really fast and the technique of planting algae on a floating farm is very advanced now. Like in hong kong, the suitable algae could be Sargassum, which grow fast in winter and die in summer.
 
 ### Things to consider when designing an offshore floating farm.
-The offshore condition could be better than coastal with stable PH, temperature and less pollution. But warm water in South China Sea is a still a problem. we must consider the species which can live there. 
+The offshore condition could be better than coastal with stable PH, temperature and less pollution. But warm water in the South China Sea is still a problem. we must consider the species which can live there. 
 
-**Dept** : The implementation of offshore system depends on how deep the system is. When it’s 5 to 10 meter deep, a floating raft would be a good choice, with algae hanging at the sides and oyster or mussels at the bottom. When it’s 30 meter deep, a multi-level floating system would be better, with fish on the top and baskets of oyster floating underneath.
+**Dept** : The implementation of offshore system depends on how deep the system is. When it’s 5 to 10 meter deep, a floating raft would be a good choice, with algae hanging at the sides and oysters or mussels at the bottom. When it’s 30 meters deep, a multi-level floating system would be better, with fish on the top and baskets of oysters floating underneath.
 
-**Structure** : Robust structure is needed to withstand the bigger waves and storms. HK fish farmer usually pull their anchors up and move their farm to another protected bay when typhoon comes. But when it’s offshore, it’s impossible to move to the safe place quickly.
+**Structure** : Robust structure is needed to withstand the bigger waves and storms. HK fish farmer usually pull their anchors up and move their farm to another protected bay when typhoon comes. But when it’s offshore, it’s impossible to move to a safe place quickly.
  
 
 
 
-## 3. Shannon Lim , OnHand Agrarian 
+## 3. Shannon Lim, OnHand Agrarian 
 
-Shannon Lim built an aquatic farm called OnHand Agrarian in 2011. He wants to make seafood cheaper and more sustainable with back-to-basics science, without disrupting the marine ecosystem. He designed a closed-loop zero-waste farming system which recycles waste from one organism as food for another. This also is a way of farming without fertilizers.
+Shannon Lim built an aquatic farm called OnHand Agrarian in 2011. He wants to make seafood cheaper and more sustainable with back-to-basics science, without disrupting the marine ecosystem. He designed a closed-loop zero-waste farming system that recycles waste from one organism is food for another. This also is a way of farming without fertilizers.
 
-Shannon started rearing about 2,000 fish in his backyard using this closed-loop system. Now, he operates a seafood farm located on near-shore of Singapore. The floating farm are powered by 30 solar panels.
+Shannon started rearing about 2,000 fish in his backyard using this closed-loop system. Now, he operates a seafood farm located on near-shore of Singapore. The floating farm is powered by 30 solar panels.
 
-Zero-waste and zero-fertilizer are two important points for aquaculture in open ocean. It means that this closed-loop aquaculture does not pollute the ocean. Therefore, we learned more details information about shannon’s farm through text interview. In his closed system, he feed the fish waste to prawns, sea cucumbers, sea urchins and mussels. The wastes of fish and shellfish at upper layer become the natural nutrients for the bottom seaweed. As the result, seaweeds grow very fast. Shannon thinks this closed farming system has many positive effects for local water field, such as provide extra food to the organisms around the farm, and provide extra habitat for sessile organisms like starfish and coral. Shannon has much experience about fish density for farming. Normally, in open ponds on land 4kg/m3; In open ocean 10kg/m3. And his IMTRAS system is capable of handling 37kg/m3 with supplemental aeration.
+Zero-waste and zero-fertilizer are two important points for aquaculture in the open ocean. It means that this closed-loop aquaculture does not pollute the ocean. Therefore, we learned more details information about Shannon's farm through a text interview. In his closed system, he feeds the fish waste to prawns, sea cucumbers, sea urchins and mussels. The wastes of fish and shellfish at the upper layer become the natural nutrients for the bottom seaweed. As a result, seaweeds grow very fast. Shannon thinks this closed farming system has many positive effects for the local water field, such as provide extra food to the organisms around the farm and provide extra habitat for sessile organisms like starfish and coral. 
+
+Shannon has much experience about fish density for farming. As he mentioned that organism density depends a lot on the way, such as the tank is shaped and how quickly or slowly the water is flowing. But fish make up about 20% of the tank. Everything else makes up the remaining 80%. Normally, in open ponds on land 4kg/m3; In open ocean 10kg/m3. And his IMTRAS system is capable of handling 37kg/m3 with supplemental aeration. And all the invertebrates go in the bottom of the tank. The farm needs a thick sand bed and the animals will create their own environment.
 
 
