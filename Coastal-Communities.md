@@ -39,11 +39,13 @@ Some of the projects examples are:
 
 ## 3 COASTAL ECOLOGY PRESERVATION
 
-Reclamation projects have been a huge culprit of contaminating Hong Kong's water. At Tung Chung reclamation project, Hong Kong’s first ‘eco-shoreline’ is invented and is aimed at boosting marine biodiversity with bio-blocks, invented by Professor Kenneth Leung Mei-yee,professor in biological science at the university of Hong Kong. A test site of 15m installation in Siu Ho Wan was built. Similar projects may be built in Causeway Bay Typhoon Shelter, Kennedy town etc. with similar conditions.
+Reclamation projects have been a huge culprit of contaminating Hong Kong's water. At Tung Chung reclamation project, Hong Kong’s first ‘eco-shoreline’ is invented and is aimed at boosting marine biodiversity with bio-blocks, invented by Professor Kenneth Leung Mei-yee,professor in biological science at the university of Hong Kong. 
+
+A test site of 15m installation in Siu Ho Wan was built. Similar projects may be built in Causeway Bay Typhoon Shelter, Kennedy town etc. with similar conditions.
 The design is to mimic the intertidal zone. The test had already attracted some creatures such as sea snails, blennies fish and small crabs.
 
 However local coastal communities worried that possible tourism brought by the projects may disturb people in the area.
-Also the project is only a remedy to the large scale reclamation project recreating a natural intertidal zone. Deep sea habitats can not be recreated. Therefore the overall impact on shoreline remains negative.
+Also the project is only a remedy to the large scale reclamation project recreating a natural intertidal zone. Deep sea habitats can not be recreated. Therefore the overall impact on shoreline remains negative. (Low, 2019)
 
 ## 4 RED TIDES
 
@@ -103,6 +105,9 @@ Footnotes:
 > https://www.scmp.com/news/hong-kong/health-environment/article/3041289/hong-kong-government-says-new-technology
 
 > Leung, Keneth M. Y. & Chu, Jim C. W. & Wu, Rudolf S. S.. "Reducing nitrogen pollution loading from fish farming by changing feeding practises: An example from Hong Kong" in _Perspectives on Marine Environmental Change in Hong Kong and Southern China, 1977-2001_. Hong Kong University Press, 1 Jan 2003, 543-552.
+
+> Low, Zoe. Hong Kong’s first ‘eco-shoreline’ in Tung Chung will allow people to get close to nature, but can it replace habitats lost to land reclamation?. SCMP. December 23, 2019.
+> https://www.scmp.com/news/hong-kong/health-environment/article/3043095/hong-kongs-first-eco-shoreline-tung-chung-will?utm_source=TodayOnline&utm_medium=partner&utm_campaign=contentexchange
 
 > Ng, Lily. _Coast drive brings new life_. School of Biological Sciences, The University of Hong Kong. May 21, 2019.
 > https://www.biosch.hku.hk/a-new-type-of-ecological-brick-providing-habitats-for-marine-life-around-the-reclaimed-land/
