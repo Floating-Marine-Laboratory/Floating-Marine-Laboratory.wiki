@@ -1,6 +1,6 @@
 Author: Lau Ho Chuen, Maxwell, Yuen Ka Ho, Kelvin
 
-Interview with Tracey Read | Plastic Free Sea 
+_**Interview with Tracey Read | Plastic Free Sea **_
 
 Interview questions
 
@@ -34,7 +34,7 @@ For testing the idea about capturing plastic near the shoreline, there could be 
 --------------------------------------------------------------------------------------------------------------------------
 
 
-Interview with Viena Mak | Hong Kong Dolphin Conservation society
+_**Interview with Viena Mak | Hong Kong Dolphin Conservation society**_
 
 Interview questions
 
@@ -95,4 +95,32 @@ Generally, factory and we won’t recycle hybrid plastic as it can’t be recycl
 For us, collecting plastic isn’t hard, as we only recycle a tiny amount of plastic at the moment, and we got great connection with Waste-No-Mall to help on this.
 
 I think the system in Netherlands are better than HK, which is trustable. However, it is same as HK, a lot people are not willing to recycle plastic.
+
+--------------------------------------------------------------------------------------------------------------------------
+
+_**Literature reviews | News**_
+
+**Robot marine plastic pollution collector Hong Kong students invented offers a cheap solution to clear rubbish-choked coasts**
+
+Link: https://www.scmp.com/lifestyle/article/3039950/robot-marine-plastic-pollution-collector-hong-kong-students-invented
+
+Hong Kong student engineers and scientists have developed submersible robotic marine rubbish collector, which they have named the ClearBot. The award-winning device consists of a simple metal frame containing a rubbish collection basket and PVC pipes to provide buoyancy. Solar cells trickle-charge the batteries, and an electronics pod contains a host of sophisticated tools; a miniature camera searches for floating rubbish. When the refuse is detected by artificial-intelligence object-recognition software, the ClearBot moves in to scoop it up in a semi-submerged collection net, guided by an inbuilt GPS system.
+
+**Millions of oysters on city’s coastline could help clean up Hong Kong’s polluted waters, according to new marine ecology plan**
+
+Link: https://www.scmp.com/news/hong-kong/health-environment/article/3015724/millions-oysters-citys-coastline-could-help-clean
+
+Inspired by New York’s ‘One Billion Oyster’ project, the researchers and professors in the University of Hong Kong were planning to deploy 5 to 10 millions oysters over the next three to five years. Oysters, as filter feeders, are natural purifiers who are able to remove toxic microscopic algae from the water. A single adult oyster can filter between 200 and 500 litres of water a day. Big improvement in water quality would be foreseen with adequate number of oysters are put in the ocean, said by Kenneth Leung Mei-yee, an HKU professor of aquatic ecology and toxicology.
+
+**Hong Kong’s first ‘eco-shoreline’ in Tung Chung will allow people to get close to nature, but can it replace habitats lost to land reclamation?**
+
+Link: https://www.scmp.com/news/hong-kong/health-environment/article/3043095/hong-kongs-first-eco-shoreline-tung-chung-will
+
+A land reclamation project in Tung Chung touted as Hong Kong’s first “eco-shoreline” will boost marine biodiversity and give people the chance to get close to nature, according to authorities. The bio-blocks are designed to mimic the intertidal zone – the area where the sea meets the land at high and low tides, where a range of marine animals thrive. Though the approach was good, it was not an adequate remedial act for the loss from reclamations, said Angel Lam Yin-ha, WWF Hong Kong’s oceans conservation manager.
+
+**Plastic pollution: the self-sufficient super boat raising awareness of ocean waste**
+
+Link: https://www.scmp.com/lifestyle/article/3036549/plastic-pollution-self-sufficient-super-boat-raising-awareness-ocean
+
+The Race for Water Odyssey was on a five-year world trip using solar and hydro energy to sustain the vessel they were using. In 2019, the sailors, engineers and environmentalists had stopped by Hong Kong and offered solutions to Hong Kong’s plastic pollution problem. Their key solution to plastic issue was biogreen plastic waste to energy technology. The plastic waste is converted into an energy-rich synthesised gas (syngas) that can be used for the production of electricity, methane and hydrogen. The equipment can be set up within a few weeks, and each machine can process between five and 12 tonnes of plastic waste per day and produce up to 2.5MWh/tonne.
 
