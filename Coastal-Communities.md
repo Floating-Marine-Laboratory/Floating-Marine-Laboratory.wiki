@@ -1,1 +1,79 @@
 Authors: Gavin Lee, Jessica Mary Tsang, Canossa Chan
+
+
+Most of the communities in Hong Kong have easy access to the ocean. In order to find out the major concerns of these communities, we divided the background researches into two parts:
+1. **Preparing the Interviews** : identifying the major concerns and events of the ocean in Hong Kong
+2. **Interviews** : matching the concerns with different communities by interviews
+
+# **Preparing the Interviews**
+
+## 1 DISASTER-FLOODING
+
+According to a study by Climate Central published in Nature Communications,(Climate Central,2019)Land that currently houses 300 million will be affected by coastal flooding annually by 2050, even if we curb emissions, it means:
+- additional 150 million people will experience permanent high tides, causing additional economic damage
+- climate change will particularly affect the Asia-Pacific region, vulnerable to rising sea levels and cryospheric changes
+- Our cities, economies, coastlines and regions are vulnerable to major changes within our lifetime
+
+The study found more disturbing impacts of climate change: our global coastlines on maps will inevitably become unrecognisable to future generations due to our choices in the next decades.
+
+Hong Kong, being a coastal city, is vulnerable to climate change. Since Hong Kong has a long coastline of 733km (HKFP,2017), coastal flooding is likely when the sea level rises. When there are tropical cyclones, flooding from storm surges will be magnified.
+
+The recent Tai O floods should serve as a warning to alert the HKSAR government authorities that the main flood management body, the Drainage Service Department(DSD), has no direct responsibility for coastal flood management, but only for coastal floods related to coastal storm-water drainage (i.e., seawater backflow to storm-water drainage)
+
+Following the Tai O flood, the HKSAR appointed the Civil Engineering and Development Department (CEDD) to deal with problems related to sea inundation (surges and astronomical tides) in Tai O.
+The CEDD is now building a flood wall 3.50 m MSL at the Tai O town center, beside the previously most flooded streets, to defend against coastal inundation. Again, he recognizes that the defense will not mitigate coastal floods of more than 13.4 m MSL(within the 1-in-10-year flood-return period). The decision to build the flood wall at this level despite the knowledge of its limitations confirms that its major purpose is only to serve as a defense against the frequent lunar leap-tidal effects that often affect property, restaurants, and shops at the lowest point ~less than 13 m MSL! in the town center. The government at first planned to build the wall at 14 m MSL and intended to construct a waterfront promenade with a small deck for visitors and a footbridge to the opposite side of the river ~Figure 6! (Planning Department, 2002). After public consultations in 2002 and 2004, the Tai O locals objected to the proposed height of the wall because it would obstruct scenic views and affect tourism. The locals and the government officials finally agreed on a wall height of 13.4 m MSL.
+It has been suggested that the opinion of the local people is responsible for the lowering of the wall. This is evident in the statement by government planner : “When the government made this decision (to construct the wall at 13.4 m), it was taken based on opinions from the locals during the public consultation. . . . We have based our considerations on their the locals’ opinions.” 
+(Chan FKS, Olalekan AA, Ng CN, Gordon M, and McDonald AdT, 2013)
+
+## 2 DISASTER-TYPHOON 
+
+In Hong Kong, the government had proposed a device for coastline inspection to protect the city against extreme weather on scale of Typhoon Mangkhut. It is a scanner system that will collect undersea data for faster and more accurate inspection and repairing of pipes or pier dock. This will replace the conventional method of inspection which is expensive and time-consuming, in which a temporary work platform is needed. (SCMP,2019)
+
+Many news raised concerns over Typhoon prevention for coastal communities. The design of seawall has been one of the main area of researches, involving experts like Dircke, global leader for water management with ARCADIS, as well as HKU professor Kenneth Leung Mei-yee.(ChinaDaily,2020)
+Some of the projects examples are: 
+- Sand Engine in the Netherlands, is a sandcastle-shaped peninsula to fortify the Delfland coast.
+- BIG U worked on a sandy area of New York and turned it into a public park that provided a substantial flood protection/ invisible flood barrier, combining disaster prevention and landscape design.
+- Hong Kong -Earthasia International Holdings Ltd works on Tianmu River by and created a wetland along the riverbanks with purifying function 
+- The Sponge City Initiative started in 2015 targeting drainage and flooding problems in the area of ZhuHai
+- Japan has built super levees along the Arakawa River in Tokyo to prevent flooding in the low-lying area (HKFP,2017)
+
+## 3 COASTAL ECOLOGY PRESERVATION
+
+Reclamation projects have been a huge culprit of contaminating Hong Kong's water. At Tung Chung reclamation project, Hong Kong’s first ‘eco-shoreline’ is invented and is aimed at boosting marine biodiversity with bio-blocks, invented by Professor Kenneth Leung Mei-yee,professor in biological science at the university of Hong Kong. A test site of 15m installation in Siu Ho Wan was built. Similar projects may be built in Causeway Bay Typhoon Shelter, Kennedy town etc. with similar conditions.
+The design is to mimic the intertidal zone. The test had already attracted some creatures such as sea snails, blennies fish and small crabs.
+
+However local coastal communities worried that possible tourism brought by the projects may disturb people in the area.
+Also the project is only a remedy to the large scale reclamation project recreating a natural intertidal zone. Deep sea habitats can not be recreated. Therefore the overall impact on shoreline remains negative.
+
+## 4 RED TIDES
+
+Several places in Hong Kong were hit by red tides from November to the end of January in 2016  (SCMP, 2016)
+- killed 36 tonnes of stock, caused by Algae types included karenia papilionacea, karenia mikimotoi species.
+- as a result of warmer sea temperature, increase in nitrates and phosphates
+- environmental protection department claimed that it would set up surveillance of algae at all 26 fish culture zones.
+
+A group of experts in Florida have started a project called HABscope:
+A tool for use by citizen scientists to facilitate early warning of respiratory irritation caused by toxic blooms of Karenia brevis
+The study focused on blooms of microalga Karenia brevis in Florida, Texas and the Gulf of Mexico.
+The system is a microscope and an open-source machine-learning software called TensorFlow that can automatically identify the Karenia Brevis cells in the water sample. The computer used 58,819 images of K. brevis cells to compare and identify these cells.
+The goal of the project is to help aquaculture officials know when to close shellfish harvesting areas to protect the public from neurotoxic shellfish poisoning caused by eating these seafood containing red tide toxins.
+The project relies on the public engagement in collecting these water samples in different areas and volunteers were trained for that purpose. (Hardison DR, Holland WC, Currier RD, Kirkpatrick B, StumpfR, Fanara T,2019)
+
+## 5 SEAWEED FARMING VS FISHING
+
+Seaweed farming can be a more environmentally-friendly industry compared to fishing which may lessen the coastal communities’ reliance on fishing.
+
+The FRMP (Fisheries Resource Management Project) in Philippines is an organization that support seaweed farming. Moreover they linked the seaweed farming to other fields of works such as setting up protected areas that shelter fish and coral, promote other new businesses such as crab fattening, fish-pen culture and piggeries.
+
+At the same time, a more sustainable fish farming method is being investigated. For examples in Perspectives on Marine Environmental Change in Hong Kong and Southern China : Reducing Nitrogen Pollution loading from fish farming by changing feeding practices, it talks about how Nitrogen excretion can be minimised by feeding fishes with artificial pellets. 
+The feeding practise has actually been implemented in Danish fish farms , in which trash fish had been forbidden for use since 1985. (Morton,2003)
+
+In Hong Kong, an integrated culture of fish with mussels Perna virdis and seaweed U. lactuca appears to be a viable and practical option to mitigate nitrogen pollution from open-sea cage farms(Morton,2003)
+
+However in the Asia area, the nutrition needed for most species remains unknown and there is an urgent need for research into these nutritional requirements.
+
+> Footnotes:
+Chen Zimo. Coastline to provide natural storm defense. March 18, 2019. https://www.chinadailyhk.com/articles/70/229/171/1552884789451.html?fbclid=IwAR1KqP3Hd1-fzqr30ERIBCJVC3khGdfo4mJx1yelXTxzQdYAC-10q_Bu5E8
+> Coastal Flood-Risk Management Practice in Tai O, a Town in Hong Kong.  Faith Ka Shun Chan, Olalekan A. Adekola, Cho Nam Ng, Gordon Mitchell, and Adrian T. McDonald 
+
+# **Interviews**
