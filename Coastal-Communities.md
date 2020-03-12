@@ -138,23 +138,25 @@ Footnotes:
 ## Interviews feedback
 
 **Residents in Discovery Bay.1**
-- There have been a lot of changes in the past decade . Once swimming near Stanley Bay , I noticed that the sea water was not so salty as I would recall from my young days swimming in Hebe Haven . Also, the water was not so ‘ silky ‘ as before . Frequently , I spot waste and rubbish floating in the sea or near the coast. 
--  in a way the changes have affected me in that it may not be a pleasant view along the coast with rubbish ,  fishes may be contaminated
--  I guess we have to reduce rubbish and waste in the seas , control pollutants from factories or south China areas. I sometimes see boats collecting rubbish but they are only small boats and there does not seem to be any systematic rubbish cleaning procedures , educating the public is also very important , and of course fewer constructions near the coastline or in the seas which may affect the marine systems.
--   I quite like the idea of a floating marine laboratory for research , conservation , education and leisure. 
+
+Teresa Tsang, 61 years old, Resident of Discovery Bay for 35 years
+- There have been a lot of changes in the past decade . Once swimming near Stanley Bay , I noticed that the **sea water was not so salty** as I would recall from my young days swimming in Hebe Haven . Also, the water was **not so ‘ silky ‘ as before** . Frequently , I spot **waste and rubbish floating in the sea or near the coast**. 
+-  in a way the changes have affected me in that it may **not be a pleasant view** along the coast with rubbish ,  **fishes may be contaminated**
+-  I guess we have to **reduce rubbish and waste** in the seas , **control pollutants** from factories or south China areas. I sometimes see boats collecting rubbish but they are **only small boats and there does not seem to be any systematic rubbish cleaning procedures** , **educating the public** is also very important , and of course fewer constructions near the coastline or in the seas which may affect the marine systems.
+-   I quite like the idea of a floating marine laboratory for **research , conservation , education and leisure**. 
 -  Q7: If we were to build it, what do you think is the most important purpose of the lab? & Q8: what facilities do you think should be on there?
 
-"A7&8: On research and conservation , part of the centre will be laboratories / function rooms / offices . The centre can look into preserving optimal sea quality and cultivating our own sea produce ( perhaps reviving oyster farms and fish or prawn farms ) . 
-On education , perhaps it can have a mini size Ocean Park /aquarium.
-On leisure, if there is space to walk into the open seas or go under the seas ( glass tunnel downwards ) , it would be fun for the public . "
+"A7&8: On **research and conservation** , part of the centre will be laboratories / function rooms / offices . The centre can look into **preserving optimal sea quality and cultivating our own sea produce** ( perhaps reviving oyster farms and fish or prawn farms ) . 
+On **education** , perhaps it can have a mini size Ocean Park /aquarium.
+On **leisure**, if there is space to walk into the open seas or go under the seas ( glass tunnel downwards ) , it would be fun for the public . "
 
 -  Q9: What features should it possess?
 
-"A9: Since the floating centre would most probably be located away from the traffic , we can arrange environmental friendly boats for shuttle."
+"A9: Since the floating centre would most probably be located away from the traffic , we can arrange **environmental friendly boats** for shuttle."
 
 -  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
 
-"A10: Pollution and rubbish reduction."
+"A10: **Pollution** and **rubbish reduction**."
 
 **Residents in Discovery Bay.2**
 
@@ -177,42 +179,42 @@ Mr & Mrs Chung, 70 years old, Resident of Discovery Bay for 30 years Fishermen f
 
 **Residents in Tung Chung**
 
--  I sometimes go fishing near Pakmong and sunny bay. Many people go cycling along the coast before the reclamation project. Now since there are many construction vehicles near the coast, the number of people along the coast has reduced significantly.
+-  I sometimes go fishing near Pakmong and sunny bay. Many people go **cycling along the coast before the reclamation** project. Now since there are many construction vehicles near the coast, the number of people along the coast has reduced significantly.
 -   It kills lots of fishes and dolphins as well.
 -  Q6: What do you think about building a floating marine laboratory by the coast?
 
-"A6: Maybe preserve an area for fishing and try to protect as much ocean as possible. Keep it clean and unaffected from the reclamation and Hong Kong ZhuHai Macao Bridge. These things(infrastructures) completely destroy the view. "
+"A6: Maybe **preserve an area for fishing** and try to protect as much ocean as possible. Keep it clean and unaffected from the reclamation and Hong Kong ZhuHai Macao Bridge. These things(infrastructures) completely destroy the view. "
 
 -  Q7: If we were to build it, what do you think is the most important purpose of the lab? & Q8: what facilities do you think should be on there?
 
-"A7: Cleaning and protecting the marine lives."
+"A7: **Cleaning and protecting the marine lives**."
 
 -  Q8: what facilities do you think should be on there?
 
-"A8: Maybe a gallery showing what we used to have, how much we lost because of the reclamation, the original coastal line etc."
+"A8: Maybe a gallery showing what we used to have, how much we lost because of the reclamation, the **original coastal line** etc."
 
 -  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
 
-"A10: The most urgent problem is definitely water pollution problems."
+"A10: The most urgent problem is definitely **water pollution problems**."
 
 **Residents in Heng Fa Chuen**
 
 -  I don't really spend time on it. Maybe just walking along the promenade.
--  Typhoons have always been a big issue. Last year Mangkhut was really destructive. Typhoon is damaging our carpark, cutting off our electricity and thus when I save enough money I will just move away. It causes quite a lot of financial loss for me. Also trash and marine life were washed to the shore.
+-  Typhoons have always been a big issue. Last year Mangkhut was really destructive.** Typhoon** is **damaging our carpark**, **cutting off our electricity** and thus when I save enough money I will just move away. It causes quite a lot of financial loss for me. Also **trash and marine life were washed to the shore**.
 -  Q6: What do you think about building a floating marine laboratory by the coast?
 
-"A6: Can you build a water purification device so that we don't need to buy the super expensive drinking water from mainland? Or maybe you can do some fish, squid or algae farming like a vertical farming tower in the sea. Hong Kong needs to be more self-sufficient."
+"A6: Can you build a **water purification device** so that we don't need to buy the super expensive drinking water from mainland? Or maybe you can do some **fish, squid or algae farming** like a vertical farming tower in the sea. Hong Kong needs to be more self-sufficient."
 
 -  Q7: If we were to build it, what do you think is the most important purpose of the lab? 
 
-"A7: If you can do a coastal defense system then i would put it in first priority since i live near the coast and is a victim of it. But I don’t think you can do much about it."
+"A7: If you can do a **coastal defense system** then i would put it in first priority since i live near the coast and is a victim of it. But I don’t think you can do much about it."
 
 -  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
 
-"A10: The most urgent problem is the typhoon. Water pollution is also a very visible problem for us coastal communities."
+"A10: The most urgent problem is the** typhoon. Water pollution** is also a very visible problem for us coastal communities."
 
 **Dana Winograd, Operations director at DB Green**
--  small community promoting greener communities in Discovery Bay by organizing beach cleanups and educational tours etc
+-  small community promoting greener communities in Discovery Bay by **organizing beach cleanups** and **educational tours **etc
 -  have been organizing beaches cleanups for over 12 years
 -  in cooperation with Plasticfreeseas, another organization targeting plastic pollution problem in the ocean
 -  in 12 years they have done over 450 beach cleanups 
@@ -220,7 +222,7 @@ Mr & Mrs Chung, 70 years old, Resident of Discovery Bay for 30 years Fishermen f
 -  because of the typhoon in 2018, they did around 20 extra cleanups
 -  Types of trash : majority being packaging, as well as lunchbox, cutlery etc. Most are not identifiable because they have been in the water for too long.
 -  collect 100 kg per cleanups easily. Sometimes it goes up to 350 kg, depending on the weather.(Rainy day has more trashes wash into the sea)
--  need to engage people and make sure they see the problem of plastic pollution and stop using plastic and would clean up after themselves
+-  **need to engage people** and make sure they see the problem of plastic pollution and stop using plastic and would clean up after themselves
 -  Q: Automation in trash collecting?
 
 "A: I think we need both (automation and by hands). If we could get those to clean up the ocean it would be great but it's really important to engage people. The goal is to stop using so much plastics and try to figure how we can stop plastic getting in the ocean."
@@ -231,7 +233,7 @@ Mr & Mrs Chung, 70 years old, Resident of Discovery Bay for 30 years Fishermen f
 
 -  Q7: If we were to build it, what do you think is the most important purpose of the lab? 
 
-"A7: I would say education and research would be the top ones on my list. "
+"A7: I would say **education** and **research** would be the top ones on my list. "
 
 -  Q8: what facilities do you think should be on there?
 
@@ -239,7 +241,7 @@ Mr & Mrs Chung, 70 years old, Resident of Discovery Bay for 30 years Fishermen f
 
 -  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
 
-"A10: Besides plastic pollution,  there are a lot of other pollution problems facing Hong Kong as well. For example chemical pollution issues ( from industries, medicines etc.), chemicals that are in our wastewater, I would say it(plastic pollution) is a big one but it's very hard for me to say it is the biggest problem. But I see it as a global problem.
+"A10: Besides **plastic pollution**,  there are a lot of other pollution problems facing Hong Kong as well. For example **chemical pollution issues** ( from industries, medicines etc.), chemicals that are in our wastewater, I would say it(plastic pollution) is a big one but it's very hard for me to say it is the biggest problem. But I see it as a global problem.
 Plastic pollution problem is something that everybody can help solve, and that’s why we focus on plastics in particular."
 
 ## Interview feedback summary
@@ -252,7 +254,3 @@ Proposed program on our floating platform:
 -  Seawall along the coast 
 -  Conservation in marine biodiversity
 -  Marine/coastal energy harvestation 
-
-
-
-
