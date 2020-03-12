@@ -1,7 +1,5 @@
 Authors: Nathan Sin, Silver Wu
 
-Authors: Silver Wu, Nathan Sin
-
 # **Background Research**
 
 
