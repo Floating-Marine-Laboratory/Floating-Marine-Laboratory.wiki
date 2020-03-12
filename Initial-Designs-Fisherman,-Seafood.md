@@ -1,4 +1,4 @@
-**Author:**
+**Author:** Sun Zhengyu, Zhang Houzhe, CHAN Cheong Kit
 
 This is a proposal of the floating farm at sea. The aim is to set up an off-shore farming system for fish farmers and scientists to study and practice raising fish, oysters, and seaweed within one system. If it is possible, the system can provide sufficient seafood sustainably and affordably. 
 
