@@ -2,7 +2,8 @@ Author: Lau Ho Chuen, Maxwell, Yuen Ka Ho, Kelvin
 
 Interview with Tracey Read | Plastic Free Sea 
 
-Interview questions 
+Interview questions
+
 _1. Who are taking responsibility to clean up debris along the shoreline despite the voluntary workers? Plastics waste relates to not only enterprises’ design choices, but also Governments and consumers_
 
 A: The issue of plastic pollution is very complicated. We cannot just point a finger to someone taking the responsibility. However, the front-line responsibility should be industries reducing packaging. Businesses would use “fear” to manipulate people and socialize them in a sense that food which is not nicely warped by plastic is unsafe. In this regard, the material choice should be recyclable, unless citizens just do not access the system for recycling for doing the right thing. (Including separating the plastic, getting them to recycle). 
@@ -11,7 +12,7 @@ Also, the government should be taking action in legislation. Making legislation 
 
 To illustrate more, the Consumers’ voice do urge and affect corporate to be socially responsible (e.g. Coca Cola reduces use of plastic bottles, McDonald’s campaigns on straw reduction.)
 
-_2. What are the difficulties of collecting marine litter? Are there any technology or devices which could assist collecting marine litter and plastic near the coasts? _
+_2. What are the difficulties of collecting marine litter? Are there any technology or devices which could assist collecting marine litter and plastic near the coasts? __
 
 A: Some Difficulties in removing marine litter include the scale of rubbish, types of litters, transportation, and man power. Particularly remote area in Hong Kong, it is quite hard for our collection campaign to sustainably gather large groups for collecting the debris along the shore. 
 
