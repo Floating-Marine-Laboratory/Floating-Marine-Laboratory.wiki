@@ -3,10 +3,13 @@
 # Initial Design 1 Ocean Science
 
 ### Design Aim
+
 Based on research about Lantau Tomorrow Vision Island, dead zones and water circulations are the main conditions to concern about. The aim in this proposal is to design a floating island where can not only avoid creating dead zones, but also creating water circulation in order to disperse waste into the sea effectively. 
  
 **Artificial Biological Island**
+
 Firstly, to avoid creating dead zones, the species, which produce oxygen, are a very important element in this design. The first design approach is to design an artificial island where coral reefs and plankton survive in the area of the floating island. It is estimated that 80% of the oxygen on earth is produced by phytoplankton. If these species can survive in the area of floating island, the dead zone issues will not be created after reclamation. 
  
 **Disperse Waste in Ocean**
+
 The other concern is the water circulation. When there is a big reclamation in Ocean, this might cause a big barrier to weaken the water circulation resulting in a decreasing ability to disperse waste in Ocean. This will affect the quality of the water and the smell surrounding the reclamation area. Therefore, speeding up water circulation is the second purpose in the design of floating islands. 
