@@ -13,3 +13,6 @@ Firstly, to avoid creating dead zones, the species, which produce oxygen, are a 
 **Disperse Waste in Ocean**
 
 The other concern is the water circulation. When there is a big reclamation in Ocean, this might cause a big barrier to weaken the water circulation resulting in a decreasing ability to disperse waste in Ocean. This will affect the quality of the water and the smell surrounding the reclamation area. Therefore, speeding up water circulation is the second purpose in the design of floating islands. 
+
+
+![IMG_4565](https://user-images.githubusercontent.com/61040565/76562330-1ff7b200-64e0-11ea-9654-aa10c372d4ef.jpg)
