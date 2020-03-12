@@ -6,7 +6,7 @@ Interview questions
 
 _1. Who are taking responsibility to clean up debris along the shoreline despite the voluntary workers? Plastics waste relates to not only enterprises’ design choices, but also Governments and consumers_
 
-A: The issue of plastic pollution is very complicated. We cannot just point a finger to someone taking the responsibility. However, the front-line responsibility should be industries reducing packaging. Businesses would use “fear” to manipulate people and socialize them in a sense that food which is not nicely warped by plastic is unsafe. In this regard, the material choice should be recyclable, unless citizens just do not access the system for recycling for doing the right thing. (Including separating the plastic, getting them to recycle). 
+    A: The issue of plastic pollution is very complicated. We cannot just point a finger to someone taking the responsibility. However, the front-line responsibility should be industries reducing packaging. Businesses would use “fear” to manipulate people and socialize them in a sense that food which is not nicely warped by plastic is unsafe. In this regard, the material choice should be recyclable, unless citizens just do not access the system for recycling for doing the right thing. (Including separating the plastic, getting them to recycle). 
 
 Also, the government should be taking action in legislation. Making legislation on a certain % of packaging materials must come from recycled plastics. It is also important for the government units to purchase and use green and recycled products.  And of course, the general public in terms of education should also be taking their responsibility in their consuming style and habit. 
 
