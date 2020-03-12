@@ -74,8 +74,8 @@ From the fisherman's point of view, we think that it could be possible to attach
 The funding of WWF comes from the public, enterprises and the government in Hong Kong. The financial support from the government is issue and project based. And we have to apply for funding using our proposals. In the view of enterprises' social responsibilities, they have different entry points in terms of environmental protection. And they would sponsor us if the campaign is relating to their wills and visions. Some projects are really difficult to get funding from government or enterprises, and that part would be relied on public’s funding.
 
 --------------------------------------------------------------------------------------------------------------------------
-
-_**Interview with Tracey Read | Plastic Free Sea **_
+![](https://www.scmp.com/news/hong-kong/article/1320062/one-woman-aims-free-hong-kongs-seas-plastic)
+_**Interview with Tracey Read | Plastic Free Sea**_
 
 Interview questions
 
