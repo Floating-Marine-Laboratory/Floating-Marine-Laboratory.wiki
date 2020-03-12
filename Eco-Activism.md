@@ -124,6 +124,11 @@ Link: https://www.scmp.com/lifestyle/article/3036549/plastic-pollution-self-suff
 
 The Race for Water Odyssey was on a five-year world trip using solar and hydro energy to sustain the vessel they were using. In 2019, the sailors, engineers and environmentalists had stopped by Hong Kong and offered solutions to Hong Kong’s plastic pollution problem. Their key solution to plastic issue was biogreen plastic waste to energy technology. The plastic waste is converted into an energy-rich synthesised gas (syngas) that can be used for the production of electricity, methane and hydrogen. The equipment can be set up within a few weeks, and each machine can process between five and 12 tonnes of plastic waste per day and produce up to 2.5MWh/tonne.
 
+
+--------------------------------------------------------------------------------------------------------------------------
+
+_**Literature reviews | Academic paper**_
+
 **Ingestion of marine debris by loggerhead sea turtles, Caretta caretta, in the Adriatic Sea**
 
 Link: https://www.sciencedirect.com/science/article/abs/pii/S0025326X10004297
@@ -145,7 +150,7 @@ The scientists advocated that to stop plastic pollution we must stop the source 
 up the ocean in parallel, as predictably as many as 51 trillion particles may be floating on the surface of
 the global oceans
 
-**Marine Microplastic Removal Tool **
+**Marine Microplastic Removal Tool**
 
 Link: https://patents.google.com/patent/US8944253B2/en
 
@@ -154,3 +159,24 @@ separating articles from sand. More specifically, the present invention revolves
 particle removal tool for use along beaches and shorelines for removing depos ited microplastics therealong. 
 The present invention provides a deployable mesh screen that utilizes electrostatic attraction to filter microplastic
  material from sifted sand.
+
+**Turning microplastics into nanoplastics through digestive fragmentation by Antarctic krilla**
+
+Link: https://www.nature.com/articles/s41467-018-03465-9
+
+Microplastics (plastics <5 mm diameter) are at the forefront of current environmental pollution research, however, little is known about the degradation of microplastics through ingestion. Here, by exposing Antarctic krill (Euphausia superba) to microplastics under acute static renewal conditions, we present evidence of physical size alteration of microplastics ingested by a planktonic crustacean. Ingested microplastics (31.5 µm) are fragmented into pieces less than 1 µm in diameter. However, the downsizing of microplastic by the krill might necessarily made it easier for the small marine lifes to ingest and cause new threat to the deep ocean, and it is very unlikely that krill could be a solution to plastic debris, said the lead researcher, Dr Amanda Dawson.
+
+**鏗鏘集：自食其膠 **
+
+Link: https://www.youtube.com/watch?v=aJRDwL8IrSI
+
+The documentary documented how plastic invaded into our food chain, exemplified with finding experts to analyze fishes, oyster and found large amount of plastic inside. 
+
+The Ocean Cleanup Technology Explained | System 001 | Cleaning Oceans 
+
+Link: https://www.youtube.com/watch?v=O1EAeNdTFHU
+
+Explains how the Ocean cleanup system works to capture plastics.
+
+
+
