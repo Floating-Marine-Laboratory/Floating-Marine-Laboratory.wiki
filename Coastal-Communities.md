@@ -137,10 +137,81 @@ Footnotes:
 
 ## Interviews feedback
 
-Residents in Discovery Bay
-- 
+**Residents in Discovery Bay.1**
+- There have been a lot of changes in the past decade . Once swimming near Stanley Bay , I noticed that the sea water was not so salty as I would recall from my young days swimming in Hebe Haven . Also, the water was not so ‘ silky ‘ as before . Frequently , I spot waste and rubbish floating in the sea or near the coast. 
+-  in a way the changes have affected me in that it may not be a pleasant view along the coast with rubbish ,  fishes may be contaminated
+-  I guess we have to reduce rubbish and waste in the seas , control pollutants from factories or south China areas. I sometimes see boats collecting rubbish but they are only small boats and there does not seem to be any systematic rubbish cleaning procedures , educating the public is also very important , and of course fewer constructions near the coastline or in the seas which may affect the marine systems.
+-   I quite like the idea of a floating marine laboratory for research , conservation , education and leisure. 
+-  Q7: If we were to build it, what do you think is the most important purpose of the lab? & Q8: what facilities do you think should be on there?
 
-Dana Winograd, Operations director at DB Green
+"A7&8: On research and conservation , part of the centre will be laboratories / function rooms / offices . The centre can look into preserving optimal sea quality and cultivating our own sea produce ( perhaps reviving oyster farms and fish or prawn farms ) . 
+On education , perhaps it can have a mini size Ocean Park /aquarium.
+On leisure, if there is space to walk into the open seas or go under the seas ( glass tunnel downwards ) , it would be fun for the public . "
+
+-  Q9: What features should it possess?
+
+"A9: Since the floating centre would most probably be located away from the traffic , we can arrange environmental friendly boats for shuttle."
+
+-  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
+
+"A10: Pollution and rubbish reduction."
+
+**Residents in Discovery Bay.2**
+
+Mr & Mrs Chung, 70 years old, Resident of Discovery Bay for 30 years Fishermen for 50 years
+-  I grew up with my parents being **fishermen**. I was a fisherman for years as well until I started working on land 15 years ago. I regularly go fishing twice a month, for around half a day each time.
+-   In the past decade, **water pollution** has become worse. **Water level has risen** as well. A lot of garbage has increased because there’s an increase in human population. Hong Kong has so many more people now compared to 10 years ago.
+-  There has been **a steep decrease in the amount of fish and seafood**. The fish couldn’t survive and reproduce. The food chain has been broken. **Overfishing** is a huge problem.
+-  We need to learn from foreign countries and **implement regulations on fishing** – **like restriction on what type of fish can be fished**, depending on its type, size and age, but this is very hard to implement in HK. Many **mainland fishermen** come over to HK seas. They always overfish and dive into the sea bed to catch as much seafood as possible, e.g. clams and prawns. By doing so, they are creating **a lack of biodiversity **in the ocean. Many species are unable to reproduce, which makes the ocean harder to fish for local fishermen. The amount of fish has drastically reduced. We used to fish around Lamma island. The pollution is so bad that we can see sea turtles eating plastics. 
+-  Q7: If we were to build it, what do you think is the most important purpose of the lab? 
+
+"A7: The floating marine laboratory should monitor illegal fishing activity and overfishing in HK sea territories, because of all the illegal overfishing that we witness when we’re out on the sea fishing. **The way they fish with the deep sea nets and deep sea divers is wrong.** they kill a lot of marine species in the process of fishing. The government can easily do a lot more with regulating and monitoring such activities. They need to **protect the rights and livelihood of local fishermen.** Monitor if mainland fishermen cross over illegally to capture HK fish. "
+
+-  Q9: What features should it possess?
+
+"A9: The main feature should be **monitoring** as well as have **education** program. The thing we think it should do is to **conserve fish biodiversity**, to aid the reproduction of the fish and **rebuild marine livelihood** and food chain in HK oceans. The best area to build is near Tsing ma bridge, near Discovery Bay and Kau Yi Chau, you can monitor HK seas (Lamma Island, Cheung Chau) as well as mainland seas from that area."
+
+-  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
+
+"A10: We think the biggest issue that we need to deal with is the **decreasing marine diversity**, and **overfishing**."
+
+**Residents in Tung Chung**
+
+-  I sometimes go fishing near Pakmong and sunny bay. Many people go cycling along the coast before the reclamation project. Now since there are many construction vehicles near the coast, the number of people along the coast has reduced significantly.
+-   It kills lots of fishes and dolphins as well.
+-  Q6: What do you think about building a floating marine laboratory by the coast?
+
+"A6: Maybe preserve an area for fishing and try to protect as much ocean as possible. Keep it clean and unaffected from the reclamation and Hong Kong ZhuHai Macao Bridge. These things(infrastructures) completely destroy the view. "
+
+-  Q7: If we were to build it, what do you think is the most important purpose of the lab? & Q8: what facilities do you think should be on there?
+
+"A7: Cleaning and protecting the marine lives."
+
+-  Q8: what facilities do you think should be on there?
+
+"A8: Maybe a gallery showing what we used to have, how much we lost because of the reclamation, the original coastal line etc."
+
+-  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
+
+"A10: The most urgent problem is definitely water pollution problems."
+
+**Residents in Heng Fa Chuen**
+
+-  I don't really spend time on it. Maybe just walking along the promenade.
+-  Typhoons have always been a big issue. Last year Mangkhut was really destructive. Typhoon is damaging our carpark, cutting off our electricity and thus when I save enough money I will just move away. It causes quite a lot of financial loss for me. Also trash and marine life were washed to the shore.
+-  Q6: What do you think about building a floating marine laboratory by the coast?
+
+"A6: Can you build a water purification device so that we don't need to buy the super expensive drinking water from mainland? Or maybe you can do some fish, squid or algae farming like a vertical farming tower in the sea. Hong Kong needs to be more self-sufficient."
+
+-  Q7: If we were to build it, what do you think is the most important purpose of the lab? 
+
+"A7: If you can do a coastal defense system then i would put it in first priority since i live near the coast and is a victim of it. But I don’t think you can do much about it."
+
+-  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
+
+"A10: The most urgent problem is the typhoon. Water pollution is also a very visible problem for us coastal communities."
+
+**Dana Winograd, Operations director at DB Green**
 -  small community promoting greener communities in Discovery Bay by organizing beach cleanups and educational tours etc
 -  have been organizing beaches cleanups for over 12 years
 -  in cooperation with Plasticfreeseas, another organization targeting plastic pollution problem in the ocean
@@ -156,16 +227,20 @@ Dana Winograd, Operations director at DB Green
 
 -  Q6: What do you think about building a floating marine laboratory by the coast?
 
-A6: People love interesting things like that. If its combined with waste collection or energy generation, it is good for educational purposes. However certain devices such as wind turbines would not be prefered. It may obstruct the views.
+"A6: People love interesting things like that. If its combined with waste collection or energy generation, it is good for educational purposes. However certain devices such as wind turbines would not be preferred. It may obstruct the views."
 
 -  Q7: If we were to build it, what do you think is the most important purpose of the lab? 
 
-A7: I would say education and research would be the top ones on my list. 
+"A7: I would say education and research would be the top ones on my list. "
 
 -  Q8: what facilities do you think should be on there?
 
-A8: Regarding researches, it could be anything, e.g. measuring amount of wastes,  studying the biodiversity near the coastal line. 
-Regarding education, you don't want to show them the rubbish. It is much better to show what's living there and how fantastic nature works so that people learn to appreciate it.
+"A8: Regarding researches, it could be anything, e.g. measuring amount of wastes,  studying the biodiversity near the coastal line. Regarding education, you don't want to show them the rubbish. It is much better to show what's living there and how fantastic nature works so that people learn to appreciate it."
+
+-  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
+
+"A10: Besides plastic pollution,  there are a lot of other pollution problems facing Hong Kong as well. For example chemical pollution issues ( from industries, medicines etc.), chemicals that are in our wastewater, I would say it(plastic pollution) is a big one but it's very hard for me to say it is the biggest problem. But I see it as a global problem.
+Plastic pollution problem is something that everybody can help solve, and that’s why we focus on plastics in particular."
 
 ## Interview feedback summary
 
