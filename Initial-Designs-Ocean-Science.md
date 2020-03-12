@@ -2,7 +2,7 @@
 
 # Initial Design 1 Ocean Science
 
-# Design Aim
+### Design Aim
 Based on research about Lantau Tomorrow Vision Island, dead zones and water circulations are the main conditions to concern about. The aim in this proposal is to design a floating island where can not only avoid creating dead zones, but also creating water circulation in order to disperse waste into the sea effectively. 
  
 **Artificial Biological Island**
