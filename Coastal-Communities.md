@@ -52,13 +52,12 @@ Also the project is only a remedy to the large scale reclamation project recreat
 Several places in Hong Kong were hit by red tides from November to the end of January in 2016  (SCMP, 2016)
 - killed 36 tonnes of stock, caused by Algae types included karenia papilionacea, karenia mikimotoi species.
 - as a result of warmer sea temperature, increase in nitrates and phosphates
-- environmental protection department claimed that it would set up surveillance of algae at all 26 fish culture zones.
+Environmental protection department claimed that it would set up surveillance of algae at all 26 fish culture zones.
 
-A group of experts in Florida have started a project called HABscope:
-A tool for use by citizen scientists to facilitate early warning of respiratory irritation caused by toxic blooms of Karenia brevis
-The study focused on blooms of microalga Karenia brevis in Florida, Texas and the Gulf of Mexico.
-The system is a microscope and an open-source machine-learning software called TensorFlow that can automatically identify the Karenia Brevis cells in the water sample. The computer used 58,819 images of K. brevis cells to compare and identify these cells.
+Taking Florida as example, a group of experts in Florida have started a project called HABscope, which is a tool for use by citizen to help monitor red tide. The open-source system helps scientists to facilitate early warning of respiratory irritation caused by toxic blooms of Karenia brevis.
+The study focused on blooms of microalga Karenia brevis in Florida, Texas and the Gulf of Mexico and the system is a microscope and an open-source machine-learning software called TensorFlow that can automatically identify the Karenia Brevis cells in the water sample. The computer used 58,819 images of K. brevis cells to compare and identify these cells.
 The goal of the project is to help aquaculture officials know when to close shellfish harvesting areas to protect the public from neurotoxic shellfish poisoning caused by eating these seafood containing red tide toxins.
+
 The project relies on the public engagement in collecting these water samples in different areas and volunteers were trained for that purpose. (Hardison DR, Holland WC, Currier RD, Kirkpatrick B, StumpfR, Fanara T,.et al. 2019)
 
 ## 5 SEAWEED FARMING VS FISHING
