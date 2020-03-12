@@ -73,7 +73,8 @@ In Hong Kong, an integrated culture of fish with mussels Perna virdis and seawee
 However in the Asia area, the nutrition needed for most species remains unknown and there is an urgent need for research into these nutritional requirements.
 
 Footnotes:
-Chan, Faith & Adekola, Olalekan & Ng, Cho & Mitchell, Gordon & Mcdonald, Adrian. _Coastal Flood-Risk Management Practice in Tai O, a Town in Hong Kong_. Environmental Practice. 15. 1-19. 10.1017/S1466046613000215. 2013.
+
+> Chan, Faith & Adekola, Olalekan & Ng, Cho & Mitchell, Gordon & Mcdonald, Adrian. _Coastal Flood-Risk Management Practice in Tai O, a Town in Hong Kong_. Environmental Practice. 15. 1-19. 10.1017/S1466046613000215. 2013.
 
 > Chen, Zimo. _Coastline to provide natural storm defense_. CHINADAILY. March 18, 2019. 
 > https://www.chinadailyhk.com/articles/70/229/171/1552884789451.html?fbclid=IwAR1KqP3Hd1-fzqr30ERIBCJVC3khGdfo4mJx1yelXTxzQdYAC-10q_Bu5E8
@@ -127,6 +128,7 @@ Chan, Faith & Adekola, Olalekan & Ng, Cho & Mitchell, Gordon & Mcdonald, Adrian.
 5. What do you think should be done to the coast to protect your community?
 
 **Feedback for design**
+
 6. What do you think about building a floating marine laboratory by the coast?
 7. If we were to build it, what do you think is the most important purpose of the lab? (for research, for cleaning the ocean, for conserve biodiversity, for coastal defence, for signaling etc)
 8. what facilities do you think should be on there? (for public/ for scientists)
@@ -134,3 +136,48 @@ Chan, Faith & Adekola, Olalekan & Ng, Cho & Mitchell, Gordon & Mcdonald, Adrian.
 10. What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
 
 ## Interviews feedback
+
+Residents in Discovery Bay
+- 
+
+Dana Winograd, Operations director at DB Green
+-  small community promoting greener communities in Discovery Bay by organizing beach cleanups and educational tours etc
+-  have been organizing beaches cleanups for over 12 years
+-  in cooperation with Plasticfreeseas, another organization targeting plastic pollution problem in the ocean
+-  in 12 years they have done over 450 beach cleanups 
+-  in 2019, they did 72 cleanups. However these 72 cleanups did not count the extra cleanups after typhoons
+-  because of the typhoon in 2018, they did around 20 extra cleanups
+-  Types of trash : majority being packaging, as well as lunchbox, cutlery etc. Most are not identifiable because they have been in the water for too long.
+-  collect 100 kg per cleanups easily. Sometimes it goes up to 350 kg, depending on the weather.(Rainy day has more trashes wash into the sea)
+-  need to engage people and make sure they see the problem of plastic pollution and stop using plastic and would clean up after themselves
+-  Q: Automation in trash collecting?
+
+"A: I think we need both (automation and by hands). If we could get those to clean up the ocean it would be great but it's really important to engage people. The goal is to stop using so much plastics and try to figure how we can stop plastic getting in the ocean."
+
+-  Q6: What do you think about building a floating marine laboratory by the coast?
+
+A6: People love interesting things like that. If its combined with waste collection or energy generation, it is good for educational purposes. However certain devices such as wind turbines would not be prefered. It may obstruct the views.
+
+-  Q7: If we were to build it, what do you think is the most important purpose of the lab? 
+
+A7: I would say education and research would be the top ones on my list. 
+
+-  Q8: what facilities do you think should be on there?
+
+A8: Regarding researches, it could be anything, e.g. measuring amount of wastes,  studying the biodiversity near the coastal line. 
+Regarding education, you don't want to show them the rubbish. It is much better to show what's living there and how fantastic nature works so that people learn to appreciate it.
+
+## Interview feedback summary
+
+Findings:
+Automation in waste collection is a must but education on how those wastes got there is even more important. Changing human behavior will have a better chance in solving ocean waste problem. Moreover, waste collection is still very labour dependent and time consuming. There still isn’t a systematic way of collecting waste on ocean. 
+
+Proposed program on our floating platform:
+-  Automated Waste collection using AI or computer programs
+-  Seawall along the coast 
+-  Conservation in marine biodiversity
+-  Marine/coastal energy harvestation 
+
+
+
+
