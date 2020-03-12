@@ -8,5 +8,5 @@
 2. [Coastal Communities](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Coastal-Communities): Gavin Lee, Jessica Mary Tsang, Canossa Chan
 3. [Ocean Science](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Ocean-Science): Mundle, Huang Shidan, Nathan Sin
 4. [Fisherman, Seafood](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Fisherman,-Seafood): Zhengyu，CheongKit, Houzhe
-5. [NGO, Eco-Activism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Eco-Activism): Lau Ho Chuen, Maxwell
+5. [NGO, Eco-Activism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Eco-Activism): Lau Ho Chuen, Maxwell, Yuen Ka Ho, Kelvin
 6. [Tourism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Tourism): Max
