@@ -211,10 +211,10 @@ Mr & Mrs Chung, 70 years old, Resident of Discovery Bay for 30 years Fishermen f
 
 -  Q10: What is the most critical area of marine ecosystem/ coastal defense research that we should focus on, especially in the site context of Hong Kong?
 
-"A10: The most urgent problem is the** typhoon. Water pollution** is also a very visible problem for us coastal communities."
+"A10: The most urgent problem is the **typhoon**. **Water pollution** is also a very visible problem for us coastal communities."
 
 **Dana Winograd, Operations director at DB Green**
--  small community promoting greener communities in Discovery Bay by **organizing beach cleanups** and **educational tours **etc
+-  small community promoting greener communities in Discovery Bay by **organizing beach cleanups** and **educational tours**
 -  have been organizing beaches cleanups for over 12 years
 -  in cooperation with Plasticfreeseas, another organization targeting plastic pollution problem in the ocean
 -  in 12 years they have done over 450 beach cleanups 
