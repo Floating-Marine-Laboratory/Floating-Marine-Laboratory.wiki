@@ -1,4 +1,4 @@
-**Author:**
+**Author: James**
 
 # Initial Design 1 Urban Waterfront - Water edge treatment
 
