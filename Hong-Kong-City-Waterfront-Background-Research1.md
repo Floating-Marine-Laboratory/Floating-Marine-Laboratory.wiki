@@ -1,6 +1,3 @@
-![Arch7382_CityWaterfrontInterviews_james64](https://user-images.githubusercontent.com/61039964/76584403-c52d7d00-6516-11ea-9c24-4802c0ab299e.jpg)
-![Arch7382_CityWaterfrontInterviews_james65](https://user-images.githubusercontent.com/61039964/76584406-c6f74080-6516-11ea-9c1e-0b4de80aa0f9.jpg)
-![Arch7382_CityWaterfrontInterviews_james66](https://user-images.githubusercontent.com/61039964/76584407-c6f74080-6516-11ea-8154-81eb90229855.jpg)
 ![Arch7382_CityWaterfrontInterviews_james2](https://user-images.githubusercontent.com/61039964/76584408-c78fd700-6516-11ea-9b84-7d3cee677aac.jpg)
 ![Arch7382_CityWaterfrontInterviews_james3](https://user-images.githubusercontent.com/61039964/76584409-c8286d80-6516-11ea-9ae6-fb03779d3c18.jpg)
 ![Arch7382_CityWaterfrontInterviews_james4](https://user-images.githubusercontent.com/61039964/76584410-c8286d80-6516-11ea-9368-54a960dea218.jpg)
@@ -63,3 +60,6 @@
 ![Arch7382_CityWaterfrontInterviews_james61](https://user-images.githubusercontent.com/61039964/76584504-de362e00-6516-11ea-851a-fe79ff34aa14.jpg)
 ![Arch7382_CityWaterfrontInterviews_james62](https://user-images.githubusercontent.com/61039964/76584506-decec480-6516-11ea-8643-cb956a955aff.jpg)
 ![Arch7382_CityWaterfrontInterviews_james63](https://user-images.githubusercontent.com/61039964/76584507-decec480-6516-11ea-97a5-75825ee85194.jpg)
+![Arch7382_CityWaterfrontInterviews_james64](https://user-images.githubusercontent.com/61039964/76584403-c52d7d00-6516-11ea-9c24-4802c0ab299e.jpg)
+![Arch7382_CityWaterfrontInterviews_james65](https://user-images.githubusercontent.com/61039964/76584406-c6f74080-6516-11ea-9c1e-0b4de80aa0f9.jpg)
+![Arch7382_CityWaterfrontInterviews_james66](https://user-images.githubusercontent.com/61039964/76584407-c6f74080-6516-11ea-8154-81eb90229855.jpg)
