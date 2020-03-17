@@ -1,5 +1,7 @@
 Authors: Ceci, Oswin, James
 
+***
+
 **James's Research**
 ![Arch7382_CityWaterfrontInterviews_james2](https://user-images.githubusercontent.com/61039964/76584408-c78fd700-6516-11ea-9b84-7d3cee677aac.jpg)
 ![Arch7382_CityWaterfrontInterviews_james3](https://user-images.githubusercontent.com/61039964/76584409-c8286d80-6516-11ea-9ae6-fb03779d3c18.jpg)
@@ -69,5 +71,11 @@ Authors: Ceci, Oswin, James
 
 
 
+***
+
 
 **Oswin & Ceci's research**
+
+
+
+
