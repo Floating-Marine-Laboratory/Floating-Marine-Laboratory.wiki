@@ -105,6 +105,14 @@ Authors: Ceci, Oswin, James
 ![ARCH7382 Floating Marine Laboratory (1)_page-0028](https://user-images.githubusercontent.com/61040505/76869113-c954f400-68a2-11ea-90c5-e15b169c4c82.jpg)
 
 
+***
+Interview Transcript with Mr. Wong
+
+![Mr  Wong interview transcript (1)_page-0001](https://user-images.githubusercontent.com/61040505/76869570-7f204280-68a3-11ea-8d57-d3d411e6fed0.jpg)
+![Mr  Wong interview transcript (1)_page-0002](https://user-images.githubusercontent.com/61040505/76869574-81829c80-68a3-11ea-9ffc-27075dc70580.jpg)
+![Mr  Wong interview transcript (1)_page-0003](https://user-images.githubusercontent.com/61040505/76869576-821b3300-68a3-11ea-9d56-2ac0c598dce1.jpg)
+![Mr  Wong interview transcript (1)_page-0004](https://user-images.githubusercontent.com/61040505/76869578-82b3c980-68a3-11ea-9d59-8a10ab6b1a56.jpg)
+
 
 
 
