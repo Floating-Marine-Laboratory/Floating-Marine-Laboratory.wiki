@@ -28,11 +28,9 @@ To maximize use of deadzone areas, we are gonna to design prototype of floating 
 
 **Micro Prototypes**
 Solar panel & Collecting algae
-file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/image001_hafjvq.jpg
-file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/algaewheels_01-1024x682.jpeg
 
 Prototype
-file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/design%201/micro.PNG
+![](https://www.picturepaste.ca/image/L3pr)
 
 **Macro Prototypes**
 Algae Farm & Otec System
