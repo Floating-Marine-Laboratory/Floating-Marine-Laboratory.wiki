@@ -18,3 +18,7 @@ Zhang Houzhe's first design
 CHAN Cheong Kit's first design
 ![Chan](https://user-images.githubusercontent.com/61040474/76525652-346b8880-64a7-11ea-8047-dce7b5717ae2.jpg)
 
+![design_02_01](https://user-images.githubusercontent.com/61073027/77083763-f89d6980-6a38-11ea-851a-28caf587592a.jpg)
+![design_02_02](https://user-images.githubusercontent.com/61073027/77083769-fb985a00-6a38-11ea-8aec-ef635c16cf8e.jpg)
+![design_02_03](https://user-images.githubusercontent.com/61073027/77083773-fd621d80-6a38-11ea-98ad-93b173ec541a.jpg)
+![design_02_04](https://user-images.githubusercontent.com/61073027/77083781-005d0e00-6a39-11ea-9534-48ab2ef5bc1e.jpg)
