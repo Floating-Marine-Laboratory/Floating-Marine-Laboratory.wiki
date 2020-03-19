@@ -28,12 +28,27 @@ To maximize use of deadzone areas, we are gonna to design prototype of floating 
 
 **Micro Prototypes**
 
-Solar panel & Collecting algae
+_Solar panel & Collecting algae_
 
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/image001_hafjvq.jpg)
 
-Prototype
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/algaewheels_01-1024x682.jpeg)
+
+_Prototype_
+
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/micro.PNG)
 
 
 **Macro Prototypes**
 
-Algae Farm & Otec System
+_Algae Farm & Otec System_
+
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/8891313.jpg)
+
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Offshore_OTEC_Diagram_900x489.png)
+
+_Prototype_
+
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Capture.PNG)
+
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/otec%20system.PNG)
