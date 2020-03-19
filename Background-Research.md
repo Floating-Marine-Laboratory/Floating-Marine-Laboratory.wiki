@@ -4,9 +4,10 @@
 [Link to source image - editable](https://docs.google.com/drawings/d/1IexWN-p4JW50I8DMZMkxlT56xevfJIrMG4Cgwk2wzMw/edit?usp=sharing)
 
 # Areas of interest and groups
-1. [Urban Waterfront](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/City-Waterfront): Ceci, Oswin, James
-2. [Coastal Communities](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Coastal-Communities): Gavin Lee, Jessica Mary Tsang, Canossa Chan
-3. [Ocean Science](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Ocean-Science): Nathan Sin, Silver Wu
-4. [Fisherman, Seafood](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Fisherman,-Seafood): Zhengyu，CheongKit, Houzhe
-5. [NGO, Eco-Activism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Eco-Activism): Lau Ho Chuen, Maxwell, Yuen Ka Ho, Kelvin
-6. [Tourism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Tourism): Max
+1. [Urban Waterfront_A](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/City-Waterfront): James
+2. [Urban Waterfront_B](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/City-Waterfront_B): Ceci Wong, Oswin Yeung
+3. [Coastal Communities](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Coastal-Communities): Gavin Lee, Jessica Mary Tsang, Canossa Chan
+4. [Ocean Science](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Ocean-Science): Nathan Sin, Silver Wu
+5. [Fisherman, Seafood](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Fisherman,-Seafood): Zhengyu，CheongKit, Houzhe
+6. [NGO, Eco-Activism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Eco-Activism): Lau Ho Chuen, Maxwell, Yuen Ka Ho, Kelvin
+7. [Tourism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Tourism): Max
