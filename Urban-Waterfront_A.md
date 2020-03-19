@@ -1,8 +1,5 @@
-Authors: Ceci, Oswin, James
+Authors: James
 
-***
-
-**James's Research**
 ![Arch7382_CityWaterfrontInterviews_james2](https://user-images.githubusercontent.com/61039964/76584408-c78fd700-6516-11ea-9b84-7d3cee677aac.jpg)
 ![Arch7382_CityWaterfrontInterviews_james3](https://user-images.githubusercontent.com/61039964/76584409-c8286d80-6516-11ea-9ae6-fb03779d3c18.jpg)
 ![Arch7382_CityWaterfrontInterviews_james4](https://user-images.githubusercontent.com/61039964/76584410-c8286d80-6516-11ea-9368-54a960dea218.jpg)
@@ -68,41 +65,6 @@ Authors: Ceci, Oswin, James
 ![Arch7382_CityWaterfrontInterviews_james64](https://user-images.githubusercontent.com/61039964/76584403-c52d7d00-6516-11ea-9c24-4802c0ab299e.jpg)
 ![Arch7382_CityWaterfrontInterviews_james65](https://user-images.githubusercontent.com/61039964/76584406-c6f74080-6516-11ea-9c1e-0b4de80aa0f9.jpg)
 ![Arch7382_CityWaterfrontInterviews_james66](https://user-images.githubusercontent.com/61039964/76584407-c6f74080-6516-11ea-8154-81eb90229855.jpg)
-
-
-
-***
-
-
-**Oswin & Ceci's research**
-![ARCH7382 Floating Marine Laboratory (1)_page-0001](https://user-images.githubusercontent.com/61040505/76868881-7aa75a00-68a2-11ea-873e-f5e2f24a8456.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0002](https://user-images.githubusercontent.com/61040505/76868886-7d09b400-68a2-11ea-8e5e-2c1cef9929a7.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0003](https://user-images.githubusercontent.com/61040505/76868892-7ed37780-68a2-11ea-8c2e-c4dfc522a812.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0004](https://user-images.githubusercontent.com/61040505/76868897-8135d180-68a2-11ea-858f-f9d8314f64e2.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0005](https://user-images.githubusercontent.com/61040505/76868902-82ff9500-68a2-11ea-80e6-0388534da082.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0006](https://user-images.githubusercontent.com/61040505/76868912-85fa8580-68a2-11ea-8983-a7ae1529107a.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0007](https://user-images.githubusercontent.com/61040505/76868947-927ede00-68a2-11ea-8989-499239bf029a.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0008](https://user-images.githubusercontent.com/61040505/76868957-94e13800-68a2-11ea-85c9-f2c632e71113.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0009](https://user-images.githubusercontent.com/61040505/76868967-96aafb80-68a2-11ea-83b3-b8035309ac6d.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0010](https://user-images.githubusercontent.com/61040505/76868973-990d5580-68a2-11ea-9634-fa3b9e8d5f12.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0011](https://user-images.githubusercontent.com/61040505/76868979-9ad71900-68a2-11ea-8a77-410e69ff3228.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0012](https://user-images.githubusercontent.com/61040505/76868983-9ca0dc80-68a2-11ea-8738-c1bfc019a692.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0013](https://user-images.githubusercontent.com/61040505/76869001-a0346380-68a2-11ea-9628-0686dd265c24.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0014](https://user-images.githubusercontent.com/61040505/76869005-a1fe2700-68a2-11ea-9654-33ed149bf77e.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0015](https://user-images.githubusercontent.com/61040505/76869011-a3c7ea80-68a2-11ea-853b-65bd78ee6640.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0016](https://user-images.githubusercontent.com/61040505/76869021-a62a4480-68a2-11ea-9bc7-99ff58b98ce1.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0017](https://user-images.githubusercontent.com/61040505/76869024-a7f40800-68a2-11ea-9b39-28ecd3ed45fc.jpg)
-![ARCH7382 Floating Marine Laboratory (1)_page-0018](https://user-images.githubusercontent.com/61040505/76869058-b5a98d80-68a2-11ea-9f4d-143badf24933.jpg)
-
-
-***
-Interview Transcript with Mr. Wong
-
-![Mr  Wong interview transcript (1)_page-0001](https://user-images.githubusercontent.com/61040505/76869570-7f204280-68a3-11ea-8d57-d3d411e6fed0.jpg)
-![Mr  Wong interview transcript (1)_page-0002](https://user-images.githubusercontent.com/61040505/76869574-81829c80-68a3-11ea-9ffc-27075dc70580.jpg)
-![Mr  Wong interview transcript (1)_page-0003](https://user-images.githubusercontent.com/61040505/76869576-821b3300-68a3-11ea-9d56-2ac0c598dce1.jpg)
-![Mr  Wong interview transcript (1)_page-0004](https://user-images.githubusercontent.com/61040505/76869578-82b3c980-68a3-11ea-9d59-8a10ab6b1a56.jpg)
-
 
 
 
