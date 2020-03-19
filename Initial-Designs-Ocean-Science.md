@@ -16,3 +16,29 @@ The other concern is the water circulation. When there is a big reclamation in O
 
 
 ![IMG_4565](https://user-images.githubusercontent.com/61040565/76562330-1ff7b200-64e0-11ea-9654-aa10c372d4ef.jpg)
+
+## Design 2
+To maximize use of deadzone areas, we are gonna to design prototype of floating laboratory in deadzone with several business models.
+
+1. Solar panel
+2. Collecting algae 
+3. Algae farm
+4. Otec system
+5. floating waste treatment plant
+
+**Micro Prototypes**
+Solar panel & Collecting algae
+file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/image001_hafjvq.jpg
+file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/algaewheels_01-1024x682.jpeg
+
+Prototype
+file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/design%201/micro.PNG
+
+**Macro Prototypes**
+Algae Farm & Otec System
+file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/8891313.jpg
+file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/Offshore_OTEC_Diagram_900x489.png
+
+file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/design%201/Capture.PNG
+file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/design%201/otec%20system.PNG
+
