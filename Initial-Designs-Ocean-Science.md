@@ -27,10 +27,13 @@ To maximize use of deadzone areas, we are gonna to design prototype of floating 
 5. floating waste treatment plant
 
 **Micro Prototypes**
+
 Solar panel & Collecting algae
-![](https://ibb.co/2N1d4qC)
+
+
 Prototype
 
 
 **Macro Prototypes**
+
 Algae Farm & Otec System
