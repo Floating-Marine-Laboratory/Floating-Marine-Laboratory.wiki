@@ -37,6 +37,4 @@ Algae Farm & Otec System
 file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/8891313.jpg
 file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/Offshore_OTEC_Diagram_900x489.png
 
-file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/design%201/Capture.PNG
-file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/design%201/otec%20system.PNG
-
+![](file:///D:/Master%20Arch/Master%20Year%201%20Sem%202/Marine%20Floating%20Lab/Initial%20Design/Ref/8891313.jpg)
