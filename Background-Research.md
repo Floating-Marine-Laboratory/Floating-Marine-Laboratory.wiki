@@ -5,7 +5,7 @@
 
 # Areas of interest and groups
 1. [Urban Waterfront_A](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/City-Waterfront): James
-2. [Urban Waterfront_B](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/City-Waterfront_B): Ceci Wong, Oswin Yeung
+2. [Urban Waterfront_B](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Urban-Waterfront_B): Ceci Wong, Oswin Yeung
 3. [Coastal Communities](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Coastal-Communities): Gavin Lee, Jessica Mary Tsang, Canossa Chan
 4. [Ocean Science](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Ocean-Science): Nathan Sin, Silver Wu
 5. [Fisherman, Seafood](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Fisherman,-Seafood): Zhengyu，CheongKit, Houzhe
