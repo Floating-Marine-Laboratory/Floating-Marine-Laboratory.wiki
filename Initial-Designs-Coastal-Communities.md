@@ -28,7 +28,7 @@ Footnotes:
 - Is the platform a ship? Mobility?
 - Is there an anchor? How does the platform float? Stability?
 - What is the material of the platform?
-- how to test sea level rise if platform is floating? Maybe we can only do electricity generation, instead of alarm system?
-- Add trash to net diagram to show better 
+- How do we test sea level rise if the platform is floating? Maybe we can only do electricity generation, instead of alarm system?
+- Add trash to net diagram to show better. 
 - How do you clean the trash net?
 - Where does our coral reef or marine life come from? Maybe just foster fish & algae?
