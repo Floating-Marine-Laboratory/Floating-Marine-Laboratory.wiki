@@ -1,4 +1,4 @@
-**Author:**
+**Author:** Canossa Chan, Gavin Lee, Jessica Mary Tsang
 
 # **Initial Design 1**
 
