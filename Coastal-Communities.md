@@ -258,3 +258,18 @@ Proposed program on our floating platform:
 -  Seawall along the coast 
 -  Conservation in marine biodiversity
 -  Marine/coastal energy harvestation 
+
+# **Preliminary Designs**
+
+## The Design
+
+
+## Feedback and Questions to Consider
+- key user
+- is it a ship? Mobility?
+- anchor? How to float? Stability?
+- Material of platform
+- how to test sea level ride if platform is floating? Maybe can only do electricity generation, instead of alarm system?
+- add trash to net diagram to show better 
+- how to clean the trash net 
+- where does our coral reef or marine life come from? Maybe just fish & algae better?
