@@ -8,3 +8,8 @@
 ![ARCH7382 Floating Marine Laboratory (1)_page-0026](https://user-images.githubusercontent.com/61040505/76869104-c5c16d00-68a2-11ea-8cf2-205b45b1b0a8.jpg)
 ![ARCH7382 Floating Marine Laboratory (1)_page-0027](https://user-images.githubusercontent.com/61040505/76869110-c78b3080-68a2-11ea-89a1-812391086103.jpg)
 ![ARCH7382 Floating Marine Laboratory (1)_page-0028](https://user-images.githubusercontent.com/61040505/76869113-c954f400-68a2-11ea-90c5-e15b169c4c82.jpg)
+
+***
+## Feedback / comment / suggestion from NGO, Eco-Activism group:
+- More condense to start with (scalable from 1 platform onwards to show the potential to eventually reaching a larger scale structure)
+- Be more sensitive in balancing research and cultural orientation. 
