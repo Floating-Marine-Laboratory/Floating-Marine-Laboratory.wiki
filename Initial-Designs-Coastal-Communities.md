@@ -21,7 +21,7 @@ Footnotes:
 ![device 3,4](https://user-images.githubusercontent.com/61040180/77137466-10143b00-6aa9-11ea-8cfb-8105e8c0fda9.jpg)
 ![plans and program](https://user-images.githubusercontent.com/61040180/77137478-17d3df80-6aa9-11ea-8709-93a509c91282.jpg)
 ![axon](https://user-images.githubusercontent.com/61040180/77137479-1aced000-6aa9-11ea-9c33-fd22aa2d64f4.jpg)
-[site research.pdf](https://github.com/RWTH-EBC/AixLib/files/4357957/site.research.pdf)
+![site research](https://user-images.githubusercontent.com/61040180/77137516-43ef6080-6aa9-11ea-8687-62532a2c86a2.jpg)
 
 ## Feedback and Questions to Consider
 - key user
