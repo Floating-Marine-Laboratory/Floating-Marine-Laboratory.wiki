@@ -12,3 +12,8 @@
 ![0313_Wateredgedesign_jpg-07](https://user-images.githubusercontent.com/61039964/77132339-06370b80-6a9a-11ea-8940-900fc6521fb2.png)
 ![0313_Wateredgedesign_jpg-06](https://user-images.githubusercontent.com/61039964/77132393-3f6f7b80-6a9a-11ea-891a-cb18d02b2642.png)
 
+Initial Feedbacks:
+- Explore the time people to use dry mud areas - dry so they can walk on the mud
+- Consider how you market the design - create something attractive and fun - like ecology, shells picking, children water play, programs that make the site special
+- Maintenance issue - when storm strikes how to manage the area
+- Soil/ Mud retention design - how to contain mud within the rip-rap wall - now the gaps between boulders are large
