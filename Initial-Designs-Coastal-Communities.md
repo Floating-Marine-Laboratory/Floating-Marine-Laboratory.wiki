@@ -16,11 +16,13 @@ Footnotes:
 # **Initial Design 2**
 
 ## The Design
-![](file:///D:/masters%20year%201%20sem%202/marine%20floating%20lab/20200319%20design%20development/design%20concept.jpg)
-![](file:///D:/masters%20year%201%20sem%202/marine%20floating%20lab/20200319%20design%20development/device%201,2.jpg)
-![](file:///D:/masters%20year%201%20sem%202/marine%20floating%20lab/20200319%20design%20development/device%203,4.jpg)
-![](file:///D:/masters%20year%201%20sem%202/marine%20floating%20lab/20200319%20design%20development/plans%20and%20program.jpg)
-![](file:///D:/masters%20year%201%20sem%202/marine%20floating%20lab/20200319%20design%20development/axon.jpg)
+![design concept](https://user-images.githubusercontent.com/61040180/77137459-0ab6f080-6aa9-11ea-9481-46c3f96be849.jpg)
+![device 1,2](https://user-images.githubusercontent.com/61040180/77137463-0e4a7780-6aa9-11ea-81b5-e94ac67a0563.jpg)
+![device 3,4](https://user-images.githubusercontent.com/61040180/77137466-10143b00-6aa9-11ea-8cfb-8105e8c0fda9.jpg)
+![plans and program](https://user-images.githubusercontent.com/61040180/77137478-17d3df80-6aa9-11ea-8709-93a509c91282.jpg)
+![axon](https://user-images.githubusercontent.com/61040180/77137479-1aced000-6aa9-11ea-9c33-fd22aa2d64f4.jpg)
+[site research.pdf](https://github.com/RWTH-EBC/AixLib/files/4357957/site.research.pdf)
+
 ## Feedback and Questions to Consider
 - key user
 - is it a ship? Mobility?
