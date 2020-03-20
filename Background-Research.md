@@ -4,7 +4,7 @@
 [Link to source image - editable](https://docs.google.com/drawings/d/1IexWN-p4JW50I8DMZMkxlT56xevfJIrMG4Cgwk2wzMw/edit?usp=sharing)
 
 # Areas of interest and groups
-1. [Urban Waterfront_A](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Urban-Waterfront): James
+1. [Urban Waterfront_A](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/City-Waterfront): James
 2. [Urban Waterfront_B](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Urban-Waterfront_B): Ceci Wong, Oswin Yeung
 3. [Coastal Communities](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Coastal-Communities): Gavin Lee, Jessica Mary Tsang, Canossa Chan
 4. [Ocean Science](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Ocean-Science): Nathan Sin, Silver Wu
