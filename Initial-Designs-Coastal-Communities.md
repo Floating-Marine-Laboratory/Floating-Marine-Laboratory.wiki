@@ -24,11 +24,11 @@ Footnotes:
 ![site research](https://user-images.githubusercontent.com/61040180/77137516-43ef6080-6aa9-11ea-8687-62532a2c86a2.jpg)
 
 ## Feedback and Questions to Consider
-- key user
-- is it a ship? Mobility?
-- anchor? How to float? Stability?
-- Material of platform
-- how to test sea level ride if platform is floating? Maybe can only do electricity generation, instead of alarm system?
-- add trash to net diagram to show better 
-- how to clean the trash net 
-- where does our coral reef or marine life come from? Maybe just fish & algae better?
+- Who is the key user?
+- Is the platform a ship? Mobility?
+- Is there an anchor? How does the platform float? Stability?
+- What is the material of the platform?
+- how to test sea level rise if platform is floating? Maybe we can only do electricity generation, instead of alarm system?
+- Add trash to net diagram to show better 
+- How do you clean the trash net?
+- Where does our coral reef or marine life come from? Maybe just foster fish & algae?
