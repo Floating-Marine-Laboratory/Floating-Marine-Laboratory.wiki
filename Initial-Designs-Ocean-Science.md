@@ -26,7 +26,7 @@ To maximize use of deadzone areas, we are gonna to design prototype of floating 
 4. Otec system
 5. floating waste treatment plant
 
-**Micro Prototypes**
+### **Micro Prototypes**
 
 _Solar panel & Collecting algae_
 
@@ -34,21 +34,27 @@ _Solar panel & Collecting algae_
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/algaewheels_01-1024x682.jpeg)
 
-_Prototype_
+### Prototype
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/micro.PNG)
 
 
-**Macro Prototypes**
+### **Macro Prototypes**
 
-_Algae Farm & Otec System_
+### _Algae Farm & Otec System_
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/8891313.jpg)
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Offshore_OTEC_Diagram_900x489.png)
 
-_Prototype_
+### Prototype
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Capture.PNG)
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/otec%20system.PNG)
+
+## Materials - Floating Conrete
+
+Floating concrete is a solid composite product made of reinforced concrete and lightweight impermeable material and it manages to offset the heavy weight of a typical concrete and hence the overall of floating concrete is lighter than water. Moreover, it is more durable and better maintenance than timber or other materials. 
+
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Oswego1.jpg)
