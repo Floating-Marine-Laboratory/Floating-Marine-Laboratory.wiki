@@ -28,23 +28,8 @@ As much as possible we will use measurable criteria from the industry, and frequ
 
 # Planning
 ## Small Scale Design (remotely)
-1. Feb 07, 11:00-13:00, Lecture and presentation by ocean scientists. Designing for research and exploration. Github Wiki. 
-2. Feb 14, 11:00-13:00, Sharing with ocean industrialists and conservation groups. Designing for exploitation, business and conservation. 
-* Feb 21, 11:00-13:00, Recess. Interviews
-* Feb 28, 11:00-13:00, Recess. Interviews
-3. Mar 06, 11:00-13:00, Ship design, platform design. Stability, Speed [Cesar, Etienne] / HKU Ocean Research Alliance Gray, David, Kenneth]
-4. Mar 13, 11:00-13:00, 1/3 Crit. Presentation of Designs to Stakeholders for feedback (on Zoom)
-
+March 27, 11:00-13:00, 1/3 Presentation. Sharing with experts and get feedback on individual designs.  
 ## Medium Scale Model (in person)
-5. Mar 20, 11:00-13:00, Ocean Sensors, Citizen Science [Shannon, Jeff]
-6. Mar 27, 11:00-13:00, Energy, Data. Onboard systems [Cedric, Francis]
-7. Apr 03, 11:00-13:00, Ocean data, mapping. Design Collaboration tools, Github versioning. Fusion 360 [Ken, Eddie]
-* Apr 10, Public Holiday
-8. Apr 17, 11:00-13:00,  2/3 Crit, small groups prototypes on the water
-
 ## Large Scale Prototype (in person, on-site)
-9. Apr 24, 11:00-13:00, Getting to one design. Plan construction. Distribute individual roles. 
-* May 1, Public Holiday (Build)
-10. May 8, 11:00-13:00, Build
-11. May 15, 11:00-13:00, Build and test in the water
-12. May 22, 11:00-13:00, 3/3 Show - Final Crit. Sharing with stakeholders and the local community.
+May 22, 11:00-13:00, 3/3 Show - Final Crit. Sharing with stakeholders and the local community.
+The planning day to day is maintained on the [Google Doc](https://docs.google.com/document/d/1_F7JANGswgWiD_IbHQKolgqkZA33SZAd__AngIsY07o/edit) where it is easier to edit and comment. 
