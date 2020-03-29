@@ -1,7 +1,11 @@
-0. [Wiki Home](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki)
-1. [Methodology](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Methodology)
-2. [Background Research](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Background-Research)
-3. [Initial Designs](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs)
-4. Models
-5. Prototype
-6. Conclusions
+1. [Landing Page](https://floating-marine-laboratory.github.io/Floating-Marine-Laboratory/)
+2. [Brief and timeline](https://docs.google.com/document/d/1_F7JANGswgWiD_IbHQKolgqkZA33SZAd__AngIsY07o/edit)
+3. [Wiki](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki)
+4. [Methodology](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Methodology)
+5. [Background Research](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Background-Research)
+6. [Individuals Designs](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs)
+7. [Group Model](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Group-Model-for-Design-Research) 
+8. [Construction Planning](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Construction-Planning)
+8. [Prototype](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Prototype-Documentation)
+9. [Conclusions](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Conclusions)
+10. [Further Research](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Further-Research)
