@@ -1,8 +1,8 @@
-1. [Urban Waterfront_A](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Urban-Waterfront): James
-1. [Urban Waterfront_B](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Urban-Waterfront_B): Ceci Wong, Oswin Yeung
-3. [Coastal Communities](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Coastal-Communities): Gavin Lee, Jessica Mary Tsang, Canossa Chan
-4. [Ocean Science](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Ocean-Science): Nathan Sin, Silver Wu
-5. [Fishermen, Seafood](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Fisherman,-Seafood): Zhengyu，CheongKit, Houzhe
-6. [NGO, Eco-Activism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-NGO,-Eco-Activism): Lau Ho Chuen, Maxwell
-7. [Tourism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Tourism): Max
-8. [Shipping & Transportation](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Design---Shipping-&-Transportation): Cena Lu
+1. [Urban Waterfront_A](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Urban-Waterfront): [Ng Kwok Jing James](https://github.com/James-Ngkj)
+1. [Urban Waterfront_B](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Urban-Waterfront_B): [Wong Tsz Ching Ceci](https://github.com/ceciw), [Yeung Hin Oswin](https://github.com/OswinYH)
+3. [Coastal Communities](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Coastal-Communities): Gavin Lee, [Tsang Hoi Lam Jessica Mary](https://github.com/jessmarytsang), [Chan Yuet Sum Canossa](https://github.com/canoss)
+4. [Ocean Science](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Ocean-Science): [Sin Chung Kei Nathan](https://github.com/nsck1), [Wu Ho Ting Silver](https://github.com/silverwuht)
+5. [Fishermen, Seafood](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Fisherman,-Seafood): [Sun Zhengyu](https://github.com/zyusun)，[Chan Cheong Kit](https://github.com/cheongkit), [Zhang Houzhe](https://github.com/Houzhe-Zhang)
+6. [NGO, Eco-Activism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-NGO,-Eco-Activism): [Lau Ho Chuen Maxwell](https://github.com/lhcmaxwell), [Lau Ho Chuen Maxwell](https://github.com/lhcmaxwell)
+7. [Tourism](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Tourism): [Kaufmann Maximilian Ferdinand](https://github.com/m-kauf)
+8. [Shipping & Transportation](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Design---Shipping-&-Transportation): [Lu Xiner Cena](https://github.com/cenalu)
