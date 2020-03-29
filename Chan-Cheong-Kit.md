@@ -1,9 +1,10 @@
-# Name: Chan Cheong Kit 
-
-Date: 
-
-Group: ["Fishermen, Seafood"](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Fisherman,-Seafood) with [Sun Zhengyu](https://github.com/zyusun) and [Zhang Houzhe](https://github.com/Houzhe-Zhang)
+* Name: Chan Cheong Kit 
+* Group: ["Fishermen, Seafood"](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Fisherman,-Seafood) with [Sun Zhengyu](https://github.com/zyusun) and [Zhang Houzhe](https://github.com/Houzhe-Zhang)
+* Date: 
 ## Design images and renders
+Images and render
 Comments
 ## Source file (all formats): 
+Links to source files
 ## 3D file in .STL format: 
+Display the STL File (tutorial: https://help.github.com/en/github/managing-files-in-a-repository/3d-file-viewer or see an example of 3D file: https://github.com/aharpervc/FoldaRap2/blob/master/stl/upper_corners.stl) 
