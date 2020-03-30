@@ -1,8 +1,9 @@
 * Name: Zhang Houzhe
-* Group:
-* Date: 
+* Group: Fishman and Seafood
+* Date:  2020.3.27
 ## Design images and renders
 Images and render
+
 Comments
 ## Source file (all formats): 
 Links to source files
