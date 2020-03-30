@@ -17,3 +17,6 @@ Initial Feedbacks:
 - Consider how you market the design - create something attractive and fun - like ecology, shells picking, children water play, programs that make the site special
 - Maintenance issue - when storm strikes how to manage the area
 - Soil/ Mud retention design - how to contain mud within the rip-rap wall - now the gaps between boulders are large
+
+![0327MIdterm_Slides3_end-compressed_Page_14](https://user-images.githubusercontent.com/61039964/77870889-35f1ca80-7275-11ea-981e-75ce0b1bb0bb.jpg)
+![0327MIdterm_Slides3_end-compressed_Page_15](https://user-images.githubusercontent.com/61039964/77870895-38542480-7275-11ea-8ee8-4a05b0783747.jpg)
