@@ -3,6 +3,7 @@
 * Date: 
 ## Design images and renders
 Images and render
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/concept.jpg)
 Comments
 ## Source file (all formats): 
 Links to source files
