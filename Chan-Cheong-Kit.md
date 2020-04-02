@@ -3,13 +3,12 @@
 * Date: 2020-03-27
 ## Design images and renders
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/cover.JPG)
+
 Concept: Multi level + Mobility + Flexibility
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/concept.JPG)
+
 Prototype Axonometric Drawing
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/prototype.JPG)
-Detail & Material
-![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/detail.JPG)
-Operation: 
 
 In normal, the fish cages are gathered and anchored on the seabed of shallow water(15-to-20m-deep). 
 When a typhoon is coming, farmers would pull back the ropes with mussels and algae, so the cages are pack-up in units. The farm would move to a safe bay by sailing. 
@@ -21,6 +20,9 @@ Sailing
 Harvesting
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/harvesting.png)
 
+Detail & Material
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/detail.JPG)
+Operation: 
 
 ## Source file (all formats): 
 Links to source files
