@@ -3,7 +3,7 @@
 * Date: 2020/04/02
 ## Design images and renders
 Images and render
-![Wiki/SunZhengyu_files/concept.jpg](Wiki/SunZhengyu_files/concept.jpg)
+![concept](https://user-images.githubusercontent.com/61073027/78245387-f7c90500-7519-11ea-88ed-f18c47d6790b.jpg)
 Comments
 ## Source file (all formats): 
 Links to source files
