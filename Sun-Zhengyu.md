@@ -8,7 +8,9 @@ Images and render
 ![render](https://user-images.githubusercontent.com/61073027/78245449-15966a00-751a-11ea-8e7a-4d1c50e56a3a.jpg)
 ![render-2](https://user-images.githubusercontent.com/61073027/78245398-fd264f80-7519-11ea-9daf-4b639cb81eeb.jpg)
 Comments
+My inspiration come from the green wave regenerative ocean farming practice. They develop a kind of farming system that raise seaweed, mussels and oyster, which can absorb the co2 and purify the water. My concept is to add fish into this system and make the system a closed loop, make every system a smaller but multi-level unit. The seaweed and oyster use the nitrogen substance in the fish waste to grow, and the oyster shell and seaweed can be made into powder and used as fish feed to raise the fish.Also the unit can be expand to large scale and people can walk on the surface board to take samples. When typhonn comes, they can break into small cells and drag away by the ship.
 ## Source file (all formats): 
 Links to source files
+[model](Wiki/SunZhengyu_files/model_stl.stl)
 ## 3D file in .STL format: 
 Display the STL File (tutorial: https://help.github.com/en/github/managing-files-in-a-repository/3d-file-viewer or see an example of 3D file: https://github.com/aharpervc/FoldaRap2/blob/master/stl/upper_corners.stl) 
