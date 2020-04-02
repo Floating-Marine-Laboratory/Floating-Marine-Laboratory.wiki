@@ -2,22 +2,12 @@
 * Group: Coastal Communities
 * Date: 1 April 2020
 ## Design images and renders
-Images and render
-Comments
-## Source file (all formats): 
-Links to source files
-## 3D file in .STL format: 
-Display the STL File (tutorial: https://help.github.com/en/github/managing-files-in-a-repository/3d-file-viewer or see an example of 3D file: https://github.com/aharpervc/FoldaRap2/blob/master/stl/upper_corners.stl) 
-
-
-# **Jessica Mary Tsang's Design**
-
+Jessica Tsang's design
 ![plans](https://user-images.githubusercontent.com/61040180/78263932-26a0a480-7535-11ea-92dc-8047ecdb0a4d.jpg)
 ![photos](https://user-images.githubusercontent.com/61040180/78263940-2accc200-7535-11ea-8bbf-c543ecc3fcd1.jpg)
 ![axon exploded](https://user-images.githubusercontent.com/61040180/78263947-2d2f1c00-7535-11ea-861f-0cc8c418b0a8.jpg)
 
-# **Gavin Lee's Design**
-
+Gavin Lee's design
 ![WhatsApp Image 2020-04-02 at 10 59 56 PM](https://user-images.githubusercontent.com/61040180/78264628-fdccdf00-7535-11ea-92e5-09eb802ca332.jpeg)
 ![WhatsApp Image 2020-04-02 at 11 00 07 PM](https://user-images.githubusercontent.com/61040180/78264640-00c7cf80-7536-11ea-9dce-9dcff5a1dc69.jpeg)
 ![WhatsApp Image 2020-04-02 at 11 00 14 PM](https://user-images.githubusercontent.com/61040180/78264652-03c2c000-7536-11ea-9520-46d29cd667a5.jpeg)
@@ -26,3 +16,16 @@ Display the STL File (tutorial: https://help.github.com/en/github/managing-files
 ![WhatsApp Image 2020-04-02 at 11 00 38 PM (1)](https://user-images.githubusercontent.com/61040180/78264687-0f15eb80-7536-11ea-9f9d-9c5351fd5c9e.jpeg)
 ![WhatsApp Image 2020-04-02 at 11 00 39 PM](https://user-images.githubusercontent.com/61040180/78264696-1210dc00-7536-11ea-9611-abde2224f11a.jpeg)
 ![WhatsApp Image 2020-04-02 at 11 00 40 PM](https://user-images.githubusercontent.com/61040180/78264709-150bcc80-7536-11ea-8888-7da23c2011f1.jpeg)
+
+Comments
+
+-low visibility in ocean
+-feeding is not encouraged based on conservation perspective (fish need to be fed regularly with an uniform amount)
+-our platform only shows the problem of marine litter, not the solution to deal with this issue
+
+## Source file (all formats): 
+Links to source files
+## 3D file in .STL format: 
+Display the STL File (tutorial: https://help.github.com/en/github/managing-files-in-a-repository/3d-file-viewer or see an example of 3D file: https://github.com/aharpervc/FoldaRap2/blob/master/stl/upper_corners.stl) 
+
+
