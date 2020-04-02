@@ -26,6 +26,18 @@ If the water temperature rises above 30,5°C the coral expels all algae out of i
 
 https://www.bangkokpost.com/thailand/special-reports/1014133/dead-sea-tourism-adding-heat-to-bleaching-emergency
 
+## The Beach nobody can touch
+Type: Newspaper Article
+
+This article summarizes the recent history of Maya Bay in Thailand. Maya Bay became famous in 2000 after being massively featured in a movie with Leonardo Dicaprio. It's a good example to show how overtourism and its side effects, such as littering and coral damage. All of this led to the closure of the bay in 2018. The article also describes what measures are taken by the gouvernment to regenerate the Bay. 
+
+![index 1](https://user-images.githubusercontent.com/61040547/78245216-ae78b580-7519-11ea-95d4-6a187bbad3b7.png)
+![index 1-1](https://user-images.githubusercontent.com/61040547/78245298-d49e5580-7519-11ea-8f18-af920b741ab4.png)
+![index 2](https://user-images.githubusercontent.com/61040547/78245304-d7994600-7519-11ea-8ef3-6283052c3c23.png)
+![index 3](https://user-images.githubusercontent.com/61040547/78245438-1202e300-751a-11ea-8376-e5f1279a46d3.png)
+![index 4](https://user-images.githubusercontent.com/61040547/78245442-13341000-751a-11ea-9b42-bf345baf77c6.png)
+![index 5](https://user-images.githubusercontent.com/61040547/78245447-14fdd380-751a-11ea-9614-2d2afc9bd4d8.png)
+
 ## Snorkeling and diving can endanger coral reefs
 Type: Academic paper
 
