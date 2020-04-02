@@ -4,6 +4,9 @@
 ## Design images and renders
 Images and render
 ![concept](https://user-images.githubusercontent.com/61073027/78245387-f7c90500-7519-11ea-88ed-f18c47d6790b.jpg)
+![plan and section](https://user-images.githubusercontent.com/61073027/78245391-fa2b5f00-7519-11ea-8dd7-400f2a982337.jpg)
+![render](https://user-images.githubusercontent.com/61073027/78245449-15966a00-751a-11ea-8e7a-4d1c50e56a3a.jpg)
+![render-2](https://user-images.githubusercontent.com/61073027/78245398-fd264f80-7519-11ea-9daf-4b639cb81eeb.jpg)
 Comments
 ## Source file (all formats): 
 Links to source files
