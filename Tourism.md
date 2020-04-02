@@ -38,6 +38,8 @@ This article summarizes the recent history of Maya Bay in Thailand. Maya Bay bec
 ![index 4](https://user-images.githubusercontent.com/61040547/78245442-13341000-751a-11ea-9b42-bf345baf77c6.png)
 ![index 5](https://user-images.githubusercontent.com/61040547/78245447-14fdd380-751a-11ea-9614-2d2afc9bd4d8.png)
 
+https://www.bbc.co.uk/news/resources/idt-sh/the_beach_nobody_can_touch
+
 ## Snorkeling and diving can endanger coral reefs
 Type: Academic paper
 
