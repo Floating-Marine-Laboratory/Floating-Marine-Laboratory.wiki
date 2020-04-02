@@ -1,6 +1,6 @@
-* Name: Tsang Hoi Lam Jessica Mary
-* Group:
-* Date: 
+* Name: Tsang Hoi Lam Jessica Mary & Lee Gavin Yu Hin
+* Group: Coastal Communities
+* Date: 1 April 2020
 ## Design images and renders
 Images and render
 Comments
