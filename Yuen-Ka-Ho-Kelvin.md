@@ -1,6 +1,6 @@
-* Name: Yuen Ka Ho Kelvin
-* Group:
-* Date: 
+* Name: Yuen Ka Ho, Kelvin
+* Group: NGO, Eco-Activism
+* Date: 2 Apr 2020
 ## Design images and renders
 Images and render
 Comments
