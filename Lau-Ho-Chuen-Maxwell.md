@@ -13,4 +13,4 @@
 ## Source file (all formats): 
 Links to source files
 ## 3D file in .STL format: 
-Wiki/Lau Ho Chuen Maxwell - Passive Debris Collector/Output 4.stl
+* https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Lau%20Ho%20Chuen%20Maxwell%20-%20Passive%20Debris%20Collector/Output%204.stl
