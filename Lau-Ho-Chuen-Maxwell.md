@@ -13,4 +13,4 @@
 ## Source file (all formats): 
 Links to source files
 ## 3D file in .STL format: 
-Display the STL File (tutorial: https://help.github.com/en/github/managing-files-in-a-repository/3d-file-viewer or see an example of 3D file: https://github.com/aharpervc/FoldaRap2/blob/master/stl/upper_corners.stl) 
+Wiki/Lau Ho Chuen Maxwell - Passive Debris Collector/Output 4.stl
