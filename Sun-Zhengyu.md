@@ -1,6 +1,6 @@
 * Name: Sun Zhengyu
-* Group:
-* Date: 
+* Group:Fisherman and Seafood
+* Date: 2020/04/02
 ## Design images and renders
 Images and render
 Comments
