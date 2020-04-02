@@ -12,7 +12,6 @@ Considering the actual operation, the farm needs to be flexible and affordable.
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/concept.JPG)
 
-Prototype Axonometric Drawing
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/prototype.JPG)
 
 In normal, the fish cages are gathered and anchored on the seabed of shallow water(15-to-20m-deep). 
