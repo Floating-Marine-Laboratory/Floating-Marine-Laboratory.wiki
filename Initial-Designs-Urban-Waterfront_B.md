@@ -8,6 +8,12 @@
 ![ARCH7382 Floating Marine Laboratory (1)_page-0026](https://user-images.githubusercontent.com/61040505/76869104-c5c16d00-68a2-11ea-8cf2-205b45b1b0a8.jpg)
 ![ARCH7382 Floating Marine Laboratory (1)_page-0027](https://user-images.githubusercontent.com/61040505/76869110-c78b3080-68a2-11ea-89a1-812391086103.jpg)
 ![ARCH7382 Floating Marine Laboratory (1)_page-0028](https://user-images.githubusercontent.com/61040505/76869113-c954f400-68a2-11ea-90c5-e15b169c4c82.jpg)
+![Slide11](https://user-images.githubusercontent.com/61040505/78278844-3cb86000-7549-11ea-85bc-ee08ffa16b1a.JPG)
+![Slide12](https://user-images.githubusercontent.com/61040505/78278853-3e822380-7549-11ea-93c7-82dfdbc9a24e.JPG)
+![Slide13](https://user-images.githubusercontent.com/61040505/78278857-404be700-7549-11ea-8e7a-5d194877b440.JPG)
+![Slide14](https://user-images.githubusercontent.com/61040505/78278863-4215aa80-7549-11ea-8923-f85603cea222.JPG)
+![Slide15](https://user-images.githubusercontent.com/61040505/78278867-4346d780-7549-11ea-9693-4f19feef89e0.JPG)
+
 
 ***
 ## Feedback / comment / suggestion from NGO, Eco-Activism group:
