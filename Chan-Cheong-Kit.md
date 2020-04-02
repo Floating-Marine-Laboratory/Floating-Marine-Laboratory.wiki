@@ -2,9 +2,9 @@
 * Group: ["Fishermen, Seafood"](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Fisherman,-Seafood) with [Sun Zhengyu](https://github.com/zyusun) and [Zhang Houzhe](https://github.com/Houzhe-Zhang)
 * Date: 2020-03-27
 ## Design images and renders
-Floating Farm Concept
-![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/concept.jpg)
-Multi level + Mobility + Flexibility
+Concept: Multi level + Mobility + Flexibility
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/concept.JPG)
+
 
 Comments
 ## Source file (all formats): 
