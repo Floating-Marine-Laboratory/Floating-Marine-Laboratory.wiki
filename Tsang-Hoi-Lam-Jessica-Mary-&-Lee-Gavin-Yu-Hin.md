@@ -19,9 +19,9 @@ Gavin Lee's design
 
 Comments
 
--low visibility in ocean
--feeding is not encouraged based on conservation perspective (fish need to be fed regularly with an uniform amount)
--our platform only shows the problem of marine litter, not the solution to deal with this issue
+1. low visibility in ocean
+2. feeding is not encouraged based on conservation perspective (fish need to be fed regularly with an uniform amount)
+3. our platform only shows the problem of marine litter, not the solution to deal with this issue
 
 ## Source file (all formats): 
 Links to source files
