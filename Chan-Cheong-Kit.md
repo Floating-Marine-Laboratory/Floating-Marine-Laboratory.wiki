@@ -2,11 +2,26 @@
 * Group: ["Fishermen, Seafood"](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/wiki/Initial-Designs-Fisherman,-Seafood) with [Sun Zhengyu](https://github.com/zyusun) and [Zhang Houzhe](https://github.com/Houzhe-Zhang)
 * Date: 2020-03-27
 ## Design images and renders
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/cover.JPG)
 Concept: Multi level + Mobility + Flexibility
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/concept.JPG)
+Prototype Axonometric Drawing
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/prototype.JPG)
+Detail & Material
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/detail.JPG)
+Operation: 
+
+In normal, the fish cages are gathered and anchored on the seabed of shallow water(15-to-20m-deep). 
+When a typhoon is coming, farmers would pull back the ropes with mussels and algae, so the cages are pack-up in units. The farm would move to a safe bay by sailing. 
+The sail can also be used in harvesting. Farmers can use wind power to help disperse the fish cages so that the ropes would go up to the water surface for harvesting.
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/pattern.JPG)
+Sailing
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/sailing.png)
+
+Harvesting
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/harvesting.png)
 
 
-Comments
 ## Source file (all formats): 
 Links to source files
 ## 3D file in .STL format: 
