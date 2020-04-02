@@ -1,6 +1,6 @@
 * Name: Sin Chung Kei Nathan
-* Group:
-* Date: 
+* Group: Ocean Science
+* Date: 2 Apr 2020
 ## Design images and renders
 ![](https://user-images.githubusercontent.com/61040565/78260376-7af55580-7530-11ea-94e5-df74026486d5.png)
 ![](https://user-images.githubusercontent.com/61040565/78260437-8cd6f880-7530-11ea-9cb8-ce145054757b.png)
