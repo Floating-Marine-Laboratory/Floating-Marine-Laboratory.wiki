@@ -14,10 +14,7 @@ In normal, the fish cages are gathered and anchored on the seabed of shallow wat
 When a typhoon is coming, farmers would pull back the ropes with mussels and algae, so the cages are pack-up in units. The farm would move to a safe bay by sailing. 
 The sail can also be used in harvesting. Farmers can use wind power to help disperse the fish cages so that the ropes would go up to the water surface for harvesting.
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/pattern.JPG)
-Sailing
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/sailing.png)
-
-Harvesting
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/harvesting.png)
 
 Detail & Material
