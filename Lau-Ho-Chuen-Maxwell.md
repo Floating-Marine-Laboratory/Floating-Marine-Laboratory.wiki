@@ -2,14 +2,14 @@
 * Group: Eco-Activism
 * Date: 02-04-2020
 ## Design images and renders
-
+![image](https://user-images.githubusercontent.com/61040683/78338263-04eefe00-75c5-11ea-8d8e-5148d46c0e44.png)
 ![image](https://user-images.githubusercontent.com/61040683/78208043-f0800800-74d5-11ea-8ab5-890f46c82241.png)
 ![image](https://user-images.githubusercontent.com/61040683/78208282-929ff000-74d6-11ea-8fa8-598b50be1bed.png)
 ![image](https://user-images.githubusercontent.com/61040683/78208320-a9dedd80-74d6-11ea-8c96-e03245319bcd.png)
 
 **Project Description**
 
-* "A Passive Oceanic Debris Collector" Aims not just to collect debris on the ocean, but also to filter different size and reveal them to the public as they are often cleaned up.
+A Passive Oceanic Debris Collector" Aims not just to collect debris on the ocean, but also to filter different size and reveal them to the public as they are often cleaned up.
 
 It borrows from opening of umbrella, and the umbrella cloth could be our mesh and when it begins to fold, the plastic can be trapped and prevented from washing back to ocean. 
 
@@ -35,6 +35,17 @@ The device is around 1.2m times 1m. The water bottles will give buoyancy to the 
 ![image](https://user-images.githubusercontent.com/61040683/78334422-53e56500-75be-11ea-8096-2463fe8da82c.png)
 
 ![image](https://user-images.githubusercontent.com/61040683/78334451-63fd4480-75be-11ea-95e2-955431c48651.png)
+
+**Initial Prototype location**
+
+![image](https://user-images.githubusercontent.com/61040683/78339618-55675b00-75c7-11ea-85b4-6621c0652f26.png)
+
+![image](https://user-images.githubusercontent.com/61040683/78339490-2355f900-75c7-11ea-8bed-f154e2946a08.png)
+
+![image](https://user-images.githubusercontent.com/61040683/78339553-3a94e680-75c7-11ea-8a97-592a2ff8c653.png)
+
+**Site location description**
+I think site chosen is very seasonal, as the water current differs from seasons. Maybe for this season, our first prototype could possibly be MA WAN; The reason we chose MA WAN is after filtering places where precious animals like Chinese dolphins are, MA WAN is not too remote, also one of the fastest water current inflow(Next page), as well as outflow which could be great opportunity of us to start testing prototypes. I think MA WAN is our starting point and if its successful the prototype can also be put on other places in HK, or even Outside HK. 
 
 ## Source file (all formats): 
 Links to source files
