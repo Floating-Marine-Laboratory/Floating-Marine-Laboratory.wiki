@@ -39,9 +39,11 @@ After that we pull it back and help removal from the water. And possibly we coul
 **Research Findings**
 
 ![image](https://user-images.githubusercontent.com/61040683/78334343-2dbfc500-75be-11ea-94a0-b192298ffdbb.png)
+
 A Top down approach in treating waste and plastics. 
 
 ![image](https://user-images.githubusercontent.com/61040683/78334390-47610c80-75be-11ea-8b4e-9eed44bb3d34.png)
+
 Source from Ocean Cleanup
 
 ![image](https://user-images.githubusercontent.com/61040683/78334422-53e56500-75be-11ea-8096-2463fe8da82c.png)
