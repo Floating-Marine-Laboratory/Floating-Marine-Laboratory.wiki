@@ -82,7 +82,7 @@ Floating concrete is a solid composite product made of reinforced concrete and l
 * Floating Renewable Energy Hub
 
 ## Architectural Design
-![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Wu%20Ho%20Ting%20Initial%20Deisng.png)
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Wu%20Ho%20Ting%20Initial%20Deisng%204.png)
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Wu%20Ho%20Ting%20Initial%20Deisng%202.png)
 
