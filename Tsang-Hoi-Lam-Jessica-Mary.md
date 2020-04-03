@@ -12,3 +12,8 @@
 ![WhatsApp Image 2020-04-02 at 11 00 38 PM](https://user-images.githubusercontent.com/61040180/78316753-043d7400-7593-11ea-9f4f-137853c4fa36.jpeg)
 ![WhatsApp Image 2020-04-02 at 11 00 38 PM (1)](https://user-images.githubusercontent.com/61040180/78316757-06073780-7593-11ea-9f27-44c9523c06dd.jpeg)
 ![WhatsApp Image 2020-04-02 at 11 00 39 PM](https://user-images.githubusercontent.com/61040180/78316764-08699180-7593-11ea-9cf1-857ebc117238.jpeg)
+
+**Comments**
+-low visibility in the ocean for viewing space
+-feeding is not encouraged from conservation perspective (it needs to fed regularly with an uniform amount)
+-our platform only shows the problem of marine litter, not the solution to deal with this issue
