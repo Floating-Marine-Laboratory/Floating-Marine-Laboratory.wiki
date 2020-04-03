@@ -1,5 +1,5 @@
 * Name: Lau Ho Chuen Maxwell
-* Group:Eco-Activism, NGO with Kelvin Yuen Ka Ho
+* Group: Eco-Activism
 * Date: 02-04-2020
 ## Design images and renders
 
