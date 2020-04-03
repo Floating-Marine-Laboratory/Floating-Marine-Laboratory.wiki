@@ -36,7 +36,7 @@ We would like the design benefits from problems like sea level rise, storm /typh
 
 After that we pull it back and help removal from the water. And possibly we could like to build something out of debris to address awareness among people towards plastics. 
 
-**Research Findings**
+**Group Research Findings**
 
 ![image](https://user-images.githubusercontent.com/61040683/78334343-2dbfc500-75be-11ea-94a0-b192298ffdbb.png)
 
