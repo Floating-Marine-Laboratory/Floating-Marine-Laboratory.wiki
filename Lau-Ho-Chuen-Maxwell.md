@@ -17,6 +17,8 @@ So I adopt three mesh size after studying the size of debris. 1mm, 60mm and 200m
 
 The device is around 1.2m times 1m. The water bottles will give buoyancy to the device. I intend to recycle used bottles. So this diagram shows how it is folded. So before pulling the device full of debris back, it is better to fold it to prevent debris wash back in journey to the shore.
 
+The project can be further developed in architectural scale, in which more layers of filter and collection can be added. Ultimately, the debris flushed into the architecture could become a powerful, political tool to call for outcry and awareness towards producing and using plastics.  
+
 
 **Concept diagram**
 
@@ -44,8 +46,8 @@ The device is around 1.2m times 1m. The water bottles will give buoyancy to the 
 
 ![image](https://user-images.githubusercontent.com/61040683/78339553-3a94e680-75c7-11ea-8a97-592a2ff8c653.png)
 
-**Site location description**
-I think site chosen is very seasonal, as the water current differs from seasons. Maybe for this season, our first prototype could possibly be MA WAN; The reason we chose MA WAN is after filtering places where precious animals like Chinese dolphins are, MA WAN is not too remote, also one of the fastest water current inflow(Next page), as well as outflow which could be great opportunity of us to start testing prototypes. I think MA WAN is our starting point and if its successful the prototype can also be put on other places in HK, or even Outside HK. 
+**Site location description | Ma Wan, Hong Kong **
+I think site chosen is very seasonal, as the water current differs from seasons. Maybe for this season, our first prototype could possibly be MA WAN; The reason we chose MA WAN is after filtering places where precious animals like Chinese dolphins are, MA WAN is not too remote, also one of the fastest water current inflow(Next page), as well as outflow which could be great opportunity of us to start testing prototypes. I think MA WAN is our starting point and if its successful the prototype can also be put on other places in Hong Kong, or even Outside Hong Kong. 
 
 ## Source file (all formats): 
 Links to source files
