@@ -28,6 +28,14 @@ The project can be further developed in architectural scale, in which more layer
 
 ![image](https://user-images.githubusercontent.com/61040683/78337792-26031f00-75c4-11ea-9fc6-d716d5e15629.png)
 
+We have a group design concept.  
+
+We were thinking about using simple mechanics, we try to follow nature which could be sustainable when engaging with environment. And cost saving, So we didn’t use kinetic approach. 
+
+We would like the design benefits from problems like sea level rise, storm /typhoon or tidal surges by passively collecting, filtering the debris on the ocean
+
+After that we pull it back and help removal from the water. And possibly we could like to build something out of debris to address awareness among people towards plastics. 
+
 **Research Findings**
 
 ![image](https://user-images.githubusercontent.com/61040683/78334343-2dbfc500-75be-11ea-94a0-b192298ffdbb.png)
