@@ -8,7 +8,7 @@
 ![device 1,2](https://user-images.githubusercontent.com/61040180/78326704-9ce0ed80-75ad-11ea-9dc4-3f82e1f4db40.jpg)
 ![device 3,4](https://user-images.githubusercontent.com/61040180/78326707-9eaab100-75ad-11ea-9159-def0db655dc3.jpg)
 
-**Individual Design*
+**Individual Design**
 ![plans](https://user-images.githubusercontent.com/61040180/78316704-e96aff80-7592-11ea-8a08-e4dbdd463f8c.jpg)
 ![photos](https://user-images.githubusercontent.com/61040180/78316708-ebcd5980-7592-11ea-8d0a-a040e61b1ea8.jpg)
 ![axon exploded](https://user-images.githubusercontent.com/61040180/78316713-ee2fb380-7592-11ea-92d2-4f092c6247b3.jpg)
