@@ -58,3 +58,27 @@ _Solar panel & Collecting algae_
 Floating concrete is a solid composite product made of reinforced concrete and lightweight impermeable material and it manages to offset the heavy weight of a typical concrete and hence the overall of floating concrete is lighter than water. Moreover, it is more durable and better maintenance than timber or other materials. 
 
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Oswego1.jpg)
+
+# Initial Design 2 - ALGAE FARMING LABORATORY
+
+## Concept & Inspiration
+
+**One of reasons of dead zone**
+* Algae Bloom - no oxygen in the sea and cover lighting into the sea
+
+**Make use of Deadzone **
+* Build Floating Algae Farming Laboratory 
+* Collect algae surrounding area at the same time
+* Floating Solar Panels System support the whole system
+
+**Use of Algae**
+* Fertilizer
+
+**Industrial and Commercial Uses of Algae**
+* Energy Source
+* Pollution Control
+* Potential Cooperation Program 
+* Floating Greenhouse (Fertilizer)
+* Floating Renewable Energy Hub
+
+## Architectural Design
