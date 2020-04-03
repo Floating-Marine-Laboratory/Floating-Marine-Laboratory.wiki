@@ -5,6 +5,9 @@
 ## Design images and renders
 Images and render
 
+Progress 1 (March 26)
+![](https://user-images.githubusercontent.com/61048164/78320453-153eb300-759c-11ea-9ceb-c9d905a6067e.jpg)
+Progress 2 (April 3)
 ![](https://user-images.githubusercontent.com/61048164/78319832-9bf29080-759a-11ea-95a7-5e7e8c61e733.jpg)
 
 Comments
