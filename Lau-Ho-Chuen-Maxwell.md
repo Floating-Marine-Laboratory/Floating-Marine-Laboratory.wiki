@@ -42,6 +42,27 @@ After that we pull it back and help removal from the water. And possibly we coul
 
 A Top down approach in treating waste and plastics. 
 
+![image](https://user-images.githubusercontent.com/61040683/78340576-ec80e280-75c8-11ea-9228-9c2599a2a4ed.png)
+
+A Study on the different scale of plastic products. 
+
+**Initial Prototype location**
+
+![image](https://user-images.githubusercontent.com/61040683/78339618-55675b00-75c7-11ea-85b4-6621c0652f26.png)
+
+![image](https://user-images.githubusercontent.com/61040683/78339490-2355f900-75c7-11ea-8bed-f154e2946a08.png)
+
+Source from Hong Kong Stream Prediction System
+
+![image](https://user-images.githubusercontent.com/61040683/78339553-3a94e680-75c7-11ea-8a97-592a2ff8c653.png)
+
+Source from Hong Kong Stream Prediction System
+
+**Site location description | Ma Wan, Hong Kong **
+I think site chosen is very seasonal, as the water current differs from seasons. Maybe for this season, our first prototype could possibly be MA WAN; The reason we chose MA WAN is after filtering places where precious animals like Chinese dolphins are, MA WAN is not too remote, also one of the fastest water current inflow(Next page), as well as outflow which could be great opportunity of us to start testing prototypes. I think MA WAN is our starting point and if its successful the prototype can also be put on other places in Hong Kong, or even Outside Hong Kong. 
+
+**Other research projects**
+
 ![image](https://user-images.githubusercontent.com/61040683/78334390-47610c80-75be-11ea-8b4e-9eed44bb3d34.png)
 
 Source from Ocean Cleanup
@@ -52,16 +73,6 @@ Source from Ocean Cleanup
 ![image](https://user-images.githubusercontent.com/61040683/78334451-63fd4480-75be-11ea-95e2-955431c48651.png)
 Source from Seabin Project
 
-**Initial Prototype location**
-
-![image](https://user-images.githubusercontent.com/61040683/78339618-55675b00-75c7-11ea-85b4-6621c0652f26.png)
-
-![image](https://user-images.githubusercontent.com/61040683/78339490-2355f900-75c7-11ea-8bed-f154e2946a08.png)
-
-![image](https://user-images.githubusercontent.com/61040683/78339553-3a94e680-75c7-11ea-8a97-592a2ff8c653.png)
-
-**Site location description | Ma Wan, Hong Kong **
-I think site chosen is very seasonal, as the water current differs from seasons. Maybe for this season, our first prototype could possibly be MA WAN; The reason we chose MA WAN is after filtering places where precious animals like Chinese dolphins are, MA WAN is not too remote, also one of the fastest water current inflow(Next page), as well as outflow which could be great opportunity of us to start testing prototypes. I think MA WAN is our starting point and if its successful the prototype can also be put on other places in Hong Kong, or even Outside Hong Kong. 
 
 ## Source file (all formats): 
 Links to source files
