@@ -3,30 +3,6 @@
 * Date: 2 Apr 2020
 ## Design images and renders
 Images and render
-
-# Initial Design - ALGAE FARMING LABORATORY
-
-## Concept & Inspiration
-
-**One of reasons of dead zone**
-* Algae Bloom - no oxygen in the sea and cover lighting into the sea
-
-**Make use of Deadzone **
-* Build Floating Algae Farming Laboratory 
-* Collect algae surrounding area at the same time
-* Floating Solar Panels System support the whole system
-
-**Use of Algae**
-* Fertilizer
-
-**Industrial and Commercial Uses of Algae**
-* Energy Source
-* Pollution Control
-* Potential Cooperation Program 
-* Floating Greenhouse (Fertilizer)
-* Floating Renewable Energy Hub
-
-## Architectural Design
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Wu%20Ho%20Ting%20Initial%20Deisng%204.png)
 
 **Section**
