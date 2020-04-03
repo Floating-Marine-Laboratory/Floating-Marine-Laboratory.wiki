@@ -10,6 +10,16 @@
 **Description**
 * "A Passive Oceanic Debris Collector" Aims not just to collect debris on the ocean, but also to filter different size and reveal them to the public as they are often cleaned up. 
 
+**Research Findings**
+
+![image](https://user-images.githubusercontent.com/61040683/78334343-2dbfc500-75be-11ea-94a0-b192298ffdbb.png)
+
+![image](https://user-images.githubusercontent.com/61040683/78334390-47610c80-75be-11ea-8b4e-9eed44bb3d34.png)
+
+![image](https://user-images.githubusercontent.com/61040683/78334422-53e56500-75be-11ea-8096-2463fe8da82c.png)
+
+![image](https://user-images.githubusercontent.com/61040683/78334451-63fd4480-75be-11ea-95e2-955431c48651.png)
+
 ## Source file (all formats): 
 Links to source files
 ## 3D file in .STL format: 
