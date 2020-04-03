@@ -20,7 +20,7 @@ The device is around 1.2m times 1m. The water bottles will give buoyancy to the 
 The project can be further developed in architectural scale, in which more layers of filter and collection can be added. Ultimately, the debris flushed into the architecture could become a powerful, political tool to call for outcry and awareness towards producing and using plastics.  
 
 
-**Concept diagram**
+**Group Concept diagram**
 
 ![image](https://user-images.githubusercontent.com/61040683/78337708-fce28e80-75c3-11ea-92a8-bdf7461c7066.png)
 
@@ -31,12 +31,16 @@ The project can be further developed in architectural scale, in which more layer
 **Research Findings**
 
 ![image](https://user-images.githubusercontent.com/61040683/78334343-2dbfc500-75be-11ea-94a0-b192298ffdbb.png)
+A Top down approach in treating waste and plastics. 
 
 ![image](https://user-images.githubusercontent.com/61040683/78334390-47610c80-75be-11ea-8b4e-9eed44bb3d34.png)
+Source from Ocean Cleanup
 
 ![image](https://user-images.githubusercontent.com/61040683/78334422-53e56500-75be-11ea-8096-2463fe8da82c.png)
+Source from Ocean Cleanup
 
 ![image](https://user-images.githubusercontent.com/61040683/78334451-63fd4480-75be-11ea-95e2-955431c48651.png)
+Source from Seabin Project
 
 **Initial Prototype location**
 
