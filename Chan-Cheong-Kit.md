@@ -25,6 +25,6 @@ Detail & Material
 ![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/detail.JPG)
 
 ## Source file (all formats): 
-Links to source files
+[Sketchup Model](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/marine%20mid-term.skp)
 ## 3D file in .STL format: 
 https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/model.stl
