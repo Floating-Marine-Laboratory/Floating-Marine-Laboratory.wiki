@@ -2,6 +2,11 @@
 * Group: Coastal Communities
 * Date: 27/03/2020
 
+## Design Concept
+![design concept](https://user-images.githubusercontent.com/61040180/78326656-82a70f80-75ad-11ea-84d8-687ee146e98f.jpg)
+![device 1,2](https://user-images.githubusercontent.com/61040180/78326704-9ce0ed80-75ad-11ea-9dc4-3f82e1f4db40.jpg)
+![device 3,4](https://user-images.githubusercontent.com/61040180/78326707-9eaab100-75ad-11ea-9159-def0db655dc3.jpg)
+
 ## Design images and renders
 ![WhatsApp Image 2020-04-02 at 10 59 56 PM](https://user-images.githubusercontent.com/61040180/78316731-f851b200-7592-11ea-988f-179d3999e9df.jpeg)
 ![WhatsApp Image 2020-04-02 at 11 00 07 PM](https://user-images.githubusercontent.com/61040180/78316737-fab40c00-7592-11ea-87d6-be937d769fa8.jpeg)
