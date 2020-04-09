@@ -30,4 +30,4 @@ Comments
 ## Source file (all formats): 
 Links to source files
 ## 3D file in .STL format: 
-Wiki/model_canossa.stl
+[Wiki/model_canossa.stl](Wiki/model_canossa.stl)
