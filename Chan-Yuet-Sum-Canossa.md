@@ -29,4 +29,5 @@ The design is a 3-4 people scale device that is portable, flexible to different 
 Comments
 ## Source file (all formats): 
 Links to source files
-## 3D file in .STL format: Wiki/model_canossa.stl
+## 3D file in .STL format: 
+Wiki/model_canossa.stl
