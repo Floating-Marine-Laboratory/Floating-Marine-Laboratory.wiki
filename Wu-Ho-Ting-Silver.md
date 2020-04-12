@@ -13,6 +13,5 @@ Images and render
 
 Comments
 ## Source file (all formats): 
-Links to source files
-## 3D file in .STL format: [https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/WuHoTingInitialDesign.stl](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/WuHoTingInitialDesign.stl)
- https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/WuHoTingInitialDesign.stl
+![](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Wu%20Ho%20Ting%20Initial%20Deisng%20STL%20preview.png)
+[Link to source STL file. ](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/WuHoTingInitialDesign.stl)
