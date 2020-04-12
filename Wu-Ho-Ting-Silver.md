@@ -14,5 +14,5 @@ Images and render
 Comments
 ## Source file (all formats): 
 Links to source files
-## 3D file in .STL format: 
+## 3D file in .STL format: [https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/WuHoTingInitialDesign.stl](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/WuHoTingInitialDesign.stl)
  https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/WuHoTingInitialDesign.stl
