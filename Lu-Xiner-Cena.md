@@ -13,7 +13,7 @@ Individual Design
 
 Progress
 
-<img src="https://user-images.githubusercontent.com/61048164/78320453-153eb300-759c-11ea-9ceb-c9d905a6067e.jpg " align="left" width="400"> <img src="https://user-images.githubusercontent.com/61048164/78319832-9bf29080-759a-11ea-95a7-5e7e8c61e733.jpg" width="410">
+<img src="https://user-images.githubusercontent.com/61048164/78320453-153eb300-759c-11ea-9ceb-c9d905a6067e.jpg " align="left" width="400"> <img src="https://user-images.githubusercontent.com/61048164/78319832-9bf29080-759a-11ea-95a7-5e7e8c61e733.jpg" align="right" width="410">
 
 Comments
 
