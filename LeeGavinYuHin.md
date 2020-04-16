@@ -23,4 +23,4 @@
 -our platform only shows the problem of marine litter, not the solution to deal with this issue
 
 ## 3D file in .STL format: 
-Display the STL File (tutorial: https://help.github.com/en/github/managing-files-in-a-repository/3d-file-viewer or see an example of 3D file: https://github.com/aharpervc/FoldaRap2/blob/master/stl/upper_corners.stl)
+[Link to source STL file. ](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/gavinlee_stl.stl)
