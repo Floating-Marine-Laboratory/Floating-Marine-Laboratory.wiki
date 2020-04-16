@@ -13,7 +13,7 @@
 
 ### Progress
 
-<img src="https://user-images.githubusercontent.com/61048164/78320453-153eb300-759c-11ea-9ceb-c9d905a6067e.jpg " width="360"> <img src="https://user-images.githubusercontent.com/61048164/78319832-9bf29080-759a-11ea-95a7-5e7e8c61e733.jpg" width="380">
+<img src="https://user-images.githubusercontent.com/61048164/78320453-153eb300-759c-11ea-9ceb-c9d905a6067e.jpg " width="350"> <img src="https://user-images.githubusercontent.com/61048164/78319832-9bf29080-759a-11ea-95a7-5e7e8c61e733.jpg" width="370">
 
 
 
