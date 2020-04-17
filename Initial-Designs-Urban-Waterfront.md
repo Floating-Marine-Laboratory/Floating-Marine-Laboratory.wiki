@@ -20,3 +20,5 @@ Initial Feedbacks:
 
 ![0327MIdterm_Slides3_end-compressed_Page_14](https://user-images.githubusercontent.com/61039964/77870889-35f1ca80-7275-11ea-981e-75ce0b1bb0bb.jpg)
 ![0327MIdterm_Slides3_end-compressed_Page_15](https://user-images.githubusercontent.com/61039964/77870895-38542480-7275-11ea-8ee8-4a05b0783747.jpg)
+
+https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Waterfront_0417James_model_toSTL.stl
