@@ -11,4 +11,3 @@ Comments
 ![Section](https://user-images.githubusercontent.com/61040547/78273053-e47d6000-7540-11ea-97fb-5e9425c3a8fa.png)
 Links to source files
 ## 3D file in .STL format: 
-Tourism Max Kaufmann.stl
