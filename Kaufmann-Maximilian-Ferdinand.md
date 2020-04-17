@@ -11,4 +11,5 @@ Comments
 ![Section](https://user-images.githubusercontent.com/61040547/78273053-e47d6000-7540-11ea-97fb-5e9425c3a8fa.png)
 Links to source files
 ## 3D file in .STL format: 
-! [https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Tourism%20Max%20Kaufmann.stl]
+<img width="994" alt="Bildschirmfoto 2020-04-17 um 11 42 36" src="https://user-images.githubusercontent.com/61040547/79529977-a172cf00-80a0-11ea-9e9e-3f9b687854bf.png">
+[Link to source file STL](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/raw/master/Tourism%20Max%20Kaufmann.stl)
