@@ -25,5 +25,6 @@ Links to source files
 
 ## 3D file
 
+https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Cena_Huangpugang%20Port.stl
 
 <script src="https://embed.github.com/view/3d/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Cena_Huangpugang%20Port.stl"></script>
