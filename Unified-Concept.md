@@ -6,3 +6,6 @@ Please add your drawings here, with your names under each drawing
 
 ![combined](https://user-images.githubusercontent.com/61040637/79515872-5941b580-807c-11ea-90a3-3e9cdf64cdc7.jpg)
 Chan Yuet Sum Canossa
+
+![draft](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/2020-04-17_014755_01.jpg)
+Chan Cheong Kit
