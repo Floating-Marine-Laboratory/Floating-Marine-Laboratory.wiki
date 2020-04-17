@@ -11,4 +11,4 @@ Comments
 ![Section](https://user-images.githubusercontent.com/61040547/78273053-e47d6000-7540-11ea-97fb-5e9425c3a8fa.png)
 Links to source files
 ## 3D file in .STL format: 
-https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Tourism%20Max%20Kaufmann.stl
+! [https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Tourism%20Max%20Kaufmann.stl]
