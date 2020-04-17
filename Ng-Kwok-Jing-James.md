@@ -19,6 +19,6 @@ Shortcomings:
 The ecological contribution of the strategy can be strengthened more, e.g. by the introduction of reef balls at the coast/ ecotone/ movement corridors
 
 ## Source file (all formats): 
-[https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Waterfront_0417James_model_toSTL.stl ]
+[https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Waterfront_0417James_model_toSTL.stl](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Waterfront_0417James_model_toSTL.stl)
 
 [Link to source STL file. ](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Waterfront_0417James_model_toSTL.stl)
