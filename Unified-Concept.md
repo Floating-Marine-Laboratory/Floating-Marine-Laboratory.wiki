@@ -13,4 +13,4 @@ Chan Yuet Sum Canossa
 Chan Cheong Kit
 
 NG Kwok Jing James
-![image_123927839](https://user-images.githubusercontent.com/61039964/79956889-56e3bf00-84b3-11ea-929b-46df8ff3f3b3.JPG)
+![image_123927839a](https://user-images.githubusercontent.com/61039964/79956987-809ce600-84b3-11ea-85da-389c8adcf006.JPG)
