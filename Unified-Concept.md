@@ -11,3 +11,6 @@ Chan Yuet Sum Canossa
 
 ![draft](https://github.com/Floating-Marine-Laboratory/Floating-Marine-Laboratory/blob/master/Wiki/Chan%20Cheong%20Kit/2020-04-17_014755_01.jpg)
 Chan Cheong Kit
+
+NG Kwok Jing James
+![image_123927839](https://user-images.githubusercontent.com/61039964/79956889-56e3bf00-84b3-11ea-929b-46df8ff3f3b3.JPG)
